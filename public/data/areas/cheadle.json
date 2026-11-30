@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 5.4,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 6.8,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Cheadle — wards: Cheadle West & Gatley, Cheadle East & Cheadle Hulme North",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 430,
-   "previous": 342165,
+   "sample": 427,
+   "previous": 342693,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -68,8 +68,8 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 360565,
-   "period": "12 months to 31 Aug 2026",
+   "value": 366070,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Cheadle — wards: Cheadle West & Gatley, Cheadle East & Cheadle Hulme North",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -78,8 +78,8 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 430,
-   "median": 330875
+   "sample": 427,
+   "median": 331000
   },
   "average_rent": {
    "value": {
@@ -557,15 +557,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 39318,
-    "previous": 37533,
-    "change_pct": 4.8,
+    "annual": 41289,
+    "previous": 39620,
+    "change_pct": 4.2,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Stockport residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -692,60 +692,72 @@
   "news": {
    "value": [
     {
-     "title": "The leafy Stockport village that has everything going for it, even a nod to Portugal",
+     "title": "First look inside McDonald's Cheadle restaurant as fast food chain reveals brand-new features",
      "excerpt": "",
-     "date": "22 Nov 2026",
-     "tag": "Nearby · Bramhall",
+     "date": "26 Nov 2026",
+     "tag": "Local news",
      "tone": "neutral",
-     "source": "Manchester Evening News – Bramhall",
+     "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/leafy-stockport-village-everything-going-34937490",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34937593.ece/ALTERNATES/s615/1_Monicos-Deli.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/first-look-inside-mcdonalds-cheadle-34966206",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34968686.ece/ALTERNATES/s615/1_McDonalds-Cheadle-Stanley-Green-Opening-3.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Bramhall"
+     "scope": "local"
     },
     {
-     "title": "Don Toliver Co-op Live incident LIVE as police issue new statement as 89 people treated after suspected tear gas released",
+     "title": "Man City contact Pro Ref over incidents v Arsenal",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/don-toliver-incident-live-co-34951457",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34952006.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-23-at-081647-1jpeg.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Manchester trial RECAP as accused man admits raping woman drugged by her husband",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34891708.ece/ALTERNATES/s615/0_Courtcomp1.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Husband who drugged and raped his wife was 'looking for some extra fun and games', jury hears",
+     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "M602 incident LIVE as car smashes through flyover barriers and plunges into street below",
+     "excerpt": "",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/husband-who-drugged-raped-wife-34955170",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34892535.ece/ALTERNATES/s615/0_Accused-drug-rape-plotter-asked-husband-to-cam-live-the-sex-abuse-of-wife-jury-told.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m602-incident-live-car-smashes-34988046",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988443.ece/ALTERNATES/s615/1_M602-crash-scene.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "‘Huge moment’ as Whistl banned from using trucks at controversial Astley warehouse site",
+     "excerpt": "",
+     "date": "30 Nov 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/huge-moment-whistl-banned-using-34988347",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988309.ece/ALTERNATES/s615/1_whistl-65.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Cheadle",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -755,7 +767,6 @@
    "status": "ok",
    "feeds": [
     "Manchester Evening News – Stockport",
-    "Manchester Evening News – Bramhall",
     "Manchester Evening News – Trafford",
     "Messenger Newspapers",
     "Manchester Evening News – Greater Manchester",
@@ -765,10 +776,6 @@
     {
      "name": "Manchester Evening News – Stockport",
      "url": "https://www.manchestereveningnews.co.uk/all-about/stockport?service=rss"
-    },
-    {
-     "name": "Manchester Evening News – Bramhall",
-     "url": "https://www.manchestereveningnews.co.uk/all-about/bramhall?service=rss"
     },
     {
      "name": "Manchester Evening News – Trafford",
@@ -787,8 +794,8 @@
      "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
-   "scope": "nearby",
-   "local_count": 0,
+   "scope": "local",
+   "local_count": 1,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1032,35 +1039,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 495339,
-     "sales_3y": 270,
-     "median_12m": 475000,
-     "sales_12m": 95,
+     "average_3y": 491807,
+     "sales_3y": 266,
+     "median_12m": 480500,
+     "sales_12m": 96,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 350462,
-     "sales_3y": 602,
-     "median_12m": 344500,
-     "sales_12m": 194,
+     "average_3y": 352860,
+     "sales_3y": 604,
+     "median_12m": 336275,
+     "sales_12m": 196,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 290235,
-     "sales_3y": 290,
-     "median_12m": 283000,
-     "sales_12m": 89,
+     "average_3y": 292057,
+     "sales_3y": 281,
+     "median_12m": 286552,
+     "sales_12m": 85,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 177716,
-     "sales_3y": 153,
-     "median_12m": 169975,
-     "sales_12m": 52,
+     "average_3y": 179764,
+     "sales_3y": 152,
+     "median_12m": 171000,
+     "sales_12m": 50,
      "low_confidence": false
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Cheadle — wards: Cheadle West & Gatley, Cheadle East & Cheadle Hulme North",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1119,8 +1126,8 @@
     },
     {
      "year": 2025,
-     "average": 352304,
-     "sales": 515
+     "average": 353335,
+     "sales": 520
     }
    ],
    "period": "2016–2025, calendar years",
@@ -1161,7 +1168,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 470,
+      "trips": 1114,
       "school": false
      },
      {
@@ -1176,29 +1183,14 @@
       "school": false
      },
      {
-      "number": "309",
+      "number": "312",
       "from": "Stockport",
-      "to": "Cheadle Heath circular",
-      "via": [
-       "Cheadle"
-      ],
+      "to": "Cheadle Circular",
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 146,
-      "school": false
-     },
-     {
-      "number": "310",
-      "from": "Stockport",
-      "to": "Cheadle Heath circular",
-      "via": [
-       "Cheadle"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 141,
+      "trips": 314,
       "school": false
      },
      {
@@ -1215,14 +1207,29 @@
       "school": false
      },
      {
-      "number": "312",
+      "number": "309",
       "from": "Stockport",
-      "to": "Cheadle Circular",
-      "via": [],
+      "to": "Cheadle Heath circular",
+      "via": [
+       "Cheadle"
+      ],
       "operators": [
        "Bee Network"
       ],
-      "trips": 87,
+      "trips": 107,
+      "school": false
+     },
+     {
+      "number": "310",
+      "from": "Stockport",
+      "to": "Cheadle Heath circular",
+      "via": [
+       "Cheadle"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 103,
       "school": false
      },
      {
@@ -1255,7 +1262,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 8,
+      "trips": 4,
       "school": false
      },
      {
@@ -1281,6 +1288,17 @@
       "school": false
      },
      {
+      "number": "761",
+      "from": "Heaton Mersey",
+      "to": "St Ambrose",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 3,
+      "school": false
+     },
+     {
       "number": "860",
       "from": "Cheadle Hulme High School",
       "to": "Stockport",
@@ -1289,17 +1307,6 @@
        "Bee Network"
       ],
       "trips": 8,
-      "school": true
-     },
-     {
-      "number": "767",
-      "from": "St Ambrose College",
-      "to": "Didsbury",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
       "school": true
      },
      {
@@ -1325,25 +1332,25 @@
       "school": true
      },
      {
-      "number": "761",
-      "from": "Heaton Mersey",
-      "to": "St Ambrose College",
+      "number": "877",
+      "from": "Adswood",
+      "to": "Bramall High School",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 3,
       "school": true
      },
      {
-      "number": "877",
-      "from": "Adswood",
-      "to": "Bramhall High School",
+      "number": "767",
+      "from": "St Ambrose College",
+      "to": "Didsbury",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 2,
       "school": true
      },
      {
@@ -1406,7 +1413,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of the centre of Cheadle",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1568,5 +1575,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

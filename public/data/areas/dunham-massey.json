@@ -35,7 +35,7 @@
   },
   "annual_growth": {
    "value": null,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Dunham Massey — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -66,7 +66,7 @@
   },
   "average_price": {
    "value": null,
-   "period": "12 months to 31 Aug 2026",
+   "period": "12 months to 30 Sep 2026",
    "geography": "Dunham Massey — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -74,7 +74,7 @@
     "licence": "Open Government Licence v3.0"
    },
    "status": "no-data",
-   "sample": 4,
+   "sample": 3,
    "note": "Fewer than 5 sales in the period"
   },
   "average_rent": {
@@ -488,15 +488,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -623,62 +623,61 @@
   "news": {
    "value": [
     {
-     "title": "Potential Altrincham Grammar School for Girls admissions policy change sparks concern",
+     "title": "Protected in Altrincham: Is your prestige car properly insured?",
      "excerpt": "",
-     "date": "21 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/potential-altrincham-grammar-school-girls-34945355",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33003112.ece/ALTERNATES/s615/1_200825grammarschools5.jpg",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/columns/2026/11/30/protected-in-altrincham-is-your-prestige-car-properly-insured/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/Stuart-Siddall-7-2--1--1.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "Man in his 70s seriously injured after crash between car and pedestrian in Altrincham",
+     "title": "Altrincham FC offers free match tickets to men struggling with mental health",
      "excerpt": "",
-     "date": "20 Nov 2026",
+     "date": "29 Nov 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26749608.man-70s-seriously-injured-following-altrincham-crash/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21745791/",
+     "url": "https://www.messengernewspapers.co.uk/news/26765154.altrincham-fc-offers-free-tickets-support-mens-health/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21767173/",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "Woman fined £1,000 after being caught fly-tipping in Hale",
+     "title": "Q&A: Meet Withington Girls’ School new Head Tom Bennett",
      "excerpt": "",
-     "date": "17 Nov 2026",
-     "tag": "Nearby · Hale",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/17/woman-fined-1-000-after-being-caught-fly-tipping-in-hale/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/flytip-1.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Hale"
-    },
-    {
-     "title": "Plans unveiled for four new padel courts at Hale Barns hotel",
-     "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "28 Nov 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/23/plans-unveiled-for-four-new-padel-courts-at-hale-barns-hotel/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/main--1-.jpg",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/11/28/q-a-meet-withington-girls-school-new-head-tom-bennett/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/WGS-Tom-Bennett-photo--1-.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "First Look: 200 Degrees, George Street, Altrincham",
+     "excerpt": "",
+     "date": "26 Nov 2026",
+     "tag": "Nearby news",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/11/26/first-look-200-degrees-george-street-altrincham/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/IMG_0381.png",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Dunham Massey",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -689,7 +688,6 @@
    "feeds": [
     "Altrincham Today",
     "Manchester Evening News – Trafford",
-    "Manchester Evening News – Altrincham",
     "Messenger Newspapers"
    ],
    "feed_links": [
@@ -700,10 +698,6 @@
     {
      "name": "Manchester Evening News – Trafford",
      "url": "https://www.manchestereveningnews.co.uk/all-about/trafford?service=rss"
-    },
-    {
-     "name": "Manchester Evening News – Altrincham",
-     "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
     },
     {
      "name": "Messenger Newspapers",
@@ -811,44 +805,44 @@
   },
   "population": {
    "value": {
-    "residents": 1452,
-    "households": 564,
-    "household_size": 2.57,
+    "residents": 3095,
+    "households": 1191,
+    "household_size": 2.6,
     "age": [
      {
       "key": "0_14",
       "label": "Under 15",
-      "n": 246,
-      "pct": 16.9
+      "n": 601,
+      "pct": 19.4
      },
      {
       "key": "15_24",
       "label": "15–24",
-      "n": 127,
-      "pct": 8.7
+      "n": 292,
+      "pct": 9.4
      },
      {
       "key": "25_44",
       "label": "25–44",
-      "n": 283,
-      "pct": 19.5
+      "n": 690,
+      "pct": 22.3
      },
      {
       "key": "45_64",
       "label": "45–64",
-      "n": 436,
-      "pct": 30.0
+      "n": 857,
+      "pct": 27.7
      },
      {
       "key": "65",
       "label": "65 and over",
-      "n": 365,
-      "pct": 25.1
+      "n": 662,
+      "pct": 21.4
      }
     ]
    },
    "period": "Census 2021 (21 March 2021)",
-   "geography": "Dunham Massey — 1 census LSOA (2021)",
+   "geography": "Dunham Massey — 2 census LSOAs (2021)",
    "source": {
     "name": "ONS Census 2021 (Nomis) — Trafford Data Lab: Population & Households",
     "url": "https://www.trafforddatalab.io/accessible_graphics/census_2021_population_and_households_infographic.html",
@@ -856,6 +850,7 @@
    },
    "status": "low-confidence",
    "lsoas": [
+    "E01006074",
     "E01006087"
    ],
    "comparison": {
@@ -879,8 +874,8 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 1191000,
-     "sales_3y": 5,
+     "average_3y": 1325833,
+     "sales_3y": 6,
      "median_12m": null,
      "sales_12m": 1,
      "low_confidence": true
@@ -896,7 +891,7 @@
      "average_3y": 370000,
      "sales_3y": 5,
      "median_12m": null,
-     "sales_12m": 2,
+     "sales_12m": 1,
      "low_confidence": true
     },
     "flat": {
@@ -907,7 +902,7 @@
      "low_confidence": true
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Dunham Massey — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -928,6 +923,11 @@
      "year": 2024,
      "average": 722500,
      "sales": 8
+    },
+    {
+     "year": 2025,
+     "average": 1017000,
+     "sales": 5
     }
    ],
    "period": "2016–2025, calendar years",
@@ -970,7 +970,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 258,
+      "trips": 189,
       "school": false
      }
     ],
@@ -1018,7 +1018,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of the centre of Dunham Massey",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1095,23 +1095,23 @@
   },
   "tenure": {
    "value": {
-    "households": 564,
-    "owned": 403,
-    "shared": 6,
-    "social": 72,
-    "private": 83,
+    "households": 1191,
+    "owned": 768,
+    "shared": 15,
+    "social": 270,
+    "private": 138,
     "rent_free": 0,
-    "own_pct": 72.5,
-    "rent_pct": 27.5,
-    "owned_pct": 71.5,
-    "shared_pct": 1.1,
-    "social_pct": 12.8,
-    "private_pct": 14.7,
+    "own_pct": 65.7,
+    "rent_pct": 34.3,
+    "owned_pct": 64.5,
+    "shared_pct": 1.3,
+    "social_pct": 22.7,
+    "private_pct": 11.6,
     "rent_free_pct": 0.0,
-    "renters_per_100_owners": 38
+    "renters_per_100_owners": 52
    },
    "period": "Census 2021 (21 March 2021)",
-   "geography": "Dunham Massey — 1 census LSOA (2021)",
+   "geography": "Dunham Massey — 2 census LSOAs (2021)",
    "source": {
     "name": "ONS Census 2021, tenure (TS054) — How life has changed: Census 2021",
     "url": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000009/",
@@ -1136,14 +1136,14 @@
   },
   "transport_score": {
    "value": {
-    "overall": 44.0,
-    "public_transport": 49.2,
-    "walking": 33.7,
-    "cycling": 60.3,
-    "driving": 82.5
+    "overall": 55.2,
+    "public_transport": 58.1,
+    "walking": 48.6,
+    "cycling": 68.0,
+    "driving": 86.8
    },
    "period": "Connectivity metric 2025",
-   "geography": "Dunham Massey — mean of 1 LSOA",
+   "geography": "Dunham Massey — mean of 2 LSOAs",
    "source": {
     "name": "DfT Transport Connectivity Metric",
     "url": "https://www.gov.uk/government/publications/transport-connectivity-metric",
@@ -1153,10 +1153,11 @@
    "status": "low-confidence",
    "unit": "score out of 100",
    "lsoas": [
+    "E01006074",
     "E01006087"
    ],
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }
