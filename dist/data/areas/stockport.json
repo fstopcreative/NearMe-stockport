@@ -980,6 +980,19 @@
      "scope": "local"
     },
     {
+     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
      "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
      "date": "15 Dec 2026",
@@ -1015,19 +1028,6 @@
      "domain": "messengernewspapers.co.uk",
      "url": "https://www.messengernewspapers.co.uk/news/national/uk-today/26819581.bbc-weather-presenter-chris-fawkes-leaves-25-years/?ref=rss",
      "image": "https://www.messengernewspapers.co.uk/resources/images/19582576/",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "England prop Rodd signs new Sale contract",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzd96l2lzjmo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51b5/live/aa310080-f87b-11f1-8602-43a0ec90194e.jpg",
      "image_external": true,
      "scope": "nearby"
     }
@@ -1898,7 +1898,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-14",
+   "period": "Timetable downloaded 2026-12-15",
    "geography": "Stops within 1 km of each Stockport town centre",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
