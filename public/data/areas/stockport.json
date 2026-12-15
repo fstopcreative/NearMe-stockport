@@ -442,12 +442,180 @@
       "designated": "2005-01-01",
       "distance_mi": 0.9,
       "url": "https://www.planning.data.gov.uk/entity/44014582"
+     },
+     {
+      "name": "Davenport Park",
+      "designated": "1979-01-01",
+      "distance_mi": 1.2,
+      "url": "https://www.planning.data.gov.uk/entity/44014590"
+     },
+     {
+      "name": "Egerton Road/Frewland Ave, Davenport",
+      "designated": "1987-01-01",
+      "distance_mi": 1.4,
+      "url": "https://www.planning.data.gov.uk/entity/44014613"
+     },
+     {
+      "name": "Heaton Moor",
+      "designated": "1989-01-01",
+      "distance_mi": 1.4,
+      "url": "https://www.planning.data.gov.uk/entity/44014599"
+     },
+     {
+      "name": "Mauldeth Road",
+      "designated": "1989-01-01",
+      "distance_mi": 1.8,
+      "url": "https://www.planning.data.gov.uk/entity/44014606"
+     },
+     {
+      "name": "Heaton Mersey",
+      "designated": "1978-01-01",
+      "distance_mi": 1.9,
+      "url": "https://www.planning.data.gov.uk/entity/44014596"
+     },
+     {
+      "name": "Houldsworth",
+      "designated": "1981-01-01",
+      "distance_mi": 2.0,
+      "url": "https://www.planning.data.gov.uk/entity/44014600"
+     },
+     {
+      "name": "Bramall Park",
+      "designated": "2005-01-01",
+      "distance_mi": 2.4,
+      "url": "https://www.planning.data.gov.uk/entity/44014580"
+     },
+     {
+      "name": "Hatherlow Conservation Area",
+      "designated": "2006-01-01",
+      "distance_mi": 2.4,
+      "url": "https://www.planning.data.gov.uk/entity/44014609"
+     },
+     {
+      "name": "Brooklyn Crescent, Cheadle",
+      "designated": "1979-01-01",
+      "distance_mi": 2.5,
+      "url": "https://www.planning.data.gov.uk/entity/44014615"
+     },
+     {
+      "name": "Cheadle Village",
+      "designated": "1974-01-01",
+      "distance_mi": 2.5,
+      "url": "https://www.planning.data.gov.uk/entity/44014587"
+     },
+     {
+      "name": "Bramhall Lane South",
+      "designated": "2005-01-01",
+      "distance_mi": 2.7,
+      "url": "https://www.planning.data.gov.uk/entity/44014584"
+     },
+     {
+      "name": "Chadkirk Conservation Area",
+      "designated": "2006-01-01",
+      "distance_mi": 2.7,
+      "url": "https://www.planning.data.gov.uk/entity/44014585"
+     },
+     {
+      "name": "Church Lane, Romiley",
+      "designated": "1996-01-01",
+      "distance_mi": 2.9,
+      "url": "https://www.planning.data.gov.uk/entity/44014588"
+     },
+     {
+      "name": "Swann Lane/Hulme Hall Road/Hill Top Avenue",
+      "designated": "1984-01-01",
+      "distance_mi": 2.9,
+      "url": "https://www.planning.data.gov.uk/entity/44014611"
+     },
+     {
+      "name": "Greave Fold, Romiley",
+      "designated": "1996-01-01",
+      "distance_mi": 3.2,
+      "url": "https://www.planning.data.gov.uk/entity/44014612"
+     },
+     {
+      "name": "Barlow Fold, Romiley",
+      "designated": "1997-01-01",
+      "distance_mi": 3.4,
+      "url": "https://www.planning.data.gov.uk/entity/44014603"
+     },
+     {
+      "name": "Cheadle Royal Hospital",
+      "designated": "1995-01-01",
+      "distance_mi": 3.4,
+      "url": "https://www.planning.data.gov.uk/entity/44014586"
+     },
+     {
+      "name": "Gatley Village",
+      "designated": "1979-01-01",
+      "distance_mi": 3.4,
+      "url": "https://www.planning.data.gov.uk/entity/44014591"
+     },
+     {
+      "name": "Peak Forest Canal",
+      "designated": "2000-01-01",
+      "distance_mi": 3.5,
+      "url": "https://www.planning.data.gov.uk/entity/44014598"
+     },
+     {
+      "name": "Syddal Park",
+      "designated": "2005-01-01",
+      "distance_mi": 3.7,
+      "url": "https://www.planning.data.gov.uk/entity/44014594"
+     },
+     {
+      "name": "Station Road/Winnington Road",
+      "designated": "1988-01-01",
+      "distance_mi": 4.1,
+      "url": "https://www.planning.data.gov.uk/entity/44014614"
+     },
+     {
+      "name": "Marple Bridge",
+      "designated": "1974-01-01",
+      "distance_mi": 4.2,
+      "url": "https://www.planning.data.gov.uk/entity/44014610"
+     },
+     {
+      "name": "All Saints",
+      "designated": "2005-01-01",
+      "distance_mi": 4.3,
+      "url": "https://www.planning.data.gov.uk/entity/44014602"
+     },
+     {
+      "name": "Macclesfield Canal",
+      "designated": "2000-01-01",
+      "distance_mi": 4.3,
+      "url": "https://www.planning.data.gov.uk/entity/44014601"
+     },
+     {
+      "name": "Compstall",
+      "designated": "1974-01-01",
+      "distance_mi": 4.7,
+      "url": "https://www.planning.data.gov.uk/entity/44014607"
+     },
+     {
+      "name": "Mill Brow",
+      "designated": "1978-01-01",
+      "distance_mi": 5.2,
+      "url": "https://www.planning.data.gov.uk/entity/44014608"
+     },
+     {
+      "name": "Mellor/Moor End",
+      "designated": "1978-01-01",
+      "distance_mi": 5.7,
+      "url": "https://www.planning.data.gov.uk/entity/44014605"
+     },
+     {
+      "name": "Brook Bottom - Joint designation with High Peak Bo",
+      "designated": "1976-01-01",
+      "distance_mi": 5.9,
+      "url": "https://www.planning.data.gov.uk/entity/44014579"
      }
     ],
-    "count": 9
+    "count": 37
    },
    "period": "Current designations",
-   "geography": "Stockport — within 1.5 km of the centre",
+   "geography": "Stockport — all conservation areas",
    "source": {
     "name": "Planning Data — conservation areas (MHCLG)",
     "url": "https://www.planning.data.gov.uk/dataset/conservation-area",
@@ -526,21 +694,11 @@
   },
   "development_sites": {
    "value": {
-    "count": 209,
-    "homes": 8692,
-    "hectares": 232.8,
-    "permissioned": 107,
+    "count": 103,
+    "homes": 4055,
+    "hectares": 175.3,
+    "permissioned": 64,
     "sites": [
-     {
-      "name": "Owen's Park + Oak House + Woolton Hall, UoM Fallowfield Campus, Wilmslow Road, M14 6HD (STUDENT)",
-      "ref": "138126/OO/2023",
-      "homes": 1351,
-      "hectares": 9.480039,
-      "status": "Not stated",
-      "permission_date": "2024-01-19",
-      "distance_mi": null,
-      "url": "https://experience.arcgis.com/experience/a04a4638528147cfa12780e245ffdd21/"
-     },
      {
       "name": "Woodford Aerodrome, Chester Road, Woodford, Stockport, SK7 1QR",
       "ref": "SKB0099",
@@ -550,26 +708,6 @@
       "permission_date": "2015-01-21",
       "distance_mi": null,
       "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Former Two Trees School, 101 Two Trees Lane, Denton, M34 7QL",
-      "ref": "H-DENSTH-022",
-      "homes": 274,
-      "hectares": 7.83,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": null,
-      "url": "https://www.tameside.gov.uk/planning/brownfieldregister/h-densth-022.pdf"
-     },
-     {
-      "name": "Bus Depot Princess Road",
-      "ref": "113982/FO/2016",
-      "homes": 258,
-      "hectares": 2.44,
-      "status": "Permission granted",
-      "permission_date": "2016-12-16",
-      "distance_mi": null,
-      "url": "https://mappinggm.org.uk/gmodin/"
      },
      {
       "name": "Meadow Mill Water Street Portwood SK1 2BX",
@@ -582,26 +720,6 @@
       "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
      },
      {
-      "name": "Toast Rack building, Wilmslow Road",
-      "ref": "111282",
-      "homes": 210,
-      "hectares": 1.22,
-      "status": "Permission granted",
-      "permission_date": "2016-08-01",
-      "distance_mi": null,
-      "url": "https://mappinggm.org.uk/gmodin/"
-     },
-     {
-      "name": "Toast Rack building, Wilmslow Road",
-      "ref": "111282/FO/2016/S1",
-      "homes": 210,
-      "hectares": 1.219237,
-      "status": "Permission granted",
-      "permission_date": "2016-08-01",
-      "distance_mi": null,
-      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.447254/-2.21733"
-     },
-     {
       "name": "Stockport Interchange, Chestergate, Stockport, SK1 1NP",
       "ref": "SKB0100",
       "homes": 196,
@@ -610,10 +728,60 @@
       "permission_date": "2019-10-16",
       "distance_mi": null,
       "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+     },
+     {
+      "name": "Sim Chem House, Warren Road, Cheadle Hulme, Stockport, SK8 5BR",
+      "ref": "SKB0002",
+      "homes": 184,
+      "hectares": 0.66,
+      "status": "Permission granted",
+      "permission_date": "2017-01-03",
+      "distance_mi": null,
+      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+     },
+     {
+      "name": "Springmount Mill, Northgate Road, Stockport",
+      "ref": "SKB0054",
+      "homes": 175,
+      "hectares": 0.77,
+      "status": "Permission granted",
+      "permission_date": "2018-09-28",
+      "distance_mi": null,
+      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+     },
+     {
+      "name": "Factories at Compstall Village, Andrew Street, Romiley",
+      "ref": "SKB0060",
+      "homes": 160,
+      "hectares": 3.33,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": null,
+      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+     },
+     {
+      "name": "Former Cheadle Brickwork Site, Adswood Road, Cheadle Hulme",
+      "ref": "SKB0061",
+      "homes": 160,
+      "hectares": 9.33,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": null,
+      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+     },
+     {
+      "name": "Offerton Industrial Estate, Hempshaw Lane, Offerton, Stockport, SK2 5TJ",
+      "ref": "SKB0067",
+      "homes": 144,
+      "hectares": 3.15,
+      "status": "Permission granted",
+      "permission_date": "2018-12-21",
+      "distance_mi": null,
+      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
      }
     ]
    },
-   "period": "Council brownfield land registers (entries up to 2025-09)",
+   "period": "Council brownfield land registers (entries up to 2020-12)",
    "geography": "Stockport (borough)",
    "source": {
     "name": "Planning Data — brownfield land registers (MHCLG)",
@@ -760,6 +928,45 @@
   "news": {
    "value": [
     {
+     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Stockport",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Football star heaps praise on 'important' Stockport bar during special visit",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Stockport",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/football-star-heaps-praise-important-35057613",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057760.ece/ALTERNATES/s615/1_AMR_MEN_151226_OMP_03.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Fears three Stockport villages could soon start to merge",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Manchester Evening News – Stockport",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/fears-three-stockport-villages-could-35055510",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055573.ece/ALTERNATES/s615/0_Branhallmvox-pop.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
      "title": "Husband who drugged and abused wife denies telling defendant he and wife were 'playing out a fantasy'",
      "excerpt": "",
      "date": "14 Dec 2026",
@@ -773,98 +980,59 @@
      "scope": "local"
     },
     {
-     "title": "CCTV image released after man attacked in Stockport suburb",
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
-     "date": "13 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Stockport",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cctv-image-released-after-man-35049325",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35049466.ece/ALTERNATES/s615/0_Untitled-13-December-2026-at-113838jpeg.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "'I knew my life had just ended': Everything new heard in trial of nine men after husband drugged and raped wife for 20 years",
-     "excerpt": "",
-     "date": "13 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Stockport",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/i-knew-life-just-ended-35045040",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34972510.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image2.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "New £22m hub opens in Stockport town people are saying is massive and well posh",
-     "excerpt": "",
-     "date": "11 Dec 2026",
-     "tag": "Planning",
-     "tone": "accent",
-     "source": "Manchester Evening News – Stockport",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/new-22m-hub-opens-stockport-35045575",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35045864.ece/ALTERNATES/s615/0_The-new-pilates-studio-in-the-Marple-hub.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
-     "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "10 areas of Greater Manchester where house prices have plummeted",
+     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
      "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "The council worker who walked away with £900,000, and the antiquated systems that made it easy",
+     "title": "Third BBC presenter leaves after 25 years amid broadcaster cuts",
      "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/council-worker-who-walked-away-35055276",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055255.ece/ALTERNATES/s615/0_richard-shaw.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/national/uk-today/26819581.bbc-weather-presenter-chris-fawkes-leaves-25-years/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19582576/",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Christmas ‘light and noise’ disruption for residents as new train station work intensifies",
+     "title": "England prop Rodd signs new Sale contract",
      "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/christmas-light-noise-disruption-residents-35055733",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055732.ece/ALTERNATES/s615/0_gol15.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzd96l2lzjmo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51b5/live/aa310080-f87b-11f1-8602-43a0ec90194e.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-14",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Stockport",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1156,8 +1324,8 @@
    "value": [
     {
      "year": 2016,
-     "average": 234241,
-     "sales": 5109
+     "average": 234321,
+     "sales": 5111
     },
     {
      "year": 2017,
@@ -1171,8 +1339,8 @@
     },
     {
      "year": 2019,
-     "average": 263977,
-     "sales": 4749
+     "average": 264016,
+     "sales": 4750
     },
     {
      "year": 2020,
@@ -1820,5 +1988,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

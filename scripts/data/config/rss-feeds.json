@@ -61,6 +61,56 @@
       "name": "Manchester Evening News – Hazel Grove",
       "url": "https://www.manchestereveningnews.co.uk/all-about/hazel-grove?service=rss",
       "verified": true
+    },
+    "cheshire-live": {
+      "name": "Cheshire Live – Chester & Cheshire news",
+      "url": "https://www.cheshire-live.co.uk/news/chester-cheshire-news/?service=rss",
+      "verified": true
+    },
+    "knutsford-guardian": {
+      "name": "Knutsford Guardian",
+      "url": "https://www.knutsfordguardian.co.uk/news/rss/",
+      "verified": true
+    },
+    "cheshire-live-crewe": {
+      "name": "Cheshire Live – Crewe",
+      "url": "https://www.cheshire-live.co.uk/all-about/crewe?service=rss",
+      "verified": true
+    },
+    "cheshire-live-macclesfield": {
+      "name": "Cheshire Live – Macclesfield",
+      "url": "https://www.cheshire-live.co.uk/all-about/macclesfield?service=rss",
+      "verified": true
+    },
+    "cheshire-live-wilmslow": {
+      "name": "Cheshire Live – Wilmslow",
+      "url": "https://www.cheshire-live.co.uk/all-about/wilmslow?service=rss",
+      "verified": true
+    },
+    "cheshire-live-nantwich": {
+      "name": "Cheshire Live – Nantwich",
+      "url": "https://www.cheshire-live.co.uk/all-about/nantwich?service=rss",
+      "verified": true
+    },
+    "cheshire-live-congleton": {
+      "name": "Cheshire Live – Congleton",
+      "url": "https://www.cheshire-live.co.uk/all-about/congleton?service=rss",
+      "verified": true
+    },
+    "cheshire-live-sandbach": {
+      "name": "Cheshire Live – Sandbach",
+      "url": "https://www.cheshire-live.co.uk/all-about/sandbach?service=rss",
+      "verified": true
+    },
+    "cheshire-live-knutsford": {
+      "name": "Cheshire Live – Knutsford",
+      "url": "https://www.cheshire-live.co.uk/all-about/knutsford?service=rss",
+      "verified": true
+    },
+    "cheshire-live-poynton": {
+      "name": "Cheshire Live – Poynton",
+      "url": "https://www.cheshire-live.co.uk/all-about/poynton?service=rss",
+      "verified": true
     }
   },
   "generalFallbackFeeds": [
@@ -444,6 +494,199 @@
         "Marple Bridge",
         "High Lane",
         "Mellor"
+      ]
+    },
+    {
+      "id": "wilmslow",
+      "feeds": [
+        "cheshire-live-wilmslow",
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Wilmslow",
+        "Handforth",
+        "Styal",
+        "Dean Row"
+      ]
+    },
+    {
+      "id": "alderley-edge",
+      "feeds": [
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Alderley Edge",
+        "Nether Alderley",
+        "Chorley"
+      ]
+    },
+    {
+      "id": "knutsford",
+      "feeds": [
+        "cheshire-live-knutsford",
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Knutsford",
+        "Mobberley",
+        "Tatton"
+      ]
+    },
+    {
+      "id": "poynton",
+      "feeds": [
+        "cheshire-live-poynton",
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Poynton",
+        "Adlington",
+        "Pott Shrigley"
+      ]
+    },
+    {
+      "id": "disley",
+      "feeds": [
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Disley",
+        "Lyme Park",
+        "Newtown"
+      ]
+    },
+    {
+      "id": "bollington",
+      "feeds": [
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Bollington",
+        "Kerridge",
+        "Rainow"
+      ]
+    },
+    {
+      "id": "macclesfield",
+      "feeds": [
+        "cheshire-live-macclesfield",
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Macclesfield",
+        "Tytherington",
+        "Hurdsfield",
+        "Broken Cross",
+        "Prestbury"
+      ]
+    },
+    {
+      "id": "holmes-chapel",
+      "feeds": [
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Holmes Chapel",
+        "Dane Valley",
+        "Brereton"
+      ]
+    },
+    {
+      "id": "congleton",
+      "feeds": [
+        "cheshire-live-congleton",
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Congleton",
+        "Astbury",
+        "Mossley"
+      ]
+    },
+    {
+      "id": "sandbach",
+      "feeds": [
+        "cheshire-live-sandbach",
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Sandbach",
+        "Elworth",
+        "Wheelock",
+        "Ettiley Heath"
+      ]
+    },
+    {
+      "id": "alsager",
+      "feeds": [
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Alsager",
+        "Odd Rode",
+        "Scholar Green"
+      ]
+    },
+    {
+      "id": "haslington",
+      "feeds": [
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Haslington",
+        "Winterley"
+      ]
+    },
+    {
+      "id": "crewe",
+      "feeds": [
+        "cheshire-live-crewe",
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Crewe",
+        "Wistaston",
+        "Shavington",
+        "Willaston"
+      ]
+    },
+    {
+      "id": "nantwich",
+      "feeds": [
+        "cheshire-live-nantwich",
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Nantwich",
+        "Stapeley",
+        "Willaston",
+        "Acton"
+      ]
+    },
+    {
+      "id": "audlem",
+      "feeds": [
+        "cheshire-live",
+        "knutsford-guardian"
+      ],
+      "match": [
+        "Audlem",
+        "Hankelow",
+        "Buerton"
       ]
     }
   ]

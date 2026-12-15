@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 6.6,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 2.4,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Heaton Moor — wards: Heatons North",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,21 +44,36 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 194,
-   "previous": 422022,
+   "sample": 193,
+   "previous": 424529,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
-   "value": null,
-   "period": null,
-   "geography": null,
-   "source": null,
-   "status": "error",
-   "note": "planning_data failed: GET https://www.planning.data.gov.uk/entity.json?dataset=listed-building&limit=500&offset=0&geometry=POLYGON%28%28-2.478+53.357%2C+-2.253+53.357%2C+-2.253+53.48"
+   "value": {
+    "inside": [],
+    "nearby": [
+     {
+      "name": "Manchester AQMA",
+      "url": "https://uk-air.defra.gov.uk/aqma/details?aqma_ref="
+     },
+     {
+      "name": "Stockport AQMA",
+      "url": "https://uk-air.defra.gov.uk/aqma/details?aqma_ref="
+     }
+    ]
+   },
+   "period": "Current declarations",
+   "geography": "within 1.5 km of the centre of Heaton Moor",
+   "source": {
+    "name": "Defra air quality management areas (via Planning Data)",
+    "url": "https://www.planning.data.gov.uk/dataset/air-quality-management-area",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok"
   },
   "average_price": {
-   "value": 449912,
-   "period": "12 months to 31 Aug 2026",
+   "value": 434560,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Heaton Moor — wards: Heatons North",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -67,31 +82,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 194,
-   "median": 392500
+   "sample": 193,
+   "median": 372500
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1125,
-    "change_12m": 5.4,
+    "month": "2026-10",
+    "monthly": 1130,
+    "change_12m": 5.7,
     "by_beds": {
-     "one": 816,
-     "two": 1042,
-     "three": 1273,
-     "four_plus": 1754
+     "one": 818,
+     "two": 1047,
+     "three": 1279,
+     "four_plus": 1762
     },
     "by_type": {
-     "detached": 1568,
-     "semi": 1230,
-     "terraced": 1125,
-     "flat": 957
+     "detached": 1574,
+     "semi": 1236,
+     "terraced": 1130,
+     "flat": 960
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 778
-     },
      {
       "month": "2021-11",
       "rent": 778
@@ -327,14 +338,18 @@
      {
       "month": "2026-09",
       "rent": 1125
+     },
+     {
+      "month": "2026-10",
+      "rent": 1130
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Stockport (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -363,12 +378,46 @@
    "note": "Check a specific property with a coal mining report before buying."
   },
   "conservation_areas": {
-   "value": null,
-   "period": null,
-   "geography": null,
-   "source": null,
-   "status": "error",
-   "note": "conservation failed: GET https://www.planning.data.gov.uk/entity.json?organisation_entity=347&dataset=conservation-area&limit=100 failed: HTTP Error 503: Service Temporarily Unavail"
+   "value": {
+    "centre_inside": [
+     "Heaton Moor"
+    ],
+    "nearby": [
+     {
+      "name": "Heaton Moor",
+      "designated": "1989-01-01",
+      "distance_mi": 0.0,
+      "url": "https://www.planning.data.gov.uk/entity/44014599"
+     },
+     {
+      "name": "Mauldeth Road",
+      "designated": "1989-01-01",
+      "distance_mi": 0.5,
+      "url": "https://www.planning.data.gov.uk/entity/44014606"
+     },
+     {
+      "name": "Green Lane",
+      "designated": "2005-01-01",
+      "distance_mi": 0.6,
+      "url": "https://www.planning.data.gov.uk/entity/44014582"
+     },
+     {
+      "name": "Heaton Mersey",
+      "designated": "1978-01-01",
+      "distance_mi": 1.1,
+      "url": "https://www.planning.data.gov.uk/entity/44014596"
+     }
+    ],
+    "count": 4
+   },
+   "period": "Current designations",
+   "geography": "Heaton Moor — within 1.5 km of the centre",
+   "source": {
+    "name": "Planning Data — conservation areas (MHCLG)",
+    "url": "https://www.planning.data.gov.uk/dataset/conservation-area",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok"
   },
   "crime_groups": {
    "value": [
@@ -440,24 +489,115 @@
    "note": "Police recorded crime excluding fraud. Greater Manchester Police does not publish street-level data to police.uk, so this is a borough-wide figure."
   },
   "development_sites": {
-   "value": null,
-   "period": null,
-   "geography": null,
-   "source": null,
-   "status": "error",
-   "note": "planning_data failed: GET https://www.planning.data.gov.uk/entity.json?dataset=listed-building&limit=500&offset=0&geometry=POLYGON%28%28-2.478+53.357%2C+-2.253+53.357%2C+-2.253+53.48"
+   "value": {
+    "count": 12,
+    "homes": 206,
+    "hectares": 3.9,
+    "permissioned": 7,
+    "sites": [
+     {
+      "name": "The Rope Works, Stanbank Street, South Reddish",
+      "ref": "SKB0055",
+      "homes": 34,
+      "hectares": 0.26,
+      "status": "Permission granted",
+      "permission_date": "2018-02-28",
+      "distance_mi": 0.8,
+      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+     },
+     {
+      "name": "237 Didsbury Road, SK4 2AA",
+      "ref": "SKB0094",
+      "homes": 34,
+      "hectares": 1.36,
+      "status": "Pending decision",
+      "permission_date": null,
+      "distance_mi": 0.8,
+      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+     },
+     {
+      "name": "Christchurch, Burnage Lane",
+      "ref": "109838/FO/2015/S2",
+      "homes": 21,
+      "hectares": 0.19,
+      "status": "Permission granted",
+      "permission_date": "2016-02-04",
+      "distance_mi": 0.8,
+      "url": "https://mappinggm.org.uk/gmodin/"
+     },
+     {
+      "name": "Former Green End Pub, Mauldeth Road",
+      "ref": "109304/FO/2015/S2",
+      "homes": 20,
+      "hectares": 0.37,
+      "status": "Permission granted",
+      "permission_date": "2015-11-12",
+      "distance_mi": 0.7,
+      "url": "https://mappinggm.org.uk/gmodin/"
+     },
+     {
+      "name": "Land off Stitch Lane, Heaton Norris, Stockport, SK4 1HS",
+      "ref": "SKB0045",
+      "homes": 17,
+      "hectares": 0.34,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.8,
+      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+     },
+     {
+      "name": "Burnage Library",
+      "ref": "Burn2400",
+      "homes": 15,
+      "hectares": 0.11856,
+      "status": "Not stated",
+      "permission_date": null,
+      "distance_mi": 0.8,
+      "url": "https://experience.arcgis.com/experience/a04a4638528147cfa12780e245ffdd21/"
+     },
+     {
+      "name": "Community Centre, Burnage Lane",
+      "ref": "Burn2401",
+      "homes": 15,
+      "hectares": 0.140061,
+      "status": "Not stated",
+      "permission_date": null,
+      "distance_mi": 0.9,
+      "url": "https://experience.arcgis.com/experience/a04a4638528147cfa12780e245ffdd21/"
+     },
+     {
+      "name": "Santiadd House Burnage Lane Burnage Manchester M19 1EN",
+      "ref": "105462/FO/2014/S2",
+      "homes": 13,
+      "hectares": 0.2,
+      "status": "Permission granted",
+      "permission_date": "2014-09-26",
+      "distance_mi": 0.9,
+      "url": "https://mappinggm.org.uk/gmodin/"
+     }
+    ]
+   },
+   "period": "Council brownfield land registers (entries up to 2024-11)",
+   "geography": "within 1.5 km of the centre of Heaton Moor",
+   "source": {
+    "name": "Planning Data — brownfield land registers (MHCLG)",
+    "url": "https://www.planning.data.gov.uk/dataset/brownfield-land",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "note": "Sites councils consider suitable for housing; capacity is the maximum net number of homes where stated."
   },
   "earnings": {
    "value": {
-    "annual": 39318,
-    "previous": 37533,
-    "change_pct": 4.8,
+    "annual": 41289,
+    "previous": 39620,
+    "change_pct": 4.2,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Stockport residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -469,12 +609,22 @@
    "note": "Median gross annual pay of full-time employees living in the area (ONS ASHE, resident analysis)."
   },
   "flood_zones": {
-   "value": null,
-   "period": null,
-   "geography": null,
-   "source": null,
-   "status": "error",
-   "note": "planning_data failed: GET https://www.planning.data.gov.uk/entity.json?dataset=listed-building&limit=500&offset=0&geometry=POLYGON%28%28-2.478+53.357%2C+-2.253+53.357%2C+-2.253+53.48"
+   "value": {
+    "centre_zone": 1,
+    "zone2_nearby": 0,
+    "zone3_nearby": 0,
+    "radius_km": 1.0,
+    "borough": false
+   },
+   "period": "Current flood map for planning",
+   "geography": "Centre of Heaton Moor and land within 1 km",
+   "source": {
+    "name": "Environment Agency Flood Zones 2 and 3 (via Planning Data)",
+    "url": "https://www.planning.data.gov.uk/dataset/flood-risk-zone",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "note": "Flood Zone 1 = low probability, 2 = medium, 3 = high (rivers and the sea). Surface water risk is not included."
   },
   "ground": {
    "value": {
@@ -518,10 +668,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 319016,
-    "growth": 3.9
+    "average": 321895,
+    "growth": 5.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Stockport (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -533,10 +683,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -574,59 +724,59 @@
   "news": {
    "value": [
     {
-     "title": "Manchester trial day seven LIVE as nine men on trial after husband drugged and raped wife",
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34843737.ece/ALTERNATES/s615/3_Trial1.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Three men charged after attempted burglaries in Stockport",
-     "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/three-men-charged-after-attempted-34889268",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34889296.ece/ALTERNATES/s615/0_IBP_NEC_260722police_02JPG.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Carrick's Man Utd future to be decided at Wednesday meeting",
-     "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "BBC News – Manchester",
      "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmy0r041ed0po?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dcf/live/306777b0-dc8e-11f1-8a0c-79d3a3fe49e0.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Never seen conditions like it, says Alty's Kosylo",
+     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm3vqv272g7wo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1364/live/2720f990-dce5-11f1-a8e1-e3454837ffc6.jpg",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Third BBC presenter leaves after 25 years amid broadcaster cuts",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/national/uk-today/26819581.bbc-weather-presenter-chris-fawkes-leaves-25-years/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19582576/",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Heaton Moor",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -685,7 +835,7 @@
      "type": "Park",
      "dist_mi": 0.1,
      "tone": "--ax-viz-emerald",
-     "ll": "53.42292,-2.18729",
+     "ll": "53.42294,-2.18726",
      "dist": "0.1 mi"
     },
     {
@@ -753,12 +903,52 @@
    "status": "ok"
   },
   "planning_constraints": {
-   "value": null,
-   "period": null,
-   "geography": null,
-   "source": null,
-   "status": "error",
-   "note": "planning_data failed: GET https://www.planning.data.gov.uk/entity.json?dataset=listed-building&limit=500&offset=0&geometry=POLYGON%28%28-2.478+53.357%2C+-2.253+53.357%2C+-2.253+53.48"
+   "value": [
+    {
+     "label": "Listed buildings",
+     "meta": "Grade II: 15",
+     "value": "15"
+    },
+    {
+     "label": "Green Belt",
+     "meta": "Centre of the area",
+     "value": "No"
+    },
+    {
+     "label": "Article 4 directions",
+     "meta": "Green Lane, Heaton Mersey, Heaton Moor Road, Mauldeth Road",
+     "value": "4"
+    },
+    {
+     "label": "Tree preservation zones",
+     "meta": null,
+     "value": "80"
+    },
+    {
+     "label": "Scheduled monuments",
+     "meta": "Peel Moat",
+     "value": "1"
+    }
+   ],
+   "period": "Current designations",
+   "geography": "within 1.5 km of the centre of Heaton Moor",
+   "source": {
+    "name": "Planning Data — listed buildings, Article 4, Green Belt, TPO, scheduled monuments (MHCLG / Historic England)",
+    "url": "https://www.planning.data.gov.uk/",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "listed": {
+    "total": 15,
+    "I": 0,
+    "II*": 0,
+    "II": 15,
+    "notable": []
+   },
+   "green_belt": false,
+   "article4": 4,
+   "tpo": 80,
+   "scheduled_monuments": 1
   },
   "population": {
    "value": {
@@ -841,35 +1031,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 664500,
-     "sales_3y": 89,
-     "median_12m": 651750,
-     "sales_12m": 26,
+     "average_3y": 664425,
+     "sales_3y": 86,
+     "median_12m": 663500,
+     "sales_12m": 23,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 500090,
-     "sales_3y": 221,
-     "median_12m": 485000,
-     "sales_12m": 81,
+     "average_3y": 497622,
+     "sales_3y": 220,
+     "median_12m": 478500,
+     "sales_12m": 78,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 429206,
-     "sales_3y": 87,
-     "median_12m": 355000,
-     "sales_12m": 34,
+     "average_3y": 425292,
+     "sales_3y": 89,
+     "median_12m": 385024,
+     "sales_12m": 33,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 208062,
-     "sales_3y": 177,
-     "median_12m": 205000,
-     "sales_12m": 53,
+     "average_3y": 207922,
+     "sales_3y": 183,
+     "median_12m": 210000,
+     "sales_12m": 59,
      "low_confidence": false
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Heaton Moor — wards: Heatons North",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -972,33 +1162,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 1543,
-      "school": false
-     },
-     {
-      "number": "7",
-      "from": "Stockport",
-      "to": "Ashton-under-Lyne",
-      "via": [
-       "Gorton"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 197,
-      "school": false
-     },
-     {
-      "number": "42A",
-      "from": "Manchester, Piccadilly Gardens",
-      "to": "Reddis",
-      "via": [
-       "Didsbury"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 177,
+      "trips": 4316,
       "school": false
      },
      {
@@ -1011,7 +1175,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 170,
+      "trips": 498,
       "school": false
      },
      {
@@ -1022,7 +1186,33 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 166,
+      "trips": 410,
+      "school": false
+     },
+     {
+      "number": "7",
+      "from": "Stockport",
+      "to": "Ashton-under-Lyne",
+      "via": [
+       "Gorton"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 391,
+      "school": false
+     },
+     {
+      "number": "42A",
+      "from": "Manchester, Piccadilly Gardens",
+      "to": "Reddis",
+      "via": [
+       "Didsbury"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 343,
       "school": false
      },
      {
@@ -1033,7 +1223,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 17,
+      "trips": 34,
       "school": false
      },
      {
@@ -1077,7 +1267,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": true
      },
      {
@@ -1133,7 +1323,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Heaton Moor",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1145,13 +1335,13 @@
   },
   "schools": {
    "value": {
-    "score": 7.0,
+    "score": 7.6,
     "schools": 5,
     "mix": {
      "outstanding": 0,
      "good": 4,
-     "report": 0,
-     "below": 1,
+     "report": 1,
+     "below": 0,
      "none": 0
     },
     "nearest": [
@@ -1172,7 +1362,7 @@
       "url": ""
      },
      {
-      "name": "Tithe Barn Primary School",
+      "name": "The Learning Together Federation Tithe Barn Primary School and Freshfield Nursery School",
       "phase": "Primary",
       "distance_mi": 0.5,
       "grade": "Good",
@@ -1191,19 +1381,19 @@
       "name": "Priestnall School",
       "phase": "Secondary",
       "distance_mi": 0.7,
-      "grade": "Requires improvement",
-      "date": "2019-11-24",
+      "grade": "Strong standard",
+      "date": "2026-10-20",
       "url": ""
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Heaton Moor",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1284,5 +1474,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

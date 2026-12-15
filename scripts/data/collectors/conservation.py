@@ -12,7 +12,7 @@ API = 'https://www.planning.data.gov.uk/entity.json'
 RADIUS_M = 1500
 # planning.data.gov.uk organisation entities. A borough missing from here falls
 # back to the centre circle (see collect), so adding one is an improvement, not a fix.
-ORG = {'Trafford': 347, 'Warrington': 385}
+ORG = {'Trafford': 347, 'Stockport': 299, 'Cheshire East': 79, 'Warrington': 385}
 
 
 def query(**params):

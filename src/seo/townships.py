@@ -38,6 +38,7 @@ ENQUIRY = PW_URL + '#partywall-enquiry'
 TRAFFORD_PLANNING = 'https://pa.trafford.gov.uk/online-applications/'
 WARRINGTON_PLANNING = 'https://www.warrington.gov.uk/planning'
 STOCKPORT_PLANNING = 'https://planning.stockport.gov.uk/PlanningData-live/'
+CHESHIRE_EAST_PLANNING = 'https://www.cheshireeast.gov.uk/planning/planning.aspx'
 
 # Everything that changes with the local authority. A borough listed here gets its
 # own hub page; areas carry the council name, planning register and ISO region from it.
@@ -52,6 +53,11 @@ BOROUGHS = {
                       lead='Corelain\'s Party Wall surveyors cover the whole of Stockport, from the Heatons and Cheadle '
                            'to Offerton, Hazel Grove, Bramhall and Marple. Choose your area for local advice on notices, '
                            'awards and the projects we see most.'),
+    'Cheshire East': dict(council='Cheshire East Council', planning=CHESHIRE_EAST_PLANNING, region='GB-CHE',
+                          address_region='Cheshire',
+                          lead='Corelain\'s Party Wall surveyors cover Cheshire East, from Wilmslow, Alderley Edge and '
+                               'Knutsford through Macclesfield and Congleton to Sandbach, Crewe and Nantwich. Choose '
+                               'your area for local advice on notices, awards and the projects we see most.'),
     'Warrington': dict(council='Warrington Borough Council', planning=WARRINGTON_PLANNING, region='GB-WRT',
                        address_region='Cheshire',
                        lead='Corelain\'s Party Wall surveyors cover Warrington.'),

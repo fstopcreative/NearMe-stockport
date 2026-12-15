@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 5.4,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 4.6,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 2698,
-   "previous": 435788,
+   "sample": 2731,
+   "previous": 440117,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -80,8 +80,8 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 459437,
-   "period": "12 months to 31 Aug 2026",
+   "value": 460562,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -90,31 +90,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 2698,
-   "median": 381200
+   "sample": 2731,
+   "median": 382500
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -350,14 +346,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -605,7 +605,7 @@
   "development_sites": {
    "value": {
     "count": 62,
-    "homes": 1840,
+    "homes": 3836,
     "hectares": 45.0,
     "permissioned": 37,
     "sites": [
@@ -618,6 +618,26 @@
       "permission_date": null,
       "distance_mi": null,
       "url": "https://mappinggm.org.uk/gmodin"
+     },
+     {
+      "name": "Pomona Docks II, Pomona Stand, Old Trafford",
+      "ref": "1848-2",
+      "homes": 546,
+      "hectares": 1.62,
+      "status": "Permission granted",
+      "permission_date": "2007-05-04",
+      "distance_mi": null,
+      "url": "https://mappinggm.org.uk/gmodin"
+     },
+     {
+      "name": "Trafford Plaza, 73 Seymour Grove, Old Trafford, M16 0LD",
+      "ref": "2310-02",
+      "homes": 174,
+      "hectares": 0.57,
+      "status": "Permission granted",
+      "permission_date": "2019-07-26",
+      "distance_mi": null,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.459722/-2.2746112"
      },
      {
       "name": "Land at Talbot Road, Stretford",
@@ -650,44 +670,24 @@
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
-      "name": "Former School and Red Brook Public House, Oak Road, Partington",
-      "ref": "1561",
-      "homes": 89,
-      "hectares": 1.5,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": null,
-      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.411341/-2.4335983"
-     },
-     {
-      "name": "Clarendon House, Stamford New Road, Altrincham, WA14 1BY",
-      "ref": "2144",
-      "homes": 60,
-      "hectares": 0.11,
+      "name": "Globe Trading Estate, 88-118 Chorlton Road, Old Trafford, M15 4AL",
+      "ref": "1888",
+      "homes": 107,
+      "hectares": 1.72,
       "status": "Permission granted",
-      "permission_date": "2016-12-08",
+      "permission_date": "2013-04-11",
       "distance_mi": null,
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
-      "name": "Simpsons Food Factory, Stretford Road, M41 9WH",
-      "ref": "1501",
-      "homes": 58,
-      "hectares": 0.78,
-      "status": "Permission granted",
-      "permission_date": "2017-03-23",
-      "distance_mi": null,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Trafford Magistrates' Court, Ashton Lane, Sale, M33 7NR",
-      "ref": "2369",
-      "homes": 50,
-      "hectares": 1.03,
+      "name": "Petrol Station and adj land at 499 Chester Road, Stretford",
+      "ref": "2234",
+      "homes": 106,
+      "hectares": 0.23,
       "status": "No permission yet",
-      "permission_date": null,
+      "permission_date": "2016-02-29",
       "distance_mi": null,
-      "url": "https://mappinggm.org.uk/gmodin"
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.463632/-2.2707202"
      }
     ]
    },
@@ -804,15 +804,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -883,10 +883,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -898,10 +898,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -939,111 +939,111 @@
   "news": {
    "value": [
     {
-     "title": "Boy, 15, arrested on suspicion of knife possession after Timperley incident",
+     "title": "Three Altrincham sites earmarked for new homes as Trafford submits development plan to Government",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
+     "date": "15 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/boy-15-arrested-on-suspicion-of-knife-possession-after-timperley-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/brook.png",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/15/three-altrincham-sites-earmarked-for-new-homes-as-trafford-submits-development-plan-to-government/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/NewStreet_Altrincham_View01--1-.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Altrincham man among 16 charged with violent disorder following football-related incident",
+     "title": "Taxi driver banned after illegally picking up passengers near Old Trafford",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/altrincham-man-among-16-charged-with-violent-disorder-following-football-related-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/police-e1600072420681--1--1--1-.webp",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Trafford residents celebrate winning £1,000 in latest Postcode Lottery prize",
-     "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26714179.trafford-residents-win-1-000-postcode-lottery-draw/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21693559/",
+     "url": "https://www.messengernewspapers.co.uk/news/26816585.taxi-driver-banned-illegal-pick-up-near-old-trafford/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21132919/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "What are your Trafford neighbours planning? Latest applications revealed",
+     "title": "What's being planned near you? Latest Trafford planning applications",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Planning",
      "tone": "accent",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26712480.trafford-planning-applications-include-plans-120-homes/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/18954988/",
+     "url": "https://www.messengernewspapers.co.uk/news/26816099.trafford-councils-latest-planning-applications-revealed/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Manchester trial day seven LIVE as nine men on trial after husband drugged and raped wife",
+     "title": "Trafford's development blueprint for 19,000 new homes submitted",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34843737.ece/ALTERNATES/s615/3_Trial1.jpg",
+     "date": "15 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26816545.trafford-development-plan-19-000-homes-submitted/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21842756/",
      "image_external": true,
-     "scope": "nearby"
+     "scope": "local"
     },
     {
-     "title": "Three men charged after attempted burglaries in Stockport",
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/three-men-charged-after-attempted-34889268",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34889296.ece/ALTERNATES/s615/0_IBP_NEC_260722police_02JPG.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Carrick's Man Utd future to be decided at Wednesday meeting",
-     "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "BBC News – Manchester",
      "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmy0r041ed0po?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dcf/live/306777b0-dc8e-11f1-8a0c-79d3a3fe49e0.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Man arrested after M60 closed for hours near Simister Island over welfare concern",
+     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Third BBC presenter leaves after 25 years amid broadcaster cuts",
+     "excerpt": "",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26714448.man-arrested-m60-closure-simister-island/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21693872/",
+     "url": "https://www.messengernewspapers.co.uk/news/national/uk-today/26819581.bbc-weather-presenter-chris-fawkes-leaves-25-years/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19582576/",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Trafford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1346,35 +1346,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 802060,
-     "sales_3y": 1326,
-     "median_12m": 690000,
-     "sales_12m": 398,
+     "average_3y": 807387,
+     "sales_3y": 1335,
+     "median_12m": 691000,
+     "sales_12m": 410,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 439806,
-     "sales_3y": 3728,
-     "median_12m": 408750,
-     "sales_12m": 1150,
+     "average_3y": 440176,
+     "sales_3y": 3765,
+     "median_12m": 407250,
+     "sales_12m": 1172,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 368529,
-     "sales_3y": 2261,
-     "median_12m": 345000,
-     "sales_12m": 703,
+     "average_3y": 369623,
+     "sales_3y": 2265,
+     "median_12m": 344500,
+     "sales_12m": 694,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 234742,
-     "sales_3y": 1777,
+     "average_3y": 236256,
+     "sales_3y": 1767,
      "median_12m": 195000,
-     "sales_12m": 447,
+     "sales_12m": 455,
      "low_confidence": false
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1408,18 +1408,18 @@
     },
     {
      "year": 2020,
-     "average": 360066,
-     "sales": 3056
+     "average": 360097,
+     "sales": 3057
     },
     {
      "year": 2021,
-     "average": 376403,
-     "sales": 4820
+     "average": 376370,
+     "sales": 4821
     },
     {
      "year": 2022,
-     "average": 422622,
-     "sales": 3344
+     "average": 422643,
+     "sales": 3343
     },
     {
      "year": 2023,
@@ -1428,13 +1428,13 @@
     },
     {
      "year": 2024,
-     "average": 425805,
-     "sales": 3111
+     "average": 425790,
+     "sales": 3113
     },
     {
      "year": 2025,
-     "average": 446520,
-     "sales": 3258
+     "average": 446739,
+     "sales": 3295
     }
    ],
    "period": "2016–2025, calendar years",
@@ -1470,42 +1470,42 @@
       "line": "Yellow Line",
       "from": "Eccles",
       "to": "Piccadilly",
-      "trips": 1686,
+      "trips": 3184,
       "colour": "#f5c400"
      },
      {
       "line": "Pink Line",
       "from": "East Didsbury",
       "to": "Rochdale Town Centre",
-      "trips": 1630,
+      "trips": 3074,
       "colour": "#e94f8a"
      },
      {
       "line": "Red Line",
       "from": "Trafford Centre",
       "to": "Crumpsall",
-      "trips": 1152,
+      "trips": 2421,
       "colour": "#e30613"
      },
      {
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 1116,
+      "trips": 2347,
       "colour": "#7b2d8e"
      },
      {
       "line": "Navy Line",
       "from": "Manchester Airport",
       "to": "Victoria",
-      "trips": 1091,
+      "trips": 2297,
       "colour": "#283a8a"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 747,
+      "trips": 926,
       "colour": "#6cbe45"
      }
     ],
@@ -1514,13 +1514,11 @@
       "number": "250",
       "from": "Manchester",
       "to": "Trafford Centre",
-      "via": [
-       "Trafford Park"
-      ],
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 663,
+      "trips": 1414,
       "school": false
      },
      {
@@ -1531,21 +1529,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 363,
+      "trips": 965,
       "school": false
      },
      {
       "number": "256",
       "from": "Manchester",
       "to": "Flixton",
-      "via": [
-       "Hulme",
-       "Stretford"
-      ],
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 354,
+      "trips": 730,
       "school": false
      },
      {
@@ -1556,7 +1551,29 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 288,
+      "trips": 677,
+      "school": false
+     },
+     {
+      "number": "23",
+      "from": "Stockport",
+      "to": "Trafford Centre",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 642,
+      "school": false
+     },
+     {
+      "number": "11",
+      "from": "Stockport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 638,
       "school": false
      },
      {
@@ -1567,21 +1584,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 286,
-      "school": false
-     },
-     {
-      "number": "30",
-      "from": "Manchester",
-      "to": "Traff",
-      "via": [
-       "Salford Quays",
-       "Trafford Park"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 283,
+      "trips": 597,
       "school": false
      },
      {
@@ -1595,73 +1598,29 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 258,
+      "trips": 580,
+      "school": false
+     },
+     {
+      "number": "30",
+      "from": "Trafford Centre",
+      "to": "Manchester City Centre",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 577,
       "school": false
      },
      {
       "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
+      "from": "Manchester",
+      "to": "Partington",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 237,
-      "school": false
-     },
-     {
-      "number": "11",
-      "from": "Stockport",
-      "to": "Altrincham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 232,
-      "school": false
-     },
-     {
-      "number": "23",
-      "from": "Stockport",
-      "to": "Trafford Centre",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 230,
-      "school": false
-     },
-     {
-      "number": "150",
-      "from": "The Trafford Centre",
-      "to": "Gorton",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 207,
-      "school": false
-     },
-     {
-      "number": "370",
-      "from": "Stockport",
-      "to": "Altrincham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 190,
-      "school": false
-     },
-     {
-      "number": "53",
-      "from": "Cheetham Hill",
-      "to": "Salford",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 174,
+      "trips": 508,
       "school": false
      },
      {
@@ -1674,29 +1633,29 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 168,
+      "trips": 491,
       "school": false
      },
      {
       "number": "249",
-      "from": "Wythenshawe",
-      "to": "Altrincham",
+      "from": "Altrincham",
+      "to": "Wythenshawe",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 159,
+      "trips": 443,
       "school": false
      },
      {
-      "number": "245",
-      "from": "Trafford Centre",
-      "to": "Altrincham",
+      "number": "150",
+      "from": "The Trafford Centre",
+      "to": "Gorton",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 144,
+      "trips": 428,
       "school": false
      },
      {
@@ -1707,7 +1666,29 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 144,
+      "trips": 424,
+      "school": false
+     },
+     {
+      "number": "245",
+      "from": "Trafford Centre",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 423,
+      "school": false
+     },
+     {
+      "number": "53",
+      "from": "Cheetham Hill",
+      "to": "Salford",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 393,
       "school": false
      },
      {
@@ -1718,7 +1699,89 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 144,
+      "trips": 386,
+      "school": false
+     },
+     {
+      "number": "370",
+      "from": "Stockport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 253,
+      "school": false
+     },
+     {
+      "number": "248",
+      "from": "Eccles",
+      "to": "Manchester Airport",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 219,
+      "school": false
+     },
+     {
+      "number": "288",
+      "from": "Manchester Airport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 202,
+      "school": false
+     },
+     {
+      "number": "5",
+      "from": "Warrington",
+      "to": "Altrincham",
+      "via": [
+       "Stockton Heath",
+       "Broomedge"
+      ],
+      "operators": [
+       "Warrington's Own Buses"
+      ],
+      "trips": 194,
+      "school": false
+     },
+     {
+      "number": "79",
+      "from": "Pendleton Salford Shopping Centre",
+      "to": "Media City UK",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 192,
+      "school": false
+     },
+     {
+      "number": "280",
+      "from": "Altrincham",
+      "to": "Lymm",
+      "via": [
+       "Dunham Massey"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 189,
+      "school": false
+     },
+     {
+      "number": "281",
+      "from": "Altrincham",
+      "to": "Sale",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 141,
       "school": false
      },
      {
@@ -1735,63 +1798,14 @@
       "school": false
      },
      {
-      "number": "5",
-      "from": "Warrington",
-      "to": "Altrinch",
-      "via": [
-       "Stockton Heath",
-       "Broomedge"
-      ],
-      "operators": [
-       "Warrington's Own Buses"
-      ],
-      "trips": 82,
-      "school": false
-     },
-     {
-      "number": "248",
-      "from": "Eccles",
-      "to": "Manchester Airport",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 79,
-      "school": false
-     },
-     {
-      "number": "288",
-      "from": "Manchester Airport",
-      "to": "Altrincham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 74,
-      "school": false
-     },
-     {
-      "number": "280",
+      "number": "282",
       "from": "Altrincham",
-      "to": "Lymm",
-      "via": [
-       "Dunham Massey"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 69,
-      "school": false
-     },
-     {
-      "number": "79",
-      "from": "Pendleton Salford Shopping Centre",
-      "to": "Media City UK",
+      "to": "Oldfield Brow circular",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 69,
+      "trips": 126,
       "school": false
      },
      {
@@ -1805,29 +1819,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 53,
-      "school": false
-     },
-     {
-      "number": "281",
-      "from": "Altrincham",
-      "to": "Sale",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 47,
-      "school": false
-     },
-     {
-      "number": "282",
-      "from": "Altrincham",
-      "to": "Oldfield Brow circular",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 47,
+      "trips": 125,
       "school": false
      },
      {
@@ -1841,7 +1833,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 43,
+      "trips": 124,
       "school": false
      },
      {
@@ -1852,7 +1844,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 41,
+      "trips": 123,
       "school": false
      },
      {
@@ -1863,18 +1855,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 38,
-      "school": false
-     },
-     {
-      "number": "86",
-      "from": "Chorlton",
-      "to": "Manchester",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 36,
+      "trips": 102,
       "school": false
      },
      {
@@ -1885,7 +1866,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 36,
+      "trips": 100,
       "school": false
      },
      {
@@ -1898,7 +1879,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 35,
+      "trips": 98,
       "school": false
      },
      {
@@ -1909,7 +1890,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 35,
+      "trips": 98,
       "school": false
      },
      {
@@ -1922,7 +1903,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 33,
+      "trips": 93,
+      "school": false
+     },
+     {
+      "number": "86",
+      "from": "Chorlton",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 54,
       "school": false
      },
      {
@@ -1933,7 +1925,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 23,
+      "trips": 49,
       "school": false
      },
      {
@@ -1946,7 +1938,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 15,
+      "trips": 45,
       "school": false
      },
      {
@@ -1960,35 +1952,33 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 10,
+      "trips": 30,
       "school": false
      },
      {
-      "number": "253",
-      "from": "Partington",
+      "number": "263N",
+      "from": "Altrincham",
       "to": "Manchester",
-      "via": [
-       "Stretford"
-      ],
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 22,
       "school": false
      },
      {
-      "number": "730",
-      "from": "Levenshulme",
+      "number": "755",
+      "from": "Northern Moor",
       "to": "Altrincham Schools",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      }
     ],
-    "bus_total": 85,
+    "bus_total": 86,
     "rail": [
      {
       "name": "Navigation Road",
@@ -2159,7 +2149,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of each Trafford town centre",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -2174,21 +2164,21 @@
     "score": 7.9,
     "schools": 82,
     "mix": {
-     "outstanding": 11,
-     "good": 43,
-     "report": 10,
-     "below": 3,
+     "outstanding": 10,
+     "good": 39,
+     "report": 17,
+     "below": 1,
      "none": 15
     },
     "nearest": []
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "All state-funded primary and secondary schools in Trafford",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -2249,5 +2239,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

@@ -766,6 +766,45 @@
   "news": {
    "value": [
     {
+     "title": "Three Altrincham sites earmarked for new homes as Trafford submits development plan to Government",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/15/three-altrincham-sites-earmarked-for-new-homes-as-trafford-submits-development-plan-to-government/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/NewStreet_Altrincham_View01--1-.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "What's being planned near you? Latest Trafford planning applications",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26816099.trafford-councils-latest-planning-applications-revealed/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Driver fined £150 after throwing lager cans onto Altrincham street",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26816788.altrincham-driver-fined-150-throwing-lager-cans/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21843165/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
      "title": "Christmas bin collections 2026: All the changes to collection days in Altrincham and Trafford",
      "excerpt": "",
      "date": "14 Dec 2026",
@@ -775,45 +814,6 @@
      "domain": "altrincham.todaynews.co.uk",
      "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/christmas-bin-collections-2026-all-the-changes-to-collection-days-in-altrincham-and-trafford/",
      "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bins.webp",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "The amazing Altrincham bakery born out of Lockdown with award-winning breads, and irresistible pastries and cakes",
-     "excerpt": "",
-     "date": "12 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/amazing-altrincham-bakery-born-out-35038414",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35038494.ece/ALTERNATES/s615/1_Altrincham-voxes.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Moment brazen driver throws cans of lager out of his car on Altrincham street",
-     "excerpt": "",
-     "date": "11 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/moment-brazen-driver-throws-cans-35043718",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35043732.ece/ALTERNATES/s615/0_car-cctv-1.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "The man behind the magic at the Altrincham Garrick",
-     "excerpt": "",
-     "date": "11 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/arts/2026/12/11/the-man-behind-the-magic-at-the-altrincham-garrick/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/Garrick-Theatre--10---1---1-.jpg",
      "image_external": true,
      "scope": "local"
     },
@@ -860,20 +860,20 @@
      "near": "Timperley"
     },
     {
-     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-14",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Altrincham",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1773,5 +1773,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

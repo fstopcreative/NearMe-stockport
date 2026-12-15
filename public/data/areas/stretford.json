@@ -690,6 +690,20 @@
   "news": {
    "value": [
     {
+     "title": "Taxi driver banned after illegally picking up passengers near Old Trafford",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Nearby · Old Trafford",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26816585.taxi-driver-banned-illegal-pick-up-near-old-trafford/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21132919/",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Old Trafford"
+    },
+    {
      "title": "Salford taxi driver taken to court after he's snared at Manchester United match",
      "excerpt": "",
      "date": "14 Dec 2026",
@@ -704,47 +718,33 @@
      "near": "Old Trafford"
     },
     {
-     "title": "Seb Coe speaks out on Manchester United's new stadium plan amid fan protests and relegation fears",
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
-     "date": "9 Dec 2026",
-     "tag": "Nearby · Old Trafford",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/seb-coe-manchester-united-stadium-35029655",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35029667.ece/ALTERNATES/s615/0_Manchester-United-Stadium-Update-Handout-Photo.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Old Trafford"
-    },
-    {
-     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
-     "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "10 areas of Greater Manchester where house prices have plummeted",
+     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
      "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-14",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Stretford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1663,5 +1663,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

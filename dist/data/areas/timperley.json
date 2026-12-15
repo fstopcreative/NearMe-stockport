@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 5.6,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 8.5,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Timperley — wards: Timperley Central, Timperley North",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 263,
-   "previous": 431117,
+   "sample": 281,
+   "previous": 436383,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -72,8 +72,8 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 455471,
-   "period": "12 months to 31 Aug 2026",
+   "value": 473317,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Timperley — wards: Timperley Central, Timperley North",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -82,31 +82,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 263,
-   "median": 437500
+   "sample": 281,
+   "median": 445000
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -342,14 +338,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -471,10 +471,20 @@
   "development_sites": {
    "value": {
     "count": 4,
-    "homes": 18,
+    "homes": 58,
     "hectares": 1.0,
     "permissioned": 3,
     "sites": [
+     {
+      "name": "Library, 405 Stockport Road and Car Park on Baker Street, Timperley, WA15 7XR",
+      "ref": "2521",
+      "homes": 24,
+      "hectares": 0.46,
+      "status": "Permission granted",
+      "permission_date": "2016-09-13",
+      "distance_mi": 0.4,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2018_gm#os_maps_light/18/53.398597/-2.3155151"
+     },
      {
       "name": "Former Brentwood School, Timperley, Altrincham, WA14 1SR",
       "ref": "2394",
@@ -488,7 +498,7 @@
      {
       "name": "Land to the rear 397 Stockport Road, WA15 7UR",
       "ref": "2436",
-      "homes": null,
+      "homes": 11,
       "hectares": 0.02,
       "status": "Permission granted",
       "permission_date": "2017-06-21",
@@ -496,19 +506,9 @@
       "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2018_gm#os_maps_light/18/53.398297/-2.3168062"
      },
      {
-      "name": "Library, 405 Stockport Road and Car Park on Baker Street, Timperley, WA15 7XR",
-      "ref": "2521",
-      "homes": null,
-      "hectares": 0.46,
-      "status": "Permission granted",
-      "permission_date": "2016-09-13",
-      "distance_mi": 0.4,
-      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2018_gm#os_maps_light/18/53.398597/-2.3155151"
-     },
-     {
       "name": "Brethrens Meeting Room, Brook Lane, Timperley",
       "ref": "2343",
-      "homes": null,
+      "homes": 5,
       "hectares": 0.12,
       "status": "Permission granted",
       "permission_date": "2017-03-15",
@@ -529,15 +529,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -608,10 +608,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -623,10 +623,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -664,75 +664,114 @@
   "news": {
    "value": [
     {
-     "title": "Boy, 15, arrested on suspicion of knife possession after Timperley incident",
+     "title": "What's being planned near you? Latest Trafford planning applications",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/boy-15-arrested-on-suspicion-of-knife-possession-after-timperley-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/brook.png",
+     "date": "15 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26816099.trafford-councils-latest-planning-applications-revealed/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Altrincham man among 16 charged with violent disorder following football-related incident",
+     "title": "Police appeal after man injured in glass attack at Timperley pub",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "2,500 homes, a school and a new tram stop: The plan for Timperley’s countryside",
+     "excerpt": "",
+     "date": "9 Dec 2026",
+     "tag": "Transport",
+     "tone": "info",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/2500-homes-school-new-tram-35030663",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35030692.ece/ALTERNATES/s615/0_Davenport-Green-Masterplan-Sketch.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "2,500 homes, new park and primary school: Trafford to seek residents' views on former Timperley Wedge plans",
+     "excerpt": "",
+     "date": "7 Dec 2026",
+     "tag": "Schools",
+     "tone": "success",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/2-500-homes-new-park-and-primary-school-trafford-to-seek-residents-views-on-former-timperley-wedge-plans/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wedge1.webp",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Three Altrincham sites earmarked for new homes as Trafford submits development plan to Government",
+     "excerpt": "",
+     "date": "15 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/altrincham-man-among-16-charged-with-violent-disorder-following-football-related-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/police-e1600072420681--1--1--1-.webp",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/15/three-altrincham-sites-earmarked-for-new-homes-as-trafford-submits-development-plan-to-government/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/NewStreet_Altrincham_View01--1-.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "What are your Trafford neighbours planning? Latest applications revealed",
+     "title": "Driver fined £150 after throwing lager cans onto Altrincham street",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26712480.trafford-planning-applications-include-plans-120-homes/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/18954988/",
+     "url": "https://www.messengernewspapers.co.uk/news/26816788.altrincham-driver-fined-150-throwing-lager-cans/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21843165/",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "Former Con Club and Unagi team to open new Japanese and Thai restaurant in Hale",
+     "title": "Job: Teaching Assistant Level 2 at Broadheath Primary School",
      "excerpt": "",
-     "date": "2 Nov 2026",
-     "tag": "Nearby · Hale",
+     "date": "8 Dec 2026",
+     "tag": "Nearby · Broadheath",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/02/former-con-club-and-unagi-team-to-open-new-japanese-and-thai-restaurant-in-hale/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/ea23a12a-0d3f-4bda-8fe3-7dcd3a22909b.jpg",
+     "url": "https://altrincham.todaynews.co.uk/jobs/2026/12/08/job-teaching-assistant-level-2-at-broadheath-primary-school/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bps--1-.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Hale"
+     "near": "Broadheath"
     },
     {
-     "title": "Manchester trial day seven LIVE as nine men on trial after husband drugged and raped wife",
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34843737.ece/ALTERNATES/s615/3_Trial1.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Timperley",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -780,7 +819,7 @@
     }
    ],
    "scope": "local",
-   "local_count": 1,
+   "local_count": 4,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1006,35 +1045,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 628171,
-     "sales_3y": 113,
-     "median_12m": 670000,
-     "sales_12m": 31,
+     "average_3y": 645748,
+     "sales_3y": 116,
+     "median_12m": 720500,
+     "sales_12m": 41,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 475706,
-     "sales_3y": 539,
-     "median_12m": 470000,
-     "sales_12m": 157,
+     "average_3y": 477950,
+     "sales_3y": 548,
+     "median_12m": 475000,
+     "sales_12m": 161,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 362004,
-     "sales_3y": 137,
-     "median_12m": 350000,
-     "sales_12m": 37,
+     "average_3y": 361776,
+     "sales_3y": 138,
+     "median_12m": 347000,
+     "sales_12m": 38,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 197070,
-     "sales_3y": 126,
-     "median_12m": 182500,
-     "sales_12m": 38,
+     "average_3y": 199621,
+     "sales_3y": 128,
+     "median_12m": 188500,
+     "sales_12m": 41,
      "low_confidence": false
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Timperley — wards: Timperley Central, Timperley North",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1093,8 +1132,8 @@
     },
     {
      "year": 2025,
-     "average": 452336,
-     "sales": 353
+     "average": 452647,
+     "sales": 358
     }
    ],
    "period": "2016–2025, calendar years",
@@ -1135,7 +1174,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 232,
+      "trips": 638,
       "school": false
      },
      {
@@ -1146,7 +1185,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 190,
+      "trips": 253,
       "school": false
      },
      {
@@ -1157,7 +1196,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 47,
+      "trips": 141,
       "school": false
      },
      {
@@ -1168,7 +1207,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 41,
+      "trips": 123,
       "school": false
      },
      {
@@ -1179,7 +1218,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 36,
+      "trips": 100,
       "school": false
      },
      {
@@ -1190,7 +1229,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 35,
+      "trips": 98,
+      "school": false
+     },
+     {
+      "number": "755",
+      "from": "Northern Moor",
+      "to": "Altrincham Schools",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 6,
       "school": false
      },
      {
@@ -1235,17 +1285,6 @@
        "Bee Network"
       ],
       "trips": 4,
-      "school": false
-     },
-     {
-      "number": "755",
-      "from": "Northern Moor",
-      "to": "Altrincham Schools",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
       "school": false
      },
      {
@@ -1455,7 +1494,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Timperley",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1467,12 +1506,12 @@
   },
   "schools": {
    "value": {
-    "score": 7.5,
+    "score": 7.7,
     "schools": 5,
     "mix": {
      "outstanding": 0,
-     "good": 3,
-     "report": 0,
+     "good": 2,
+     "report": 1,
      "below": 0,
      "none": 2
     },
@@ -1513,19 +1552,19 @@
       "name": "Heyes Lane Primary School",
       "phase": "Primary",
       "distance_mi": 0.6,
-      "grade": "Good",
-      "date": "2023-01-15",
+      "grade": "Strong standard",
+      "date": "2026-11-17",
       "url": ""
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Timperley",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1609,5 +1648,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

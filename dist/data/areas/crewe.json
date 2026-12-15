@@ -1,0 +1,1367 @@
+{
+ "schema": 1,
+ "id": "crewe",
+ "name": "Crewe",
+ "kind": "area",
+ "borough": "Cheshire East",
+ "county": "Cheshire",
+ "postcode": "CW1-CW2",
+ "centre": {
+  "lat": 53.095,
+  "lng": -2.4418
+ },
+ "metrics": {
+  "air_quality": {
+   "value": {
+    "no2": 9.2,
+    "pm25": 7.5,
+    "pm10": 11.9,
+    "limits": {
+     "no2": 40,
+     "pm25": 20,
+     "pm10": 40
+    }
+   },
+   "period": "2026 annual mean (projection from the 2021 base year)",
+   "geography": "Crewe — 1 km squares within 1.5 km of the centre",
+   "source": {
+    "name": "Defra LAQM background maps (1 km grid)",
+    "url": "https://uk-air.defra.gov.uk/data/laqm-background-home",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "unit": "µg/m³",
+   "note": "Modelled background concentrations; roadside levels can be higher."
+  },
+  "annual_growth": {
+   "value": 4.9,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
+   "geography": "Crewe — wards: Crewe Central, Crewe East, Crewe North, Crewe South, Crewe St Barnabas, Crewe West",
+   "source": {
+    "name": "HM Land Registry Price Paid Data",
+    "url": "https://landregistry.data.gov.uk/app/ppd",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "unit": "%",
+   "sample": 547,
+   "previous": 171926,
+   "note": "Change in the average sold price; it moves with the mix of homes sold."
+  },
+  "aqma": {
+   "value": {
+    "inside": [],
+    "nearby": []
+   },
+   "period": "Current declarations",
+   "geography": "within 1.5 km of the centre of Crewe",
+   "source": {
+    "name": "Defra air quality management areas (via Planning Data)",
+    "url": "https://www.planning.data.gov.uk/dataset/air-quality-management-area",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok"
+  },
+  "average_price": {
+   "value": 180399,
+   "period": "12 months to 30 Sep 2026",
+   "geography": "Crewe — wards: Crewe Central, Crewe East, Crewe North, Crewe South, Crewe St Barnabas, Crewe West",
+   "source": {
+    "name": "HM Land Registry Price Paid Data",
+    "url": "https://landregistry.data.gov.uk/app/ppd",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "unit": "GBP",
+   "sample": 547,
+   "median": 170000
+  },
+  "average_rent": {
+   "value": {
+    "month": "2026-10",
+    "monthly": 1001,
+    "change_12m": 7.3,
+    "by_beds": {
+     "one": 707,
+     "two": 914,
+     "three": 1126,
+     "four_plus": 1637
+    },
+    "by_type": {
+     "detached": 1456,
+     "semi": 1108,
+     "terraced": 985,
+     "flat": 833
+    },
+    "trend": [
+     {
+      "month": "2021-11",
+      "rent": 741
+     },
+     {
+      "month": "2021-12",
+      "rent": 747
+     },
+     {
+      "month": "2022-01",
+      "rent": 753
+     },
+     {
+      "month": "2022-02",
+      "rent": 757
+     },
+     {
+      "month": "2022-03",
+      "rent": 760
+     },
+     {
+      "month": "2022-04",
+      "rent": 761
+     },
+     {
+      "month": "2022-05",
+      "rent": 762
+     },
+     {
+      "month": "2022-06",
+      "rent": 763
+     },
+     {
+      "month": "2022-07",
+      "rent": 771
+     },
+     {
+      "month": "2022-08",
+      "rent": 776
+     },
+     {
+      "month": "2022-09",
+      "rent": 780
+     },
+     {
+      "month": "2022-10",
+      "rent": 781
+     },
+     {
+      "month": "2022-11",
+      "rent": 787
+     },
+     {
+      "month": "2022-12",
+      "rent": 796
+     },
+     {
+      "month": "2023-01",
+      "rent": 803
+     },
+     {
+      "month": "2023-02",
+      "rent": 807
+     },
+     {
+      "month": "2023-03",
+      "rent": 813
+     },
+     {
+      "month": "2023-04",
+      "rent": 818
+     },
+     {
+      "month": "2023-05",
+      "rent": 826
+     },
+     {
+      "month": "2023-06",
+      "rent": 838
+     },
+     {
+      "month": "2023-07",
+      "rent": 849
+     },
+     {
+      "month": "2023-08",
+      "rent": 858
+     },
+     {
+      "month": "2023-09",
+      "rent": 857
+     },
+     {
+      "month": "2023-10",
+      "rent": 855
+     },
+     {
+      "month": "2023-11",
+      "rent": 853
+     },
+     {
+      "month": "2023-12",
+      "rent": 855
+     },
+     {
+      "month": "2024-01",
+      "rent": 854
+     },
+     {
+      "month": "2024-02",
+      "rent": 852
+     },
+     {
+      "month": "2024-03",
+      "rent": 849
+     },
+     {
+      "month": "2024-04",
+      "rent": 850
+     },
+     {
+      "month": "2024-05",
+      "rent": 849
+     },
+     {
+      "month": "2024-06",
+      "rent": 852
+     },
+     {
+      "month": "2024-07",
+      "rent": 853
+     },
+     {
+      "month": "2024-08",
+      "rent": 860
+     },
+     {
+      "month": "2024-09",
+      "rent": 866
+     },
+     {
+      "month": "2024-10",
+      "rent": 877
+     },
+     {
+      "month": "2024-11",
+      "rent": 886
+     },
+     {
+      "month": "2024-12",
+      "rent": 893
+     },
+     {
+      "month": "2025-01",
+      "rent": 896
+     },
+     {
+      "month": "2025-02",
+      "rent": 899
+     },
+     {
+      "month": "2025-03",
+      "rent": 902
+     },
+     {
+      "month": "2025-04",
+      "rent": 907
+     },
+     {
+      "month": "2025-05",
+      "rent": 914
+     },
+     {
+      "month": "2025-06",
+      "rent": 923
+     },
+     {
+      "month": "2025-07",
+      "rent": 926
+     },
+     {
+      "month": "2025-08",
+      "rent": 924
+     },
+     {
+      "month": "2025-09",
+      "rent": 926
+     },
+     {
+      "month": "2025-10",
+      "rent": 933
+     },
+     {
+      "month": "2025-11",
+      "rent": 944
+     },
+     {
+      "month": "2025-12",
+      "rent": 951
+     },
+     {
+      "month": "2026-01",
+      "rent": 961
+     },
+     {
+      "month": "2026-02",
+      "rent": 967
+     },
+     {
+      "month": "2026-03",
+      "rent": 972
+     },
+     {
+      "month": "2026-04",
+      "rent": 975
+     },
+     {
+      "month": "2026-05",
+      "rent": 979
+     },
+     {
+      "month": "2026-06",
+      "rent": 982
+     },
+     {
+      "month": "2026-07",
+      "rent": 984
+     },
+     {
+      "month": "2026-08",
+      "rent": 985
+     },
+     {
+      "month": "2026-09",
+      "rent": 992
+     },
+     {
+      "month": "2026-10",
+      "rent": 1001
+     }
+    ],
+    "compare": {
+     "North West": 979,
+     "England": 1472
+    }
+   },
+   "period": "October 2026 (provisional)",
+   "geography": "Cheshire East (local authority)",
+   "source": {
+    "name": "ONS Price Index of Private Rents — Housing prices in your area",
+    "url": "https://www.ons.gov.uk/visualisations/housingpriceslocal/E06000049/",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "unit": "GBP a month",
+   "note": "Average monthly private rent paid by tenants (ONS PIPR); the latest two months are provisional."
+  },
+  "coal_mining": {
+   "value": {
+    "reporting_area": false,
+    "development_high_risk": false,
+    "level": "none",
+    "partial": false
+   },
+   "period": "Current layers",
+   "geography": "Crewe — area centre",
+   "source": {
+    "name": "Mining Remediation Authority (Coal Authority) Data Mine",
+    "url": "https://datamine-cauk.hub.arcgis.com/",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "note": "Check a specific property with a coal mining report before buying."
+  },
+  "conservation_areas": {
+   "value": {
+    "centre_inside": [],
+    "nearby": [],
+    "count": 0
+   },
+   "period": "Current designations",
+   "geography": "Crewe — within 1.5 km of the centre",
+   "source": {
+    "name": "Planning Data — conservation areas (MHCLG)",
+    "url": "https://www.planning.data.gov.uk/dataset/conservation-area",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok"
+  },
+  "crime_groups": {
+   "value": [
+    {
+     "key": "violence",
+     "label": "Violence & sexual offences",
+     "count": 12720,
+     "rate": 29.9,
+     "england_wales": 34.9,
+     "Manchester": 40.0
+    },
+    {
+     "key": "burglary",
+     "label": "Burglary",
+     "count": 872,
+     "rate": 2.0,
+     "england_wales": 3.6,
+     "Manchester": 3.5
+    },
+    {
+     "key": "vehicle",
+     "label": "Vehicle offences",
+     "count": 737,
+     "rate": 1.7,
+     "england_wales": 5.0,
+     "Manchester": 5.9
+    },
+    {
+     "key": "damage",
+     "label": "Criminal damage & arson",
+     "count": 1814,
+     "rate": 4.3,
+     "england_wales": 7.2,
+     "Manchester": 7.8
+    }
+   ],
+   "period": "12 months to June 2026",
+   "geography": "Cheshire East Community Safety Partnership (borough-wide)",
+   "source": {
+    "name": "Home Office police recorded crime, Community Safety Partnership open data tables",
+    "url": "https://www.gov.uk/government/statistics/police-recorded-crime-open-data-tables",
+    "licence": "Open Government Licence v3.0",
+    "file": "https://assets.publishing.service.gov.uk/media/6ad230f3a89985bb970267f2/prc-csp-mar21-jun26-tables-221026.ods"
+   },
+   "status": "ok",
+   "unit": "crimes per 1,000 residents",
+   "population_year": "2025"
+  },
+  "crime_rate": {
+   "value": 61.1,
+   "period": "12 months to June 2026",
+   "geography": "Cheshire East Community Safety Partnership (borough-wide)",
+   "source": {
+    "name": "Home Office police recorded crime, Community Safety Partnership open data tables",
+    "url": "https://www.gov.uk/government/statistics/police-recorded-crime-open-data-tables",
+    "licence": "Open Government Licence v3.0",
+    "file": "https://assets.publishing.service.gov.uk/media/6ad230f3a89985bb970267f2/prc-csp-mar21-jun26-tables-221026.ods"
+   },
+   "status": "ok",
+   "unit": "crimes per 1,000 residents",
+   "count": 25990,
+   "population": 425459,
+   "population_year": "2025",
+   "comparison": {
+    "England and Wales": 83.1,
+    "Manchester": 104.1
+   },
+   "note": "Police recorded crime excluding fraud. Greater Manchester Police does not publish street-level data to police.uk, so this is a borough-wide figure."
+  },
+  "development_sites": {
+   "value": {
+    "count": 10,
+    "homes": 101,
+    "hectares": 1.0,
+    "permissioned": 10,
+    "sites": [
+     {
+      "name": "Land at 2 & 4 Heathfield Avenue & 29, 29A & 31 Hightown, Crewe",
+      "ref": "3030",
+      "homes": 14,
+      "hectares": 0.17,
+      "status": "Permission granted",
+      "permission_date": "2016-12-19",
+      "distance_mi": 0.4,
+      "url": "http://cheshireeast.gov.uk/planning/spatial_planning/brownfield-register.aspx"
+     },
+     {
+      "name": "Land at 48 Wistaston Road, Crewe",
+      "ref": "5364",
+      "homes": 13,
+      "hectares": 0.09,
+      "status": "Permission granted",
+      "permission_date": "2016-03-14",
+      "distance_mi": 0.2,
+      "url": "http://cheshireeast.gov.uk/planning/spatial_planning/brownfield-register.aspx"
+     },
+     {
+      "name": "2-4, GATEFIELD STREET, CREWE, CW1 2JP",
+      "ref": "7598",
+      "homes": 13,
+      "hectares": 0.066001,
+      "status": "Permission granted",
+      "permission_date": "2024-01-11",
+      "distance_mi": 0.3,
+      "url": "http://cheshireeast.gov.uk/planning/spatial_planning/brownfield-register.aspx"
+     },
+     {
+      "name": "Afford Rent A Car, Wistaston Road, Crewe, CW2 7RB",
+      "ref": "6993",
+      "homes": 12,
+      "hectares": 0.142873,
+      "status": "Permission granted",
+      "permission_date": "2024-05-03",
+      "distance_mi": 0.2,
+      "url": "http://cheshireeast.gov.uk/planning/spatial_planning/brownfield-register.aspx"
+     },
+     {
+      "name": "LAND ADJACENT TO 205, EDLESTON ROAD, CREWE",
+      "ref": "7174",
+      "homes": 11,
+      "hectares": 0.028475,
+      "status": "Permission granted",
+      "permission_date": "2022-07-05",
+      "distance_mi": 0.1,
+      "url": "http://cheshireeast.gov.uk/planning/spatial_planning/brownfield-register.aspx"
+     },
+     {
+      "name": "The yard, LEWIS STREET, CREWE",
+      "ref": "6861",
+      "homes": 10,
+      "hectares": 0.222092,
+      "status": "Permission granted",
+      "permission_date": "2023-11-10",
+      "distance_mi": 0.2,
+      "url": "http://cheshireeast.gov.uk/planning/spatial_planning/brownfield-register.aspx"
+     },
+     {
+      "name": "23-25, MARKET STREET, CREWE, CW1 2EW",
+      "ref": "7222",
+      "homes": 9,
+      "hectares": 0.028451,
+      "status": "Permission granted",
+      "permission_date": "2022-05-12",
+      "distance_mi": 0.1,
+      "url": "http://cheshireeast.gov.uk/planning/spatial_planning/brownfield-register.aspx"
+     },
+     {
+      "name": "EATON COURT, EATON STREET, CREWE, CW2 7EG",
+      "ref": "2962",
+      "homes": 8,
+      "hectares": 0.110484,
+      "status": "Permission granted",
+      "permission_date": "2024-01-12",
+      "distance_mi": 0.1,
+      "url": "http://cheshireeast.gov.uk/planning/spatial_planning/brownfield-register.aspx"
+     }
+    ]
+   },
+   "period": "Council brownfield land registers (entries up to 2025-09)",
+   "geography": "within 1.5 km of the centre of Crewe",
+   "source": {
+    "name": "Planning Data — brownfield land registers (MHCLG)",
+    "url": "https://www.planning.data.gov.uk/dataset/brownfield-land",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "note": "Sites councils consider suitable for housing; capacity is the maximum net number of homes where stated."
+  },
+  "earnings": {
+   "value": {
+    "annual": 44002,
+    "previous": 41002,
+    "change_pct": 7.3,
+    "comparison": {
+     "Greater Manchester": 38176,
+     "England": 41140
+    }
+   },
+   "period": "2026 (ASHE, April; provisional)",
+   "geography": "Cheshire East residents (borough-wide)",
+   "source": {
+    "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
+    "url": "https://www.nomisweb.co.uk/datasets/asher",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "unit": "GBP a year",
+   "note": "Median gross annual pay of full-time employees living in the area (ONS ASHE, resident analysis)."
+  },
+  "flood_zones": {
+   "value": {
+    "centre_zone": 1,
+    "zone2_nearby": 6,
+    "zone3_nearby": 7,
+    "radius_km": 1.0,
+    "borough": false
+   },
+   "period": "Current flood map for planning",
+   "geography": "Centre of Crewe and land within 1 km",
+   "source": {
+    "name": "Environment Agency Flood Zones 2 and 3 (via Planning Data)",
+    "url": "https://www.planning.data.gov.uk/dataset/flood-risk-zone",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "note": "Flood Zone 1 = low probability, 2 = medium, 3 = high (rivers and the sea). Surface water risk is not included."
+  },
+  "ground": {
+   "value": {
+    "natural_subsidence": "Significant",
+    "hazards": {
+     "collapsible_deposits": {
+      "label": "Collapsible deposits",
+      "rating": "Low"
+     },
+     "compressible_ground": {
+      "label": "Compressible ground",
+      "rating": "Low"
+     },
+     "landslides": {
+      "label": "Landslides",
+      "rating": "Low"
+     },
+     "running_sand": {
+      "label": "Running sand",
+      "rating": "Low"
+     },
+     "shrink_swell": {
+      "label": "Shrink–swell",
+      "rating": "Low"
+     },
+     "soluble_rocks": {
+      "label": "Soluble rocks",
+      "rating": "Significant"
+     }
+    }
+   },
+   "period": "GeoSure v8 5 km hex grid",
+   "geography": "5 km generalised hexagon containing the centre of Crewe",
+   "source": {
+    "name": "BGS GeoSure 5 km hex grid",
+    "url": "https://www.bgs.ac.uk/datasets/bgs-geosure-5-km-hex-grid/",
+    "licence": "Open Government Licence v3.0 · Contains BGS materials © UKRI"
+   },
+   "status": "low-confidence",
+   "note": "Regional screening only: the highest of six natural ground-movement themes. Not suitable for site-specific analysis."
+  },
+  "hpi_borough": {
+   "value": {
+    "average": 311652,
+    "growth": 4.0
+   },
+   "period": "September 2026",
+   "geography": "Cheshire East (local authority)",
+   "source": {
+    "name": "UK House Price Index (HM Land Registry / ONS)",
+    "url": "https://landregistry.data.gov.uk/app/ukhpi",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "unit": "GBP / %"
+  },
+  "hpi_uk": {
+   "value": {
+    "average": 272642,
+    "growth": 1.2
+   },
+   "period": "September 2026",
+   "geography": "United Kingdom",
+   "source": {
+    "name": "UK House Price Index (HM Land Registry / ONS)",
+    "url": "https://landregistry.data.gov.uk/app/ukhpi",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "unit": "GBP / %"
+  },
+  "nearest_stops": {
+   "value": {
+    "metro": {
+     "name": "Manchester Airport Metrolink",
+     "distance_mi": 19.9,
+     "walk_min": 521
+    },
+    "rail": {
+     "name": "Crewe station",
+     "distance_mi": 0.5,
+     "walk_min": 13
+    },
+    "bus_stops_400m": 14,
+    "city_centre_mi": 27.7
+   },
+   "period": "Current stop register",
+   "geography": "From the centre of Crewe",
+   "source": {
+    "name": "NaPTAN — national public transport stops (DfT)",
+    "url": "https://beta-naptan.dft.gov.uk/download",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "note": "Straight-line distances; walking times are estimates."
+  },
+  "news": {
+   "value": [
+    {
+     "title": "Council earmarks £1m in next year’s budget for costs related to modern slavery probe",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Knutsford Guardian",
+     "domain": "knutsfordguardian.co.uk",
+     "url": "https://www.knutsfordguardian.co.uk/news/26817552.cheshire-east-earmarks-1m-crewe-modern-slavery-probe-costs/?ref=rss",
+     "image": "https://www.knutsfordguardian.co.uk/resources/images/21007795/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Plans for 116 new homes on 'green gap' site in Crewe village",
+     "excerpt": "",
+     "date": "13 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Cheshire Live – Chester & Cheshire news",
+     "domain": "cheshire-live.co.uk",
+     "url": "https://www.cheshire-live.co.uk/news/chester-cheshire-news/plans-116-new-homes-green-35038129",
+     "image": "https://i2-prod.cheshire-live.co.uk/incoming/article35038173.ece/ALTERNATES/s615/117_homes_Crewe_Road_Shavington_Taylor_Wimpey_from_planning_docs_.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Cheshire town named among places hit hardest by high street retail exodus",
+     "excerpt": "",
+     "date": "12 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Knutsford Guardian",
+     "domain": "knutsfordguardian.co.uk",
+     "url": "https://www.knutsfordguardian.co.uk/news/26798791.cheshire-town-among-hardest-hit-high-street-retail-exodus/?ref=rss",
+     "image": "https://www.knutsfordguardian.co.uk/resources/images/21815566/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Developer submits detailed plans for 116-home estate proposed for green gap site",
+     "excerpt": "",
+     "date": "10 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Knutsford Guardian",
+     "domain": "knutsfordguardian.co.uk",
+     "url": "https://www.knutsfordguardian.co.uk/news/26807429.detailed-plans-submitted-proposed-116-home-shavington-estate/?ref=rss",
+     "image": "https://www.knutsfordguardian.co.uk/resources/images/21827148/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Third BBC presenter leaves after 25 years amid broadcaster cuts",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/national/uk-today/26819581.bbc-weather-presenter-chris-fawkes-leaves-25-years/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19582576/",
+     "image_external": true,
+     "scope": "nearby"
+    }
+   ],
+   "period": "Publisher feeds checked 2026-12-15",
+   "geography": "Crewe",
+   "source": {
+    "name": "Local publisher RSS feeds",
+    "url": "https://altrincham.todaynews.co.uk/feed/",
+    "licence": "Publisher feeds; headlines and links only"
+   },
+   "status": "ok",
+   "feeds": [
+    "Cheshire Live – Crewe",
+    "Cheshire Live – Chester & Cheshire news",
+    "Knutsford Guardian",
+    "Manchester Evening News – Trafford",
+    "Messenger Newspapers",
+    "Manchester Evening News – Greater Manchester",
+    "BBC News – Manchester"
+   ],
+   "feed_links": [
+    {
+     "name": "Cheshire Live – Crewe",
+     "url": "https://www.cheshire-live.co.uk/all-about/crewe?service=rss"
+    },
+    {
+     "name": "Cheshire Live – Chester & Cheshire news",
+     "url": "https://www.cheshire-live.co.uk/news/chester-cheshire-news/?service=rss"
+    },
+    {
+     "name": "Knutsford Guardian",
+     "url": "https://www.knutsfordguardian.co.uk/news/rss/"
+    },
+    {
+     "name": "Manchester Evening News – Trafford",
+     "url": "https://www.manchestereveningnews.co.uk/all-about/trafford?service=rss"
+    },
+    {
+     "name": "Messenger Newspapers",
+     "url": "https://www.messengernewspapers.co.uk/news/rss/"
+    },
+    {
+     "name": "Manchester Evening News – Greater Manchester",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
+    },
+    {
+     "name": "BBC News – Manchester",
+     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
+    }
+   ],
+   "scope": "local",
+   "local_count": 4,
+   "nearby_count": 4,
+   "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
+  },
+  "places": {
+   "value": [
+    {
+     "name": "Crewe Heritage Centre",
+     "addr": "Crewe",
+     "type": "Museum",
+     "dist_mi": 0.2,
+     "tone": "--ax-viz-amber",
+     "ll": "53.09413,-2.43707",
+     "dist": "0.2 mi"
+    },
+    {
+     "name": "Crewe Library",
+     "addr": "Moss Square, CW1 2BB",
+     "type": "Library",
+     "dist_mi": 0.2,
+     "tone": "--ax-viz-pink",
+     "ll": "53.09663,-2.43875",
+     "dist": "0.2 mi"
+    },
+    {
+     "name": "The Market Centre",
+     "addr": "Crewe",
+     "type": "Shopping centre",
+     "dist_mi": 0.3,
+     "tone": "--ax-viz-cyan",
+     "ll": "53.09957,-2.44138",
+     "dist": "0.3 mi"
+    },
+    {
+     "name": "Jubilee Gardens",
+     "addr": "Crewe",
+     "type": "Park",
+     "dist_mi": 0.4,
+     "tone": "--ax-viz-emerald",
+     "ll": "53.09924,-2.44666",
+     "dist": "0.4 mi"
+    },
+    {
+     "name": "Crewe",
+     "addr": "Nantwich Road, Cheshire, CW2 6HR",
+     "type": "Train station",
+     "dist_mi": 0.6,
+     "tone": "--ax-viz-violet",
+     "ll": "53.08896,-2.43264",
+     "dist": "0.6 mi"
+    },
+    {
+     "name": "Macon Meadows",
+     "addr": "Crewe",
+     "type": "Park",
+     "dist_mi": 0.6,
+     "tone": "--ax-viz-emerald",
+     "ll": "53.09372,-2.42816",
+     "dist": "0.6 mi"
+    },
+    {
+     "name": "Mornflake Stadium",
+     "addr": "Gresty Road, Crewe, Cheshire, CW2 6EB",
+     "type": "Stadium",
+     "dist_mi": 0.6,
+     "tone": "--ax-accent",
+     "ll": "53.08739,-2.43570",
+     "dist": "0.6 mi"
+    }
+   ],
+   "period": "Current map data",
+   "geography": "Within 2.5 km of the centre of Crewe",
+   "source": {
+    "name": "OpenStreetMap (© OpenStreetMap contributors)",
+    "url": "https://www.openstreetmap.org/copyright",
+    "licence": "Open Database Licence (ODbL)"
+   },
+   "status": "ok"
+  },
+  "planning_constraints": {
+   "value": [
+    {
+     "label": "Listed buildings",
+     "meta": "Grade II: 25",
+     "value": "25"
+    },
+    {
+     "label": "Green Belt",
+     "meta": "Centre of the area",
+     "value": "No"
+    },
+    {
+     "label": "Article 4 directions",
+     "meta": null,
+     "value": "0"
+    },
+    {
+     "label": "Tree preservation zones",
+     "meta": null,
+     "value": "0"
+    },
+    {
+     "label": "Scheduled monuments",
+     "meta": null,
+     "value": "0"
+    }
+   ],
+   "period": "Current designations",
+   "geography": "within 1.5 km of the centre of Crewe",
+   "source": {
+    "name": "Planning Data — listed buildings, Article 4, Green Belt, TPO, scheduled monuments (MHCLG / Historic England)",
+    "url": "https://www.planning.data.gov.uk/",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "listed": {
+    "total": 25,
+    "I": 0,
+    "II*": 0,
+    "II": 25,
+    "notable": []
+   },
+   "green_belt": false,
+   "article4": 0,
+   "tpo": 0,
+   "scheduled_monuments": 0
+  },
+  "population": {
+   "value": {
+    "residents": 59793,
+    "households": 25679,
+    "household_size": 2.33,
+    "age": [
+     {
+      "key": "0_14",
+      "label": "Under 15",
+      "n": 10875,
+      "pct": 18.2
+     },
+     {
+      "key": "15_24",
+      "label": "15–24",
+      "n": 6687,
+      "pct": 11.2
+     },
+     {
+      "key": "25_44",
+      "label": "25–44",
+      "n": 18342,
+      "pct": 30.7
+     },
+     {
+      "key": "45_64",
+      "label": "45–64",
+      "n": 14799,
+      "pct": 24.8
+     },
+     {
+      "key": "65",
+      "label": "65 and over",
+      "n": 9100,
+      "pct": 15.2
+     }
+    ]
+   },
+   "period": "Census 2021 (21 March 2021)",
+   "geography": "Crewe — 37 census LSOAs (2021)",
+   "source": {
+    "name": "ONS Census 2021 (Nomis) — Trafford Data Lab: Population & Households",
+    "url": "https://www.trafforddatalab.io/accessible_graphics/census_2021_population_and_households_infographic.html",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "lsoas": [
+    "E01018445",
+    "E01018446",
+    "E01018447",
+    "E01018448",
+    "E01018459",
+    "E01018460",
+    "E01018461",
+    "E01018462",
+    "E01018463",
+    "E01018464",
+    "E01018466",
+    "E01018472",
+    "E01018476",
+    "E01018477",
+    "E01018478",
+    "E01018479",
+    "E01018482",
+    "E01018483",
+    "E01018484",
+    "E01018485",
+    "E01018486",
+    "E01018487",
+    "E01018488",
+    "E01018489",
+    "E01018496",
+    "E01018497",
+    "E01018498",
+    "E01018499",
+    "E01018500",
+    "E01018501",
+    "E01018502",
+    "E01018510",
+    "E01018511",
+    "E01018512",
+    "E01018513",
+    "E01034669",
+    "E01034670"
+   ],
+   "comparison": {
+    "England": {
+     "0_14": 17.4,
+     "15_24": 11.7,
+     "25_44": 26.6,
+     "45_64": 25.8,
+     "65": 18.4
+    },
+    "Cheshire East": {
+     "0_14": 16.3,
+     "15_24": 9.4,
+     "25_44": 23.7,
+     "45_64": 28.3,
+     "65": 22.4
+    }
+   },
+   "note": "Usual residents and households on Census day; age groups from TS007A."
+  },
+  "price_by_type": {
+   "value": {
+    "detached": {
+     "average_3y": 281928,
+     "sales_3y": 274,
+     "median_12m": 290000,
+     "sales_12m": 83,
+     "low_confidence": false
+    },
+    "semi": {
+     "average_3y": 178943,
+     "sales_3y": 835,
+     "median_12m": 180000,
+     "sales_12m": 229,
+     "low_confidence": false
+    },
+    "terraced": {
+     "average_3y": 133529,
+     "sales_3y": 685,
+     "median_12m": 137500,
+     "sales_12m": 207,
+     "low_confidence": false
+    },
+    "flat": {
+     "average_3y": 89747,
+     "sales_3y": 91,
+     "median_12m": 90000,
+     "sales_12m": 28,
+     "low_confidence": false
+    }
+   },
+   "period": "3 years and 12 months to 30 Sep 2026",
+   "geography": "Crewe — wards: Crewe Central, Crewe East, Crewe North, Crewe South, Crewe St Barnabas, Crewe West",
+   "source": {
+    "name": "HM Land Registry Price Paid Data",
+    "url": "https://landregistry.data.gov.uk/app/ppd",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "unit": "GBP"
+  },
+  "price_trend": {
+   "value": [
+    {
+     "year": 2016,
+     "average": 124183,
+     "sales": 854
+    },
+    {
+     "year": 2017,
+     "average": 131845,
+     "sales": 785
+    },
+    {
+     "year": 2018,
+     "average": 133688,
+     "sales": 720
+    },
+    {
+     "year": 2019,
+     "average": 133339,
+     "sales": 702
+    },
+    {
+     "year": 2020,
+     "average": 139177,
+     "sales": 615
+    },
+    {
+     "year": 2021,
+     "average": 158584,
+     "sales": 913
+    },
+    {
+     "year": 2022,
+     "average": 172172,
+     "sales": 818
+    },
+    {
+     "year": 2023,
+     "average": 170979,
+     "sales": 670
+    },
+    {
+     "year": 2024,
+     "average": 167076,
+     "sales": 631
+    },
+    {
+     "year": 2025,
+     "average": 176230,
+     "sales": 730
+    }
+   ],
+   "period": "2016–2025, calendar years",
+   "geography": "Crewe — wards: Crewe Central, Crewe East, Crewe North, Crewe South, Crewe St Barnabas, Crewe West",
+   "source": {
+    "name": "HM Land Registry Price Paid Data",
+    "url": "https://landregistry.data.gov.uk/app/ppd",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "unit": "GBP"
+  },
+  "radon": {
+   "value": {
+    "class": 1,
+    "of": 6,
+    "share": "<1% of homes above the action level"
+   },
+   "period": "Indicative Atlas version 3 (2022)",
+   "geography": "1 km grid square at the centre of Crewe",
+   "source": {
+    "name": "UKHSA / BGS Indicative Atlas of Radon (1 km)",
+    "url": "https://www.bgs.ac.uk/datasets/radon-data-indicative-atlas-of-radon/",
+    "licence": "Open Government Licence v3.0 · Radon Potential classification © UKHSA · BGS materials © UKRI"
+   },
+   "status": "ok",
+   "note": "Indicative 1 km screening value; use an official address search or property test for a definitive result."
+  },
+  "routes": {
+   "value": null,
+   "period": null,
+   "geography": null,
+   "source": null,
+   "status": "error",
+   "note": "routes failed: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>"
+  },
+  "schools": {
+   "value": {
+    "score": 7.5,
+    "schools": 5,
+    "mix": {
+     "outstanding": 0,
+     "good": 3,
+     "report": 0,
+     "below": 0,
+     "none": 2
+    },
+    "nearest": [
+     {
+      "name": "Ruskin Community High School",
+      "phase": "Secondary",
+      "distance_mi": 0.4,
+      "grade": "Good",
+      "date": "2024-09-08",
+      "url": ""
+     },
+     {
+      "name": "Brierley Primary School",
+      "phase": "Primary",
+      "distance_mi": 0.4,
+      "grade": "Good",
+      "date": "2023-01-23",
+      "url": ""
+     },
+     {
+      "name": "Cheshire Studio School",
+      "phase": "Secondary",
+      "distance_mi": 0.4,
+      "grade": "Good",
+      "date": "2023-05-01",
+      "url": ""
+     },
+     {
+      "name": "Crewe Engineering and Design UTC",
+      "phase": "Secondary",
+      "distance_mi": 0.4,
+      "grade": "No overall grade",
+      "date": "2025-01-20",
+      "url": ""
+     },
+     {
+      "name": "Edleston Primary School",
+      "phase": "Primary",
+      "distance_mi": 0.4,
+      "grade": "Not yet inspected",
+      "date": null,
+      "url": ""
+     }
+    ]
+   },
+   "period": "Latest inspections as at 30 November 2026",
+   "geography": "5 nearest state primary and secondary schools to the centre of Crewe",
+   "source": {
+    "name": "Ofsted management information: state-funded schools, latest inspections",
+    "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
+    "licence": "Open Government Licence v3.0",
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
+   },
+   "status": "ok",
+   "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
+  },
+  "tenure": {
+   "value": {
+    "households": 25679,
+    "owned": 13977,
+    "shared": 201,
+    "social": 4741,
+    "private": 6731,
+    "rent_free": 29,
+    "own_pct": 55.2,
+    "rent_pct": 44.7,
+    "owned_pct": 54.4,
+    "shared_pct": 0.8,
+    "social_pct": 18.5,
+    "private_pct": 26.2,
+    "rent_free_pct": 0.1,
+    "renters_per_100_owners": 81
+   },
+   "period": "Census 2021 (21 March 2021)",
+   "geography": "Crewe — 37 census LSOAs (2021)",
+   "source": {
+    "name": "ONS Census 2021, tenure (TS054) — How life has changed: Census 2021",
+    "url": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000009/",
+    "licence": "Open Government Licence v3.0"
+   },
+   "status": "ok",
+   "comparison": {
+    "England": {
+     "own_pct": 62.3,
+     "rent_pct": 37.6,
+     "social_pct": 17.1,
+     "private_pct": 20.5
+    },
+    "Cheshire East": {
+     "own_pct": 72.9,
+     "rent_pct": 27.1,
+     "social_pct": 11.6,
+     "private_pct": 15.5
+    }
+   },
+   "note": "Households by tenure (TS054). \"Own\" includes shared ownership; \"rent\" is social plus private rented."
+  },
+  "transport_score": {
+   "value": {
+    "overall": 68.8,
+    "public_transport": 67.5,
+    "walking": 69.4,
+    "cycling": 72.6,
+    "driving": 86.8
+   },
+   "period": "Connectivity metric 2025",
+   "geography": "Crewe — mean of 37 LSOAs",
+   "source": {
+    "name": "DfT Transport Connectivity Metric",
+    "url": "https://www.gov.uk/government/publications/transport-connectivity-metric",
+    "licence": "Open Government Licence v3.0",
+    "file": "https://assets.publishing.service.gov.uk/media/68c966fc07d9e92bc5517b80/connectivity_metrics_2025.ods"
+   },
+   "status": "ok",
+   "unit": "score out of 100",
+   "lsoas": [
+    "E01018445",
+    "E01018446",
+    "E01018447",
+    "E01018448",
+    "E01018459",
+    "E01018460",
+    "E01018461",
+    "E01018462",
+    "E01018463",
+    "E01018464",
+    "E01018466",
+    "E01018472",
+    "E01018476",
+    "E01018477",
+    "E01018478",
+    "E01018479",
+    "E01018482",
+    "E01018483",
+    "E01018484",
+    "E01018485",
+    "E01018486",
+    "E01018487",
+    "E01018488",
+    "E01018489",
+    "E01018496",
+    "E01018497",
+    "E01018498",
+    "E01018499",
+    "E01018500",
+    "E01018501",
+    "E01018502",
+    "E01018510",
+    "E01018511",
+    "E01018512",
+    "E01018513",
+    "E01034669",
+    "E01034670"
+   ],
+   "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
+  }
+ },
+ "updated": "2026-12-15"
+}

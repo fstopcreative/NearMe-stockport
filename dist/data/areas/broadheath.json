@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 11.1,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 8.1,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Broadheath — wards: Broadheath",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 134,
-   "previous": 380992,
+   "sample": 142,
+   "previous": 387130,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -68,8 +68,8 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 423403,
-   "period": "12 months to 31 Aug 2026",
+   "value": 418482,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Broadheath — wards: Broadheath",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -78,31 +78,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 134,
+   "sample": 142,
    "median": 403750
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -338,14 +334,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -511,10 +511,50 @@
   "development_sites": {
    "value": {
     "count": 21,
-    "homes": 227,
+    "homes": 664,
     "hectares": 9.0,
     "permissioned": 14,
     "sites": [
+     {
+      "name": "Land at Oakfield Road (Altair) Moss Lane, Altrincham",
+      "ref": "1696-02",
+      "homes": 85,
+      "hectares": 1.25,
+      "status": "Permission granted",
+      "permission_date": "2017-07-14",
+      "distance_mi": 0.8,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.387159/-2.3465835"
+     },
+     {
+      "name": "Land at Oakfield Road (Altair) Moss Lane, Altrincham",
+      "ref": "1696",
+      "homes": 85,
+      "hectares": 2.5,
+      "status": "Permission granted",
+      "permission_date": "2017-07-14",
+      "distance_mi": 0.8,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2018_gm#os_maps_light/18/53.387159/-2.3465835"
+     },
+     {
+      "name": "Lynnfield House, Milton House, Church Street, Altrincham, WA14 4DZ",
+      "ref": "2252",
+      "homes": 80,
+      "hectares": 0.9,
+      "status": "Permission granted",
+      "permission_date": "2016-02-15",
+      "distance_mi": 0.4,
+      "url": "https://mappinggm.org.uk/gmodin"
+     },
+     {
+      "name": "Regent Road Car Park, Altrincham",
+      "ref": "1582",
+      "homes": 70,
+      "hectares": 0.61,
+      "status": "Permission granted",
+      "permission_date": "2019-01-17",
+      "distance_mi": 0.8,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.385217/-2.3528071"
+     },
      {
       "name": "Clarendon House, Stamford New Road, Altrincham, WA14 1BY",
       "ref": "2144",
@@ -546,53 +586,13 @@
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
-      "name": "Mansion House, Manchester Road, Altrincham",
-      "ref": "2084",
-      "homes": 30,
-      "hectares": 0.43,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.3,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Former Brentwood School, Timperley, Altrincham, WA14 1SR",
-      "ref": "2394",
-      "homes": 18,
-      "hectares": 0.4,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.7,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Mayors Road/Manors Road, Altrincham",
-      "ref": "1586",
-      "homes": 17,
-      "hectares": 0.35,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.9,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Wharf Road, Altrincham",
-      "ref": "1568",
-      "homes": 11,
-      "hectares": 0.22,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.4,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Land rear of 16-24 The Downs, Altrincham, WA14 2PU",
-      "ref": "2273",
-      "homes": 10,
-      "hectares": 0.21,
+      "name": "Ashley House, Ashley Road, Altrincham, WA14 2DW",
+      "ref": "2364",
+      "homes": 32,
+      "hectares": 0.01,
       "status": "Permission granted",
-      "permission_date": "2016-06-13",
-      "distance_mi": 0.8,
+      "permission_date": "2014-09-09",
+      "distance_mi": 0.9,
       "url": "https://mappinggm.org.uk/gmodin"
      }
     ]
@@ -609,15 +609,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -688,10 +688,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -703,10 +703,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -744,63 +744,76 @@
   "news": {
    "value": [
     {
-     "title": "Altrincham man among 16 charged with violent disorder following football-related incident",
+     "title": "Job: Teaching Assistant Level 2 at Broadheath Primary School",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "8 Dec 2026",
+     "tag": "Schools",
+     "tone": "success",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/jobs/2026/12/08/job-teaching-assistant-level-2-at-broadheath-primary-school/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bps--1-.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Three Altrincham sites earmarked for new homes as Trafford submits development plan to Government",
+     "excerpt": "",
+     "date": "15 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/altrincham-man-among-16-charged-with-violent-disorder-following-football-related-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/police-e1600072420681--1--1--1-.webp",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/15/three-altrincham-sites-earmarked-for-new-homes-as-trafford-submits-development-plan-to-government/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/NewStreet_Altrincham_View01--1-.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "What are your Trafford neighbours planning? Latest applications revealed",
+     "title": "What's being planned near you? Latest Trafford planning applications",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26712480.trafford-planning-applications-include-plans-120-homes/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/18954988/",
+     "url": "https://www.messengernewspapers.co.uk/news/26816099.trafford-councils-latest-planning-applications-revealed/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "New operator sought to revive fortunes of historic Bowdon pub",
+     "title": "Police appeal after man injured in glass attack at Timperley pub",
      "excerpt": "",
-     "date": "9 Nov 2026",
-     "tag": "Nearby · Bowdon",
+     "date": "14 Dec 2026",
+     "tag": "Nearby · Timperley",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/09/new-operator-sought-to-revive-fortunes-of-historic-bowdon-pub/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/griffin.jpg",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Bowdon"
+     "near": "Timperley"
     },
     {
-     "title": "'An exciting new chapter': Bowdon Prep head on the school's first term welcoming boys",
+     "title": "2,500 homes, a school and a new tram stop: The plan for Timperley’s countryside",
      "excerpt": "",
-     "date": "6 Nov 2026",
-     "tag": "Nearby · Bowdon",
+     "date": "9 Dec 2026",
+     "tag": "Nearby · Timperley",
      "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/06/an-exciting-new-chapter-bowdon-prep-head-on-the-schools-first-term-welcoming-boys/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/SMT-Co-Ed-Preferred--1---1-.jpg",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/2500-homes-school-new-tram-35030663",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35030692.ece/ALTERNATES/s615/0_Davenport-Green-Masterplan-Sketch.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Bowdon"
+     "near": "Timperley"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Broadheath",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -832,8 +845,8 @@
      "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
     }
    ],
-   "scope": "nearby",
-   "local_count": 0,
+   "scope": "local",
+   "local_count": 1,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -847,6 +860,15 @@
      "tone": "--ax-viz-emerald",
      "ll": "53.39183,-2.35584",
      "dist": "0.3 mi"
+    },
+    {
+     "name": "Woodstock Park",
+     "addr": "Broadheath",
+     "type": "Park",
+     "dist_mi": 0.5,
+     "tone": "--ax-viz-emerald",
+     "ll": "53.40257,-2.36359",
+     "dist": "0.5 mi"
     },
     {
      "name": "Navigation Road",
@@ -864,15 +886,6 @@
      "dist_mi": 0.6,
      "tone": "--ax-viz-violet",
      "ll": "53.39577,-2.34333",
-     "dist": "0.6 mi"
-    },
-    {
-     "name": "Navigation Park",
-     "addr": "Broadheath",
-     "type": "Park",
-     "dist_mi": 0.6,
-     "tone": "--ax-viz-emerald",
-     "ll": "53.39746,-2.34535",
      "dist": "0.6 mi"
     },
     {
@@ -1053,35 +1066,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 544111,
-     "sales_3y": 64,
+     "average_3y": 547668,
+     "sales_3y": 63,
      "median_12m": 602500,
-     "sales_12m": 18,
+     "sales_12m": 16,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 434250,
-     "sales_3y": 232,
-     "median_12m": 433000,
-     "sales_12m": 71,
+     "average_3y": 433740,
+     "sales_3y": 237,
+     "median_12m": 440000,
+     "sales_12m": 80,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 350599,
-     "sales_3y": 83,
-     "median_12m": 344376,
-     "sales_12m": 26,
+     "average_3y": 348878,
+     "sales_3y": 84,
+     "median_12m": 337500,
+     "sales_12m": 27,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 199066,
-     "sales_3y": 92,
+     "average_3y": 196951,
+     "sales_3y": 90,
      "median_12m": 205000,
      "sales_12m": 19,
      "low_confidence": false
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Broadheath — wards: Broadheath",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1140,8 +1153,8 @@
     },
     {
      "year": 2025,
-     "average": 383279,
-     "sales": 162
+     "average": 381406,
+     "sales": 163
     }
    ],
    "period": "2016–2025, calendar years",
@@ -1182,18 +1195,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 363,
+      "trips": 965,
       "school": false
      },
      {
       "number": "249",
-      "from": "Wythenshawe",
-      "to": "Altrincham",
+      "from": "Altrincham",
+      "to": "Wythenshawe",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 159,
+      "trips": 443,
       "school": false
      },
      {
@@ -1204,7 +1217,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 144,
+      "trips": 398,
       "school": false
      },
      {
@@ -1215,7 +1228,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 113,
+      "trips": 343,
       "school": false
      },
      {
@@ -1226,7 +1239,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 47,
+      "trips": 141,
       "school": false
      },
      {
@@ -1237,7 +1250,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 47,
+      "trips": 126,
       "school": false
      },
      {
@@ -1248,7 +1261,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 36,
+      "trips": 100,
       "school": false
      },
      {
@@ -1259,7 +1272,29 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 35,
+      "trips": 98,
+      "school": false
+     },
+     {
+      "number": "263N",
+      "from": "Altrincham",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 22,
+      "school": false
+     },
+     {
+      "number": "755",
+      "from": "Northern Moor",
+      "to": "Altrincham Schools",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 5,
       "school": false
      },
      {
@@ -1329,17 +1364,6 @@
       "school": false
      },
      {
-      "number": "755",
-      "from": "Northern Moor",
-      "to": "Altrincham Schools",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": false
-     },
-     {
       "number": "732",
       "from": "Broadheath",
       "to": "Altrincham Coll of Arts",
@@ -1349,17 +1373,6 @@
       ],
       "trips": 2,
       "school": false
-     },
-     {
-      "number": "757",
-      "from": "Eccles",
-      "to": "Loreto Grammar School",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 6,
-      "school": true
      },
      {
       "number": "789",
@@ -1373,8 +1386,30 @@
       "school": true
      },
      {
+      "number": "746",
+      "from": "Altrincham Grammar School",
+      "to": "Brooklands",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 5,
+      "school": true
+     },
+     {
       "number": "752",
       "from": "Cheadle",
+      "to": "Loreto Grammar School",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
+      "school": true
+     },
+     {
+      "number": "757",
+      "from": "Eccles",
       "to": "Loreto Grammar School",
       "via": [],
       "operators": [
@@ -1406,6 +1441,17 @@
       "school": true
      },
      {
+      "number": "759",
+      "from": "Altrincham Girls Grammar",
+      "to": "Loreto Gramma",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 3,
+      "school": true
+     },
+     {
       "number": "773",
       "from": "Altrincham College",
       "to": "Bowdon",
@@ -1415,42 +1461,9 @@
       ],
       "trips": 3,
       "school": true
-     },
-     {
-      "number": "746",
-      "from": "Altrincham Grammar School",
-      "to": "Brooklands",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": true
-     },
-     {
-      "number": "759",
-      "from": "Altrincham Girls Grammar",
-      "to": "Loreto Gramma",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": true
-     },
-     {
-      "number": "760",
-      "from": "Altrincham Grammar School for Boys",
-      "to": "Loreto Gramma",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": true
      }
     ],
-    "bus_total": 25,
+    "bus_total": 26,
     "rail": [
      {
       "name": "Navigation Road",
@@ -1513,7 +1526,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Broadheath",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1577,13 +1590,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Broadheath",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1661,5 +1674,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

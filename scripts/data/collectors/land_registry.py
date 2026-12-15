@@ -49,6 +49,7 @@ def load_sales(years):
     for y in range(today.year - years, today.year + 1):
         rows = fetch(['TRAFFORD'], date(y, 1, 1), date(y + 1, 1, 1))
         rows += fetch(['STOCKPORT'], date(y, 1, 1), date(y + 1, 1, 1))
+        rows += fetch(['CHESHIRE EAST'], date(y, 1, 1), date(y + 1, 1, 1))
         rows += fetch(['WARRINGTON'], date(y, 1, 1), date(y + 1, 1, 1), 'FILTER(STRSTARTS(?postcode, "WA13"))')
         log(f'price paid {y}: {len(rows)} sales')
         for r in rows:

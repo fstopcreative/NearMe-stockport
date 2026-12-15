@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": -4.1,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 1.9,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Partington — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 78,
-   "previous": 260359,
+   "sample": 87,
+   "previous": 256080,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -68,8 +68,8 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 249614,
-   "period": "12 months to 31 Aug 2026",
+   "value": 261056,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Partington — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -78,31 +78,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 78,
-   "median": 252500
+   "sample": 87,
+   "median": 270000
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -338,14 +334,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -460,7 +460,7 @@
   "development_sites": {
    "value": {
     "count": 23,
-    "homes": 619,
+    "homes": 622,
     "hectares": 14.0,
     "permissioned": 11,
     "sites": [
@@ -558,15 +558,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -637,10 +637,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -652,10 +652,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -693,74 +693,60 @@
   "news": {
    "value": [
     {
-     "title": "Carrington relief road has 1,000 against it and makes some 'ashamed to be human', but it will be happening",
+     "title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
      "excerpt": "",
-     "date": "6 Nov 2026",
-     "tag": "Transport",
-     "tone": "info",
+     "date": "10 Dec 2026",
+     "tag": "Nearby · Carrington",
+     "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/shouts-disgrace-carringtons-notorious-relief-34870255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33248399.ece/ALTERNATES/s615/0_Carrington-Relief-Road-consultation-1.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "New Urmston wellness centre opens offering range of therapies under one roof",
-     "excerpt": "",
-     "date": "9 Nov 2026",
-     "tag": "Nearby · Flixton",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26703610.urmston-therapy-centre-opens-offering-range-treatments/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21676719/",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s615/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Flixton"
+     "near": "Carrington"
     },
     {
-     "title": "Urmston Choral Society to spread Christmas cheer with two festive concerts",
+     "title": "Trafford Centre Boxing Day sales - opening times and shops NOT opening on December 26",
      "excerpt": "",
-     "date": "3 Nov 2026",
-     "tag": "Nearby · Flixton",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26692319.urmston-choral-society-perform-two-christmas-concerts/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21661564/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Flixton"
-    },
-    {
-     "title": "I was told I had cancer and may not survive the night - 45 years later I'm still here",
-     "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/man-63-diagnosed-with-cancer-34888049",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34888079.ece/ALTERNATES/s615/1_REAL-LIFE-Derrick-Derbyshire.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/trafford-centre-boxing-day-sales-35052016",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055569.ece/ALTERNATES/s615/1_HARIBO-Holly-Jolly-Grotto.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Trafford Centre confirms new flagship store from major fashion retailer as owners issue emotional update",
+     "title": "Salford taxi driver taken to court after he's snared at Manchester United match",
      "excerpt": "",
-     "date": "9 Nov 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/trafford-centre-confirms-new-flagship-34882167",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34884723.ece/ALTERNATES/s615/0_DBR_MEN_071126Trafford_07jpeg.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-taxi-driver-taken-court-35052281",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article32580409.ece/ALTERNATES/s615/3_Manchester-United-FC-v-Wolverhampton-Wanderers-FC-Premier-League.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "'Every penny counts': Inside the Greater Manchester food desert town",
+     "excerpt": "",
+     "date": "13 Dec 2026",
+     "tag": "Nearby news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/every-penny-counts-inside-greater-35032758",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35032813.ece/ALTERNATES/s615/0_Progressive-Partington-campaign-for-supermarket-1.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Partington",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -772,6 +758,7 @@
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
     "Warrington Guardian",
+    "Manchester Evening News – Urmston",
     "Altrincham Today",
     "Manchester Evening News – Altrincham"
    ],
@@ -789,6 +776,10 @@
      "url": "https://www.warringtonguardian.co.uk/news/rss/"
     },
     {
+     "name": "Manchester Evening News – Urmston",
+     "url": "https://www.manchestereveningnews.co.uk/all-about/urmston?service=rss"
+    },
+    {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
     },
@@ -797,8 +788,8 @@
      "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
     }
    ],
-   "scope": "local",
-   "local_count": 1,
+   "scope": "nearby",
+   "local_count": 0,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -981,35 +972,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 346210,
-     "sales_3y": 67,
-     "median_12m": 349995,
-     "sales_12m": 7,
+     "average_3y": 350054,
+     "sales_3y": 68,
+     "median_12m": 350000,
+     "sales_12m": 11,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 251938,
-     "sales_3y": 198,
+     "average_3y": 254717,
+     "sales_3y": 208,
      "median_12m": 280000,
-     "sales_12m": 42,
+     "sales_12m": 48,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 198940,
-     "sales_3y": 81,
+     "average_3y": 199929,
+     "sales_3y": 83,
      "median_12m": 196000,
-     "sales_12m": 27,
+     "sales_12m": 25,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 117929,
-     "sales_3y": 7,
+     "average_3y": 118438,
+     "sales_3y": 8,
      "median_12m": null,
-     "sales_12m": 2,
+     "sales_12m": 3,
      "low_confidence": true
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Partington — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1063,13 +1054,13 @@
     },
     {
      "year": 2024,
-     "average": 253512,
+     "average": 253458,
      "sales": 138
     },
     {
      "year": 2025,
-     "average": 259067,
-     "sales": 155
+     "average": 264490,
+     "sales": 169
     }
    ],
    "period": "2016–2025, calendar years",
@@ -1110,18 +1101,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 288,
+      "trips": 677,
       "school": false
      },
      {
       "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
+      "from": "Manchester",
+      "to": "Partington",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 237,
+      "trips": 508,
       "school": false
      },
      {
@@ -1132,7 +1123,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 144,
+      "trips": 424,
       "school": false
      },
      {
@@ -1143,7 +1134,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 144,
+      "trips": 386,
       "school": false
      },
      {
@@ -1157,7 +1148,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 53,
+      "trips": 125,
       "school": false
      },
      {
@@ -1168,7 +1159,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 23,
+      "trips": 49,
       "school": false
      },
      {
@@ -1182,7 +1173,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 10,
+      "trips": 30,
       "school": false
      },
      {
@@ -1195,7 +1186,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      },
      {
@@ -1224,6 +1215,17 @@
       "school": false
      },
      {
+      "number": "995",
+      "from": "St Patrick's High School",
+      "to": "Cadishead",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 3,
+      "school": true
+     },
+     {
       "number": "795",
       "from": "Cadishead",
       "to": "Wellacre Academy",
@@ -1238,17 +1240,6 @@
       "number": "736",
       "from": "Ashton-on-Mersey",
       "to": "Broadoak School",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": true
-     },
-     {
-      "number": "995",
-      "from": "St Patrick's High School",
-      "to": "Cadishead",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1281,7 +1272,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Partington",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1293,13 +1284,13 @@
   },
   "schools": {
    "value": {
-    "score": 5.6,
+    "score": 5.9,
     "schools": 5,
     "mix": {
      "outstanding": 0,
      "good": 2,
-     "report": 0,
-     "below": 2,
+     "report": 1,
+     "below": 1,
      "none": 1
     },
     "nearest": [
@@ -1323,8 +1314,8 @@
       "name": "Broadoak School",
       "phase": "Secondary",
       "distance_mi": 0.5,
-      "grade": "Requires improvement",
-      "date": "2024-06-09",
+      "grade": "Expected standard",
+      "date": "2026-10-13",
       "url": ""
      },
      {
@@ -1345,13 +1336,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Partington",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1425,5 +1416,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

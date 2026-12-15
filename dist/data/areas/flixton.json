@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 4.4,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 2.6,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Flixton — wards: Flixton",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 139,
-   "previous": 358883,
+   "sample": 140,
+   "previous": 363481,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -68,8 +68,8 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 374743,
-   "period": "12 months to 31 Aug 2026",
+   "value": 372838,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Flixton — wards: Flixton",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -78,31 +78,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 139,
-   "median": 354000
+   "sample": 140,
+   "median": 353000
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -338,14 +334,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -495,15 +495,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -574,10 +574,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -589,10 +589,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -630,87 +630,60 @@
   "news": {
    "value": [
     {
-     "title": "New Urmston wellness centre opens offering range of therapies under one roof",
+     "title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
      "excerpt": "",
-     "date": "9 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26703610.urmston-therapy-centre-opens-offering-range-treatments/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21676719/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Urmston Choral Society to spread Christmas cheer with two festive concerts",
-     "excerpt": "",
-     "date": "3 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26692319.urmston-choral-society-perform-two-christmas-concerts/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21661564/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Carrington relief road has 1,000 against it and makes some 'ashamed to be human', but it will be happening",
-     "excerpt": "",
-     "date": "6 Nov 2026",
+     "date": "10 Dec 2026",
      "tag": "Nearby · Carrington",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/shouts-disgrace-carringtons-notorious-relief-34870255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33248399.ece/ALTERNATES/s615/0_Carrington-Relief-Road-consultation-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s615/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Carrington"
     },
     {
-     "title": "Take a look inside this Urmston home packed with period features",
+     "title": "'We serve the best Guinness anywhere in Manchester'",
      "excerpt": "",
-     "date": "8 Nov 2026",
-     "tag": "Nearby · Urmston",
+     "date": "13 Dec 2026",
+     "tag": "Nearby news",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26694515.four-storey-edwardian-home-urmston-sale-675-000/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21664589/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
-    },
-    {
-     "title": "Manchester trial day seven LIVE as nine men on trial after husband drugged and raped wife",
-     "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
+     "source": "Manchester Evening News – Urmston",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34843737.ece/ALTERNATES/s615/3_Trial1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/urmston-pub-set-former-station-35038485",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35039354.ece/ALTERNATES/s615/0_AMR_MEN_101226_AC_13.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Three men charged after attempted burglaries in Stockport",
+     "title": "A simple blood test fell through the cracks. By the time they realised, it was a year too late",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Greater Manchester",
+     "date": "10 Dec 2026",
+     "tag": "Nearby news",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
+     "source": "Manchester Evening News – Urmston",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/three-men-charged-after-attempted-34889268",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34889296.ece/ALTERNATES/s615/0_IBP_NEC_260722police_02JPG.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/simple-blood-test-fell-through-35034096",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35034230.ece/ALTERNATES/s615/0_Untitled.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Manchester’s original Zippy Santa finds new permanent home as part of major new plans",
+     "excerpt": "",
+     "date": "9 Dec 2026",
+     "tag": "Nearby news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Urmston",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/manchesters-original-zippy-santa-finds-35030303",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35030333.ece/ALTERNATES/s615/0_SAP_MEN_XMAS___03JPG.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Flixton",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -721,10 +694,9 @@
    "feeds": [
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
+    "Manchester Evening News – Urmston",
     "Manchester Evening News – Sale",
-    "Altrincham Today",
-    "Manchester Evening News – Greater Manchester",
-    "BBC News – Manchester"
+    "Altrincham Today"
    ],
    "feed_links": [
     {
@@ -736,24 +708,20 @@
      "url": "https://www.manchestereveningnews.co.uk/all-about/trafford?service=rss"
     },
     {
+     "name": "Manchester Evening News – Urmston",
+     "url": "https://www.manchestereveningnews.co.uk/all-about/urmston?service=rss"
+    },
+    {
      "name": "Manchester Evening News – Sale",
      "url": "https://www.manchestereveningnews.co.uk/all-about/sale?service=rss"
     },
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
-    },
-    {
-     "name": "Manchester Evening News – Greater Manchester",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
-    },
-    {
-     "name": "BBC News – Manchester",
-     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
-   "scope": "local",
-   "local_count": 2,
+   "scope": "nearby",
+   "local_count": 0,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -964,35 +932,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 461711,
+     "average_3y": 467889,
      "sales_3y": 59,
      "median_12m": 435000,
      "sales_12m": 16,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 362371,
-     "sales_3y": 282,
-     "median_12m": 358250,
+     "average_3y": 362118,
+     "sales_3y": 284,
+     "median_12m": 355750,
      "sales_12m": 96,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 319542,
-     "sales_3y": 62,
+     "average_3y": 321327,
+     "sales_3y": 63,
      "median_12m": 335000,
-     "sales_12m": 19,
+     "sales_12m": 20,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 171041,
-     "sales_3y": 27,
+     "average_3y": 170924,
+     "sales_3y": 25,
      "median_12m": 158250,
      "sales_12m": 8,
      "low_confidence": true
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Flixton — wards: Flixton",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1051,8 +1019,8 @@
     },
     {
      "year": 2025,
-     "average": 371069,
-     "sales": 163
+     "average": 371177,
+     "sales": 165
     }
    ],
    "period": "2016–2025, calendar years",
@@ -1089,25 +1057,22 @@
       "number": "256",
       "from": "Manchester",
       "to": "Flixton",
-      "via": [
-       "Hulme",
-       "Stretford"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 349,
-      "school": false
-     },
-     {
-      "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 237,
+      "trips": 722,
+      "school": false
+     },
+     {
+      "number": "255",
+      "from": "Manchester",
+      "to": "Partington",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 508,
       "school": false
      },
      {
@@ -1118,7 +1083,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 142,
+      "trips": 419,
       "school": false
      },
      {
@@ -1129,7 +1094,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 140,
+      "trips": 291,
       "school": false
      },
      {
@@ -1140,7 +1105,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 76,
+      "trips": 212,
       "school": false
      },
      {
@@ -1153,7 +1118,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      },
      {
@@ -1179,9 +1144,9 @@
       "school": false
      },
      {
-      "number": "789",
-      "from": "Lostock",
-      "to": "Blessed Thomas Holford College",
+      "number": "766",
+      "from": "Davyhulme",
+      "to": "St Ambrose College",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1190,14 +1155,14 @@
       "school": true
      },
      {
-      "number": "766",
-      "from": "Davyhulme",
-      "to": "St Ambrose College",
+      "number": "789",
+      "from": "Lostock",
+      "to": "Blessed Thomas Holford College",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": true
      },
      {
@@ -1285,7 +1250,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Flixton",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1297,13 +1262,13 @@
   },
   "schools": {
    "value": {
-    "score": 6.9,
+    "score": 7.0,
     "schools": 5,
     "mix": {
      "outstanding": 0,
      "good": 3,
-     "report": 1,
-     "below": 1,
+     "report": 2,
+     "below": 0,
      "none": 0
     },
     "nearest": [
@@ -1335,8 +1300,8 @@
       "name": "Acre Hall Primary School",
       "phase": "Primary",
       "distance_mi": 0.5,
-      "grade": "Requires improvement",
-      "date": "2024-09-08",
+      "grade": "Needs attention",
+      "date": "2026-11-30",
       "url": ""
      },
      {
@@ -1349,13 +1314,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Flixton",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1433,5 +1398,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

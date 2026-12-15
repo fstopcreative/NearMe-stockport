@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": -1.5,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": -3.4,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Old Trafford — wards: Old Trafford",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 76,
-   "previous": 339521,
+   "sample": 72,
+   "previous": 346724,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -92,8 +92,8 @@
    "reviewed": "2026-10-13"
   },
   "average_price": {
-   "value": 334354,
-   "period": "12 months to 31 Aug 2026",
+   "value": 335048,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Old Trafford — wards: Old Trafford",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -102,31 +102,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 76,
-   "median": 321500
+   "sample": 72,
+   "median": 320500
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -362,14 +358,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -503,7 +503,7 @@
   "development_sites": {
    "value": {
     "count": 49,
-    "homes": 9750,
+    "homes": 12197,
     "hectares": 40.9,
     "permissioned": 27,
     "sites": [
@@ -528,6 +528,16 @@
       "url": "https://map.salford.gov.uk/?lyrs=v_brownfield_land_register#18/53.4700/-2.2869"
      },
      {
+      "name": "Fortis Quay - land at Furness Quay",
+      "ref": "S/ORD/117",
+      "homes": 707,
+      "hectares": 1.48,
+      "status": "Permission granted",
+      "permission_date": "2020-08-25",
+      "distance_mi": 0.9,
+      "url": "https://map.salford.gov.uk/maps/?lyrs=brownfield_land_register_2017#18/53.472881/-2.284524"
+     },
+     {
       "name": "Chester House, 1 Boyer Street, Stretford, M16 0RE",
       "ref": "2370",
       "homes": 660,
@@ -535,6 +545,16 @@
       "status": "No permission yet",
       "permission_date": null,
       "distance_mi": 0.2,
+      "url": "https://mappinggm.org.uk/gmodin"
+     },
+     {
+      "name": "Pomona Docks II, Pomona Stand, Old Trafford",
+      "ref": "1848-2",
+      "homes": 546,
+      "hectares": 1.62,
+      "status": "Permission granted",
+      "permission_date": "2007-05-04",
+      "distance_mi": 0.4,
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
@@ -566,26 +586,6 @@
       "permission_date": null,
       "distance_mi": 0.9,
       "url": "https://map.salford.gov.uk/?lyrs=v_brownfield_land_register_2019#19/53.472362/-2.284174"
-     },
-     {
-      "name": "Navigation House 1 Furness Quay Salford M50 3XZ",
-      "ref": "H/QYS/018",
-      "homes": 421,
-      "hectares": 0.49,
-      "status": "Permission granted",
-      "permission_date": "2019-12-06",
-      "distance_mi": 0.9,
-      "url": "https://map.salford.gov.uk/?lyrs=v_brownfield_land_register#18/53.4724/-2.2842"
-     },
-     {
-      "name": "HQ, Reception Ground Floor Clippers Quay Salford M50 3XP",
-      "ref": "H/QYS/019",
-      "homes": 402,
-      "hectares": 0.19,
-      "status": "Pending decision",
-      "permission_date": null,
-      "distance_mi": 0.5,
-      "url": "https://map.salford.gov.uk/?lyrs=v_brownfield_land_register#18/53.4669/-2.2861"
      }
     ]
    },
@@ -701,15 +701,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -821,10 +821,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -836,10 +836,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -903,62 +903,98 @@
   "news": {
    "value": [
     {
-     "title": "What are your Trafford neighbours planning? Latest applications revealed",
+     "title": "Taxi driver banned after illegally picking up passengers near Old Trafford",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Nearby · Stretford",
+     "date": "15 Dec 2026",
+     "tag": "Local news",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26712480.trafford-planning-applications-include-plans-120-homes/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/18954988/",
+     "url": "https://www.messengernewspapers.co.uk/news/26816585.taxi-driver-banned-illegal-pick-up-near-old-trafford/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21132919/",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Stretford"
+     "scope": "local"
     },
     {
-     "title": "New Urmston wellness centre opens offering range of therapies under one roof",
+     "title": "Salford taxi driver taken to court after he's snared at Manchester United match",
      "excerpt": "",
-     "date": "9 Nov 2026",
-     "tag": "Nearby · Urmston",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26703610.urmston-therapy-centre-opens-offering-range-treatments/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21676719/",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-taxi-driver-taken-court-35052281",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article32580409.ece/ALTERNATES/s615/3_Manchester-United-FC-v-Wolverhampton-Wanderers-FC-Premier-League.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
+     "scope": "local"
     },
     {
-     "title": "Take a look inside this Urmston home packed with period features",
+     "title": "Seb Coe speaks out on Manchester United's new stadium plan amid fan protests and relegation fears",
      "excerpt": "",
-     "date": "8 Nov 2026",
-     "tag": "Nearby · Urmston",
+     "date": "9 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/seb-coe-manchester-united-stadium-35029655",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35029667.ece/ALTERNATES/s615/0_Manchester-United-Stadium-Update-Handout-Photo.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26694515.four-storey-edwardian-home-urmston-sale-675-000/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21664589/",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
+     "scope": "nearby"
     },
     {
-     "title": "Manchester trial day seven LIVE as nine men on trial after husband drugged and raped wife",
+     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34843737.ece/ALTERNATES/s615/3_Trial1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Third BBC presenter leaves after 25 years amid broadcaster cuts",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/national/uk-today/26819581.bbc-weather-presenter-chris-fawkes-leaves-25-years/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19582576/",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Old Trafford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1000,8 +1036,8 @@
      "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
-   "scope": "nearby",
-   "local_count": 0,
+   "scope": "local",
+   "local_count": 3,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1290,28 +1326,28 @@
      "low_confidence": true
     },
     "semi": {
-     "average_3y": 434486,
-     "sales_3y": 52,
-     "median_12m": 455000,
-     "sales_12m": 14,
+     "average_3y": 434835,
+     "sales_3y": 53,
+     "median_12m": 433250,
+     "sales_12m": 16,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 301600,
+     "average_3y": 302020,
      "sales_3y": 131,
-     "median_12m": 295000,
-     "sales_12m": 51,
+     "median_12m": 293750,
+     "sales_12m": 44,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 218933,
-     "sales_3y": 128,
-     "median_12m": 177500,
-     "sales_12m": 8,
+     "average_3y": 219175,
+     "sales_3y": 129,
+     "median_12m": 186000,
+     "sales_12m": 9,
      "low_confidence": false
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Old Trafford — wards: Old Trafford",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1365,8 +1401,8 @@
     },
     {
      "year": 2024,
-     "average": 266148,
-     "sales": 166
+     "average": 266466,
+     "sales": 167
     },
     {
      "year": 2025,
@@ -1407,42 +1443,42 @@
       "line": "Yellow Line",
       "from": "Eccles",
       "to": "Piccadilly",
-      "trips": 1686,
+      "trips": 3184,
       "colour": "#f5c400"
      },
      {
       "line": "Pink Line",
       "from": "East Didsbury",
       "to": "Rochdale Town Centre",
-      "trips": 1630,
+      "trips": 3074,
       "colour": "#e94f8a"
      },
      {
       "line": "Red Line",
       "from": "Trafford Centre",
       "to": "Crumpsall",
-      "trips": 1152,
+      "trips": 2421,
       "colour": "#e30613"
      },
      {
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 1116,
+      "trips": 2347,
       "colour": "#7b2d8e"
      },
      {
       "line": "Navy Line",
       "from": "Manchester Airport",
       "to": "Victoria",
-      "trips": 1091,
+      "trips": 2297,
       "colour": "#283a8a"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 747,
+      "trips": 926,
       "colour": "#6cbe45"
      }
     ],
@@ -1451,13 +1487,11 @@
       "number": "250",
       "from": "Manchester",
       "to": "Trafford Centre",
-      "via": [
-       "Trafford Park"
-      ],
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 663,
+      "trips": 1414,
       "school": false
      },
      {
@@ -1468,21 +1502,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 363,
+      "trips": 965,
       "school": false
      },
      {
       "number": "256",
       "from": "Manchester",
       "to": "Flixton",
-      "via": [
-       "Hulme",
-       "Stretford"
-      ],
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 354,
+      "trips": 730,
       "school": false
      },
      {
@@ -1493,32 +1524,29 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 286,
+      "trips": 597,
       "school": false
      },
      {
       "number": "30",
-      "from": "Manchester",
-      "to": "Traff",
-      "via": [
-       "Salford Quays",
-       "Trafford Park"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 283,
-      "school": false
-     },
-     {
-      "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
+      "from": "Trafford Centre",
+      "to": "Manchester City Centre",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 237,
+      "trips": 577,
+      "school": false
+     },
+     {
+      "number": "255",
+      "from": "Manchester",
+      "to": "Partington",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 508,
       "school": false
      },
      {
@@ -1529,7 +1557,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 174,
+      "trips": 393,
       "school": false
      },
      {
@@ -1540,7 +1568,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 69,
+      "trips": 192,
+      "school": false
+     },
+     {
+      "number": "263N",
+      "from": "Altrincham",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 22,
       "school": false
      },
      {
@@ -1553,7 +1592,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      },
      {
@@ -1603,7 +1642,7 @@
       "school": true
      }
     ],
-    "bus_total": 13,
+    "bus_total": 14,
     "rail": [
      {
       "name": "Trafford Park",
@@ -1669,7 +1708,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Old Trafford",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1733,13 +1772,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Old Trafford",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1818,5 +1857,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

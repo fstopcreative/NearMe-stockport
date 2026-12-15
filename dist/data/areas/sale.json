@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 7.1,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 4.6,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Sale — wards: Sale Central, Sale Moor, Brooklands, Manor",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 514,
-   "previous": 396343,
+   "sample": 498,
+   "previous": 401806,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -72,8 +72,8 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 424351,
-   "period": "12 months to 31 Aug 2026",
+   "value": 420241,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Sale — wards: Sale Central, Sale Moor, Brooklands, Manor",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -82,31 +82,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 514,
-   "median": 380000
+   "sample": 498,
+   "median": 373000
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -342,14 +338,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -477,10 +477,20 @@
   "development_sites": {
    "value": {
     "count": 3,
-    "homes": 93,
+    "homes": 155,
     "hectares": 5.0,
     "permissioned": 1,
     "sites": [
+     {
+      "name": "Crossford Court, Dane Road, Sale, M33 7BZ",
+      "ref": "2605",
+      "homes": 62,
+      "hectares": 3.08,
+      "status": "Permission granted",
+      "permission_date": "2019-01-16",
+      "distance_mi": 0.5,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/17/53.431453/-2.3180011"
+     },
      {
       "name": "Trafford Magistrates' Court, Ashton Lane, Sale, M33 7NR",
       "ref": "2369",
@@ -500,16 +510,6 @@
       "permission_date": null,
       "distance_mi": 0.4,
       "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Crossford Court, Dane Road, Sale, M33 7BZ",
-      "ref": "2605",
-      "homes": null,
-      "hectares": 3.08,
-      "status": "Permission granted",
-      "permission_date": "2019-01-16",
-      "distance_mi": 0.5,
-      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/17/53.431453/-2.3180011"
      }
     ]
    },
@@ -525,15 +525,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -604,10 +604,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -619,10 +619,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -660,75 +660,61 @@
   "news": {
    "value": [
     {
-     "title": "What are your Trafford neighbours planning? Latest applications revealed",
+     "title": "What's being planned near you? Latest Trafford planning applications",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Planning",
-     "tone": "accent",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26712480.trafford-planning-applications-include-plans-120-homes/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/18954988/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Boy, 15, arrested on suspicion of knife possession after Timperley incident",
-     "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/boy-15-arrested-on-suspicion-of-knife-possession-after-timperley-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/brook.png",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26816099.trafford-councils-latest-planning-applications-revealed/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     },
     {
-     "title": "New Urmston wellness centre opens offering range of therapies under one roof",
+     "title": "Police appeal after man injured in glass attack at Timperley pub",
      "excerpt": "",
-     "date": "9 Nov 2026",
-     "tag": "Nearby · Urmston",
+     "date": "14 Dec 2026",
+     "tag": "Nearby · Timperley",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26703610.urmston-therapy-centre-opens-offering-range-treatments/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21676719/",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Urmston"
+     "near": "Timperley"
     },
     {
-     "title": "Take a look inside this Urmston home packed with period features",
+     "title": "Trafford pub issues statement after being forced to introduce new entry rules",
      "excerpt": "",
-     "date": "8 Nov 2026",
-     "tag": "Nearby · Urmston",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26694515.four-storey-edwardian-home-urmston-sale-675-000/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21664589/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
-    },
-    {
-     "title": "Strangers are showing up on Sale mum's doorstep after her side hustle became a burgeoning business",
-     "excerpt": "",
-     "date": "4 Nov 2026",
+     "date": "10 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Sale",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/strangers-showing-up-sale-mums-34809925",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34825494.ece/ALTERNATES/s615/0_JS421450017.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/trafford-pub-issues-statement-after-35035899",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35038154.ece/ALTERNATES/s615/1_AMR_MEN_101226_TTH.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Sale",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -740,7 +726,9 @@
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
     "Manchester Evening News – Sale",
-    "Altrincham Today"
+    "Altrincham Today",
+    "Manchester Evening News – Greater Manchester",
+    "BBC News – Manchester"
    ],
    "feed_links": [
     {
@@ -758,10 +746,18 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
+    },
+    {
+     "name": "Manchester Evening News – Greater Manchester",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
+    },
+    {
+     "name": "BBC News – Manchester",
+     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
-   "scope": "local",
-   "local_count": 1,
+   "scope": "nearby",
+   "local_count": 0,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -988,35 +984,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 678296,
-     "sales_3y": 215,
+     "average_3y": 677071,
+     "sales_3y": 212,
      "median_12m": 687500,
-     "sales_12m": 68,
+     "sales_12m": 62,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 462080,
-     "sales_3y": 655,
-     "median_12m": 443500,
-     "sales_12m": 214,
+     "average_3y": 462863,
+     "sales_3y": 658,
+     "median_12m": 440000,
+     "sales_12m": 207,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 345270,
-     "sales_3y": 451,
-     "median_12m": 340000,
-     "sales_12m": 115,
+     "average_3y": 346404,
+     "sales_3y": 446,
+     "median_12m": 339275,
+     "sales_12m": 112,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 205872,
-     "sales_3y": 351,
-     "median_12m": 193500,
+     "average_3y": 207194,
+     "sales_3y": 352,
+     "median_12m": 195000,
      "sales_12m": 117,
      "low_confidence": false
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Sale — wards: Sale Central, Sale Moor, Brooklands, Manor",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1050,8 +1046,8 @@
     },
     {
      "year": 2020,
-     "average": 340646,
-     "sales": 574
+     "average": 340845,
+     "sales": 575
     },
     {
      "year": 2021,
@@ -1075,8 +1071,8 @@
     },
     {
      "year": 2025,
-     "average": 395693,
-     "sales": 599
+     "average": 395434,
+     "sales": 600
     }
    ],
    "period": "2016–2025, calendar years",
@@ -1112,14 +1108,14 @@
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 1062,
+      "trips": 2236,
       "colour": "#7b2d8e"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 692,
+      "trips": 858,
       "colour": "#6cbe45"
      }
     ],
@@ -1132,7 +1128,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 363,
+      "trips": 965,
       "school": false
      },
      {
@@ -1146,18 +1142,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 258,
+      "trips": 580,
       "school": false
      },
      {
       "number": "249",
-      "from": "Wythenshawe",
-      "to": "Altrincham",
+      "from": "Altrincham",
+      "to": "Wythenshawe",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 159,
+      "trips": 443,
       "school": false
      },
      {
@@ -1168,7 +1164,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 113,
+      "trips": 343,
       "school": false
      },
      {
@@ -1179,7 +1175,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 79,
+      "trips": 219,
+      "school": false
+     },
+     {
+      "number": "281",
+      "from": "Altrincham",
+      "to": "Sale",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 141,
       "school": false
      },
      {
@@ -1193,18 +1200,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 53,
-      "school": false
-     },
-     {
-      "number": "281",
-      "from": "Altrincham",
-      "to": "Sale",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 47,
+      "trips": 125,
       "school": false
      },
      {
@@ -1215,7 +1211,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 36,
+      "trips": 54,
       "school": false
      },
      {
@@ -1229,7 +1225,18 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 10,
+      "trips": 30,
+      "school": false
+     },
+     {
+      "number": "263N",
+      "from": "Altrincham",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 22,
       "school": false
      },
      {
@@ -1266,17 +1273,6 @@
       "school": false
      },
      {
-      "number": "757",
-      "from": "Eccles",
-      "to": "Loreto Grammar School",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 6,
-      "school": true
-     },
-     {
       "number": "789",
       "from": "Lostock",
       "to": "Blessed Thomas Holford College",
@@ -1285,6 +1281,17 @@
        "Bee Network"
       ],
       "trips": 6,
+      "school": true
+     },
+     {
+      "number": "746",
+      "from": "Altrincham Grammar School",
+      "to": "Brooklands",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 5,
       "school": true
      },
      {
@@ -1302,6 +1309,17 @@
       "number": "738",
       "from": "Sale",
       "to": "Altrincham College",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
+      "school": true
+     },
+     {
+      "number": "757",
+      "from": "Eccles",
+      "to": "Loreto Grammar School",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1354,17 +1372,6 @@
       "school": true
      },
      {
-      "number": "746",
-      "from": "Altrincham Grammar School",
-      "to": "Brooklands",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": true
-     },
-     {
       "number": "759",
       "from": "Altrincham Girls Grammar",
       "to": "Loreto Gramma",
@@ -1396,20 +1403,9 @@
       ],
       "trips": 2,
       "school": true
-     },
-     {
-      "number": "780",
-      "from": "Sale Grammar School",
-      "to": "Hale Barns",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 1,
-      "school": true
      }
     ],
-    "bus_total": 25,
+    "bus_total": 26,
     "rail": [
      {
       "name": "Humphrey Park",
@@ -1433,7 +1429,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Sale",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1448,9 +1444,9 @@
     "score": 9.2,
     "schools": 5,
     "mix": {
-     "outstanding": 2,
+     "outstanding": 1,
      "good": 1,
-     "report": 1,
+     "report": 2,
      "below": 0,
      "none": 1
     },
@@ -1491,19 +1487,19 @@
       "name": "Sale Grammar School",
       "phase": "Secondary",
       "distance_mi": 0.5,
-      "grade": "Outstanding",
-      "date": "2022-09-27",
+      "grade": "Exceptional",
+      "date": "2026-11-08",
       "url": ""
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Sale",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1603,5 +1599,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

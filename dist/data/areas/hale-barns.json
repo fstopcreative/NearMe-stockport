@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 11.3,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 13.2,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Hale Barns — wards: Hale Barns & Timperley South",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 119,
-   "previous": 828535,
+   "sample": 118,
+   "previous": 830747,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -72,8 +72,8 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 922571,
-   "period": "12 months to 31 Aug 2026",
+   "value": 940609,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Hale Barns — wards: Hale Barns & Timperley South",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -82,31 +82,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 119,
-   "median": 655000
+   "sample": 118,
+   "median": 677500
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -342,14 +338,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -499,15 +499,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -578,10 +578,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -593,10 +593,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -634,76 +634,63 @@
   "news": {
    "value": [
     {
-     "title": "Remembrance Sunday 2026: Where and when services will take place in Altrincham, Bowdon, Hale and Hale Barns",
+     "title": "Police appeal after man injured in glass attack at Timperley pub",
      "excerpt": "",
-     "date": "2 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/02/remembrance-sunday-2026-where-and-when-services-will-take-place-in-altrincham-bowdon-hale-and-hale-barns/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/IMG_8833.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Former Con Club and Unagi team to open new Japanese and Thai restaurant in Hale",
-     "excerpt": "",
-     "date": "2 Nov 2026",
-     "tag": "Nearby · Hale",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/02/former-con-club-and-unagi-team-to-open-new-japanese-and-thai-restaurant-in-hale/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/ea23a12a-0d3f-4bda-8fe3-7dcd3a22909b.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Hale"
-    },
-    {
-     "title": "Boy, 15, arrested on suspicion of knife possession after Timperley incident",
-     "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/boy-15-arrested-on-suspicion-of-knife-possession-after-timperley-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/brook.png",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     },
     {
-     "title": "Altrincham man among 16 charged with violent disorder following football-related incident",
+     "title": "2,500 homes, a school and a new tram stop: The plan for Timperley’s countryside",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "9 Dec 2026",
+     "tag": "Nearby · Timperley",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/2500-homes-school-new-tram-35030663",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35030692.ece/ALTERNATES/s615/0_Davenport-Green-Masterplan-Sketch.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Timperley"
+    },
+    {
+     "title": "Three Altrincham sites earmarked for new homes as Trafford submits development plan to Government",
+     "excerpt": "",
+     "date": "15 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/altrincham-man-among-16-charged-with-violent-disorder-following-football-related-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/police-e1600072420681--1--1--1-.webp",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/15/three-altrincham-sites-earmarked-for-new-homes-as-trafford-submits-development-plan-to-government/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/NewStreet_Altrincham_View01--1-.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "What are your Trafford neighbours planning? Latest applications revealed",
+     "title": "Driver fined £150 after throwing lager cans onto Altrincham street",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26712480.trafford-planning-applications-include-plans-120-homes/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/18954988/",
+     "url": "https://www.messengernewspapers.co.uk/news/26816788.altrincham-driver-fined-150-throwing-lager-cans/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21843165/",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Hale Barns",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -735,8 +722,8 @@
      "url": "https://www.messengernewspapers.co.uk/news/rss/"
     }
    ],
-   "scope": "local",
-   "local_count": 1,
+   "scope": "nearby",
+   "local_count": 0,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -952,35 +939,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 1100342,
-     "sales_3y": 235,
+     "average_3y": 1101625,
+     "sales_3y": 237,
      "median_12m": 822500,
      "sales_12m": 74,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 509133,
-     "sales_3y": 114,
-     "median_12m": 472500,
+     "average_3y": 502551,
+     "sales_3y": 112,
+     "median_12m": 460000,
      "sales_12m": 33,
      "low_confidence": false
     },
     "terraced": {
      "average_3y": 400000,
      "sales_3y": 23,
-     "median_12m": 337500,
-     "sales_12m": 10,
+     "median_12m": 355000,
+     "sales_12m": 7,
      "low_confidence": true
     },
     "flat": {
-     "average_3y": 423060,
-     "sales_3y": 24,
+     "average_3y": 417587,
+     "sales_3y": 26,
      "median_12m": null,
-     "sales_12m": 2,
+     "sales_12m": 4,
      "low_confidence": true
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Hale Barns — wards: Hale Barns & Timperley South",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1039,8 +1026,8 @@
     },
     {
      "year": 2025,
-     "average": 899453,
-     "sales": 149
+     "average": 896010,
+     "sales": 150
     }
    ],
    "period": "2016–2025, calendar years",
@@ -1074,6 +1061,17 @@
     "trams": [],
     "buses": [
      {
+      "number": "288",
+      "from": "Manchester Airport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 202,
+      "school": false
+     },
+     {
       "number": "88",
       "from": "Altrincham",
       "to": "Knutsford",
@@ -1087,17 +1085,6 @@
       "school": false
      },
      {
-      "number": "288",
-      "from": "Manchester Airport",
-      "to": "Altrincham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 74,
-      "school": false
-     },
-     {
       "number": "283",
       "from": "Altrincham",
       "to": "Warburton Green circular",
@@ -1107,7 +1094,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 35,
+      "trips": 98,
       "school": false
      },
      {
@@ -1120,7 +1107,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 33,
+      "trips": 93,
       "school": false
      },
      {
@@ -1128,6 +1115,19 @@
       "from": "Sale",
       "to": "St Ambrose Collge",
       "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
+      "school": false
+     },
+     {
+      "number": "249",
+      "from": "Wythenshawe",
+      "to": "Altrincham",
+      "via": [
+       "Wythenshawe Hospital"
+      ],
       "operators": [
        "Bee Network"
       ],
@@ -1195,6 +1195,17 @@
       "school": false
      },
      {
+      "number": "766",
+      "from": "Davyhulme",
+      "to": "St Ambrose College",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 8,
+      "school": true
+     },
+     {
       "number": "763",
       "from": "Burnage Academy",
       "to": "St Ambrose College",
@@ -1208,17 +1219,6 @@
      {
       "number": "765",
       "from": "Oldfield Brow",
-      "to": "St Ambrose College",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "766",
-      "from": "Davyhulme",
       "to": "St Ambrose College",
       "via": [],
       "operators": [
@@ -1305,7 +1305,7 @@
       "school": true
      }
     ],
-    "bus_total": 20,
+    "bus_total": 21,
     "rail": [
      {
       "name": "Manchester Airport",
@@ -1350,7 +1350,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Hale Barns",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1414,13 +1414,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Hale Barns",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1498,5 +1498,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

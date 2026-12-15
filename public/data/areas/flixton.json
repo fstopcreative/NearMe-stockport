@@ -683,7 +683,7 @@
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-14",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Flixton",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1398,5 +1398,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

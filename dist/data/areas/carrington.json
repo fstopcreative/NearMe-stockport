@@ -34,19 +34,16 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 17.9,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": null,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Carrington — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
     "url": "https://landregistry.data.gov.uk/app/ppd",
     "licence": "Open Government Licence v3.0"
    },
-   "status": "low-confidence",
-   "unit": "%",
-   "sample": 5,
-   "previous": 311750,
-   "note": "Change in the average sold price; it moves with the mix of homes sold."
+   "status": "no-data",
+   "note": "Not enough sales in one of the two periods"
   },
   "aqma": {
    "value": {
@@ -68,41 +65,36 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 367618,
-   "period": "12 months to 31 Aug 2026",
+   "value": null,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Carrington — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
     "url": "https://landregistry.data.gov.uk/app/ppd",
     "licence": "Open Government Licence v3.0"
    },
-   "status": "low-confidence",
-   "unit": "GBP",
-   "sample": 5,
-   "median": 274000
+   "status": "no-data",
+   "sample": 4,
+   "note": "Fewer than 5 sales in the period"
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -338,14 +330,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -515,15 +511,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -594,10 +590,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -609,10 +605,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -650,75 +646,72 @@
   "news": {
    "value": [
     {
-     "title": "Carrington relief road has 1,000 against it and makes some 'ashamed to be human', but it will be happening",
+     "title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
      "excerpt": "",
-     "date": "6 Nov 2026",
-     "tag": "Transport",
-     "tone": "info",
+     "date": "10 Dec 2026",
+     "tag": "Schools",
+     "tone": "success",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/shouts-disgrace-carringtons-notorious-relief-34870255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33248399.ece/ALTERNATES/s615/0_Carrington-Relief-Road-consultation-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s615/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "New Urmston wellness centre opens offering range of therapies under one roof",
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
-     "date": "9 Nov 2026",
-     "tag": "Nearby · Flixton",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26703610.urmston-therapy-centre-opens-offering-range-treatments/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21676719/",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Flixton"
+     "scope": "nearby"
     },
     {
-     "title": "Urmston Choral Society to spread Christmas cheer with two festive concerts",
+     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
      "excerpt": "",
-     "date": "3 Nov 2026",
-     "tag": "Nearby · Flixton",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26692319.urmston-choral-society-perform-two-christmas-concerts/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21661564/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Flixton"
-    },
-    {
-     "title": "Take a look inside this Urmston home packed with period features",
-     "excerpt": "",
-     "date": "8 Nov 2026",
-     "tag": "Nearby · Urmston",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26694515.four-storey-edwardian-home-urmston-sale-675-000/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21664589/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
-    },
-    {
-     "title": "Manchester trial day seven LIVE as nine men on trial after husband drugged and raped wife",
-     "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34843737.ece/ALTERNATES/s615/3_Trial1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Third BBC presenter leaves after 25 years amid broadcaster cuts",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/national/uk-today/26819581.bbc-weather-presenter-chris-fawkes-leaves-25-years/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19582576/",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Carrington",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -729,6 +722,7 @@
    "feeds": [
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
+    "Manchester Evening News – Urmston",
     "Manchester Evening News – Greater Manchester",
     "BBC News – Manchester"
    ],
@@ -740,6 +734,10 @@
     {
      "name": "Manchester Evening News – Trafford",
      "url": "https://www.manchestereveningnews.co.uk/all-about/trafford?service=rss"
+    },
+    {
+     "name": "Manchester Evening News – Urmston",
+     "url": "https://www.manchestereveningnews.co.uk/all-about/urmston?service=rss"
     },
     {
      "name": "Manchester Evening News – Greater Manchester",
@@ -952,14 +950,14 @@
    "value": {
     "detached": {
      "average_3y": null,
-     "sales_3y": 2,
+     "sales_3y": 3,
      "median_12m": null,
-     "sales_12m": 1,
+     "sales_12m": 2,
      "low_confidence": true
     },
     "semi": {
-     "average_3y": 278159,
-     "sales_3y": 10,
+     "average_3y": 279235,
+     "sales_3y": 11,
      "median_12m": null,
      "sales_12m": 2,
      "low_confidence": true
@@ -968,7 +966,7 @@
      "average_3y": 304083,
      "sales_3y": 6,
      "median_12m": null,
-     "sales_12m": 2,
+     "sales_12m": 0,
      "low_confidence": true
     },
     "flat": {
@@ -979,7 +977,7 @@
      "low_confidence": true
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Carrington — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1074,13 +1072,13 @@
     "buses": [
      {
       "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
+      "from": "Manchester",
+      "to": "Partington",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 237,
+      "trips": 508,
       "school": false
      },
      {
@@ -1091,7 +1089,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 142,
+      "trips": 419,
       "school": false
      },
      {
@@ -1102,7 +1100,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 76,
+      "trips": 212,
       "school": false
      },
      {
@@ -1116,7 +1114,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 53,
+      "trips": 125,
       "school": false
      },
      {
@@ -1130,7 +1128,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 10,
+      "trips": 30,
       "school": false
      },
      {
@@ -1143,7 +1141,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      }
     ],
@@ -1207,7 +1205,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Carrington",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1219,13 +1217,13 @@
   },
   "schools": {
    "value": {
-    "score": 6.9,
+    "score": 7.0,
     "schools": 5,
     "mix": {
      "outstanding": 0,
      "good": 3,
-     "report": 1,
-     "below": 1,
+     "report": 2,
+     "below": 0,
      "none": 0
     },
     "nearest": [
@@ -1257,8 +1255,8 @@
       "name": "Acre Hall Primary School",
       "phase": "Primary",
       "distance_mi": 0.8,
-      "grade": "Requires improvement",
-      "date": "2024-09-08",
+      "grade": "Needs attention",
+      "date": "2026-11-30",
       "url": ""
      },
      {
@@ -1271,13 +1269,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Carrington",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1348,5 +1346,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

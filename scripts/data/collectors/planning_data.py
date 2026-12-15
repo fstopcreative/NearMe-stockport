@@ -19,7 +19,7 @@ from lib.common import http_json, circle_wkt, miles, metric, log, SOURCES, is_re
 API = 'https://www.planning.data.gov.uk/entity.json'
 RADIUS_M = 1500
 FLOOD_RADIUS_M = 1000
-ORG = {'Trafford': 347, 'Warrington': 385}
+ORG = {'Trafford': 347, 'Stockport': 299, 'Cheshire East': 79, 'Warrington': 385}
 # Borough extents (WGS84) for borough-wide counts
 EXTENT = {'Trafford': 'POLYGON((-2.478 53.357, -2.253 53.357, -2.253 53.480, -2.478 53.480, -2.478 53.357))',
           'Stockport': 'POLYGON((-2.247 53.327, -1.992 53.327, -1.992 53.455, -2.247 53.455, -2.247 53.327))'}

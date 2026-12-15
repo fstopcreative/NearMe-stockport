@@ -15,7 +15,7 @@ import re
 from lib.common import http, miles, metric, log
 
 URL = 'https://naptan.api.dft.gov.uk/v1/access-nodes?dataFormat=csv&atcoAreaCodes={codes}'
-ATCO_AREAS = ['180', '068']            # Greater Manchester, Warrington
+ATCO_AREAS = ['180', '068', '060']     # Greater Manchester, Warrington, Cheshire
 CITY_CENTRE = (53.4781, -2.2433)       # St Peter's Square
 SOURCE = {'name': 'NaPTAN — national public transport stops (DfT)', 'url': 'https://beta-naptan.dft.gov.uk/download',
           'licence': 'Open Government Licence v3.0'}

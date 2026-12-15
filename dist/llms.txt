@@ -1,16 +1,16 @@
 # Corelain Near Me — Trafford, Greater Manchester
 
-> Area guide for Trafford (Greater Manchester, UK) and its towns and villages: house prices, price growth, crime, schools, transport connectivity, flood and mining risk, air quality, conservation areas and regeneration. Built by Corelain (https://www.corelain.com/), a Manchester building surveying practice. Figures come from official open data and are refreshed automatically; this file was generated 2026-11-12.
+> Area guide for Trafford (Greater Manchester, UK) and its towns and villages: house prices, price growth, crime, schools, transport connectivity, flood and mining risk, air quality, conservation areas and regeneration. Built by Corelain (https://www.corelain.com/), a Manchester building surveying practice. Figures come from official open data and are refreshed automatically; this file was generated 2026-12-15.
 
 Page: https://nearme.corelain.com/ (Trafford) · any area: https://nearme.corelain.com/?area=<id>
 
 ## Key facts — Trafford
 
-- Average sold price: £459,437 in the 12 months to 31 Aug 2026, from 2,698 sales (HM Land Registry Price Paid Data · 12 months to 31 Aug 2026).
-- Annual change in average sold price: +5.4%; UK +0.9% in the year to August 2026 (HM Land Registry Price Paid Data · 12 months to 31 Aug 2026 vs previous 12 months).
-- Price trend: £296,543 to £446,520 over 2016–2025 (HM Land Registry Price Paid Data · 2016–2025, calendar years).
+- Average sold price: £460,562 in the 12 months to 30 Sep 2026, from 2,731 sales (HM Land Registry Price Paid Data · 12 months to 30 Sep 2026).
+- Annual change in average sold price: +4.6%; UK +1.2% in the year to September 2026 (HM Land Registry Price Paid Data · 12 months to 30 Sep 2026 vs previous 12 months).
+- Price trend: £296,543 to £446,739 over 2016–2025 (HM Land Registry Price Paid Data · 2016–2025, calendar years).
 - Crime: 54.6 police recorded crimes per 1,000 residents in the 12 months to June 2026; England and Wales 83.1; Manchester 104.1 (Home Office police recorded crime, Community Safety Partnership open data tables · 12 months to June 2026).
-- Schools: 11 Outstanding, 43 Good, 10 with a new report card, 3 below Good and 15 with no overall grade; indicative score 7.9/10 (Ofsted management information: state-funded schools, latest inspections · Latest inspections as at 30 September 2026).
+- Schools: 10 Outstanding, 39 Good, 17 with a new report card, 1 below Good and 15 with no overall grade; indicative score 7.9/10 (Ofsted management information: state-funded schools, latest inspections · Latest inspections as at 30 November 2026).
 - Transport connectivity: 73/100 overall, 75/100 by public transport (DfT Transport Connectivity Metric · Connectivity metric 2025).
 - Air quality (background): NO₂ 11.2, PM2.5 6.7, PM10 11.7 µg/m³ (Defra LAQM background maps (1 km grid) · 2026 annual mean (projection from the 2021 base year)).
 - Coal mining: Trafford is partly within the coal mining reporting area (development low risk) (Mining Remediation Authority (Coal Authority) Data Mine · Current layers).
@@ -61,13 +61,13 @@ Party Wall service page: https://www.corelain.com/party-wall-surveyor-manchester
 
 ### House prices
 
-- **What is the average house price in Trafford?** The average sold price in Trafford was £459,437 in the 12 months to 31 Aug 2026, based on 2,698 sales (HM Land Registry Price Paid Data).
-- **Are house prices in Trafford going up?** The average sold price rose 5.4% on the previous 12 months. Across the UK, prices changed by +0.9% in the year to August 2026 (UK House Price Index).
-- **How have prices in Trafford changed over the last ten years?** The yearly average sold price moved from £296,543 to £446,520 over 2016–2025, a change of about 51%.
-- **How much do flats and houses cost in Trafford?** Over the last three years, detached homes £802,060 (1,326 sales), semi-detached homes £439,806 (3,728 sales), terraced homes £368,529 (2,261 sales) and flats £234,742 (1,777 sales). Types with few sales are less reliable.
-- **How much does it cost to rent in Trafford?** The average private rent in Trafford was £1,373 a month in September 2026 (+3.0% on a year earlier), from the ONS Price Index of Private Rents. By size: one-bed £946, two-bed £1,205, three-bed £1,488 and four-plus-bed £2,113.
+- **What is the average house price in Trafford?** The average sold price in Trafford was £460,562 in the 12 months to 30 Sep 2026, based on 2,731 sales (HM Land Registry Price Paid Data).
+- **Are house prices in Trafford going up?** The average sold price rose 4.6% on the previous 12 months. Across the UK, prices changed by +1.2% in the year to September 2026 (UK House Price Index).
+- **How have prices in Trafford changed over the last ten years?** The yearly average sold price moved from £296,543 to £446,739 over 2016–2025, a change of about 51%.
+- **How much do flats and houses cost in Trafford?** Over the last three years, detached homes £807,387 (1,335 sales), semi-detached homes £440,176 (3,765 sales), terraced homes £369,623 (2,265 sales) and flats £236,256 (1,767 sales). Types with few sales are less reliable.
+- **How much does it cost to rent in Trafford?** The average private rent in Trafford was £1,378 a month in October 2026 (+3.3% on a year earlier), from the ONS Price Index of Private Rents. By size: one-bed £948, two-bed £1,209, three-bed £1,494 and four-plus-bed £2,120.
 - **Do more people rent or own in Trafford?** At the 2021 Census, 70% of the 96,269 households in Trafford owned their home (including shared ownership) and 30% rented: 15% from a private landlord and 15% from a council or housing association.
-- **What is the average salary in Trafford?** Full-time employees living in Trafford earned a median £42,973 a year in 2025 (ONS Annual Survey of Hours and Earnings), against £39,243 for England. The average sold price is about 10.7 times that salary.
+- **What is the average salary in Trafford?** Full-time employees living in Trafford earned a median £46,055 a year in 2026 (ONS Annual Survey of Hours and Earnings), against £41,140 for England. The average sold price is about 10.0 times that salary.
 - **How many people live in Trafford?** 235,052 people lived in Trafford at the 2021 Census, in 96,269 households (about 2.44 people per home). 20% were under 15 and 18% were 65 or over.
 
 ### Crime & safety
@@ -79,7 +79,7 @@ Party Wall service page: https://www.corelain.com/party-wall-surveyor-manchester
 
 ### Schools
 
-- **How are schools in Trafford rated by Ofsted?** Of the 82 schools counted, 11 Outstanding, 43 Good, 10 with a new report card, 3 below Good and 15 with no overall grade. Corelain's indicative school score is 7.9 out of 10 (Latest inspections as at 30 September 2026).
+- **How are schools in Trafford rated by Ofsted?** Of the 82 schools counted, 10 Outstanding, 39 Good, 17 with a new report card, 1 below Good and 15 with no overall grade. Corelain's indicative school score is 7.9 out of 10 (Latest inspections as at 30 November 2026).
 - **Why do some schools have no Ofsted grade?** Ofsted stopped giving a one-word overall grade in September 2024. Since November 2025 inspections produce a report card that grades each area separately, from Exceptional to Urgent improvement.
 
 ### Transport
@@ -110,7 +110,7 @@ Party Wall service page: https://www.corelain.com/party-wall-surveyor-manchester
 ### Developments
 
 - **What major developments are planned near Trafford?** Major schemes include New Manchester United Stadium (100,000 seats), Old Trafford Regeneration (OTR MDC) and Trafford Wharfside Masterplan. Check Trafford Council's planning search for individual applications.
-- **How many homes could be built on brownfield land near Trafford?** The council brownfield land registers list 62 sites near Trafford with room for about 1,840 homes; 37 already have planning permission.
+- **How many homes could be built on brownfield land near Trafford?** The council brownfield land registers list 62 sites near Trafford with room for about 3,836 homes; 37 already have planning permission.
 
 ### Conservation
 

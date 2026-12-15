@@ -35,7 +35,7 @@
   },
   "annual_growth": {
    "value": null,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Warburton — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -61,7 +61,7 @@
   },
   "average_price": {
    "value": null,
-   "period": "12 months to 31 Aug 2026",
+   "period": "12 months to 30 Sep 2026",
    "geography": "Warburton — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -74,26 +74,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -329,14 +325,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -458,29 +458,29 @@
   "development_sites": {
    "value": {
     "count": 2,
-    "homes": 0,
+    "homes": 6,
     "hectares": 5.8,
     "permissioned": 0,
     "sites": [
      {
-      "name": "Land at Rixton New Hall",
-      "ref": "2172",
-      "homes": null,
-      "hectares": 4.82,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.5,
-      "url": "https://www.planning.data.gov.uk/entity/1728347"
-     },
-     {
       "name": "Land at Boarded Barn Farm, Birchbrook Road, Lymm, WA13 9RZ",
       "ref": "2704",
-      "homes": null,
+      "homes": 4,
       "hectares": 1.02,
       "status": "Pending decision",
       "permission_date": null,
       "distance_mi": 0.6,
       "url": "https://www.planning.data.gov.uk/entity/1719551"
+     },
+     {
+      "name": "Land at Rixton New Hall",
+      "ref": "2172",
+      "homes": 2,
+      "hectares": 4.82,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.5,
+      "url": "https://www.planning.data.gov.uk/entity/1728347"
      }
     ]
    },
@@ -496,15 +496,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -575,10 +575,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -590,10 +590,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -631,60 +631,60 @@
   "news": {
    "value": [
     {
-     "title": "Carrington relief road has 1,000 against it and makes some 'ashamed to be human', but it will be happening",
+     "title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
      "excerpt": "",
-     "date": "6 Nov 2026",
-     "tag": "Nearby · Partington",
+     "date": "10 Dec 2026",
+     "tag": "Nearby · Carrington",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/shouts-disgrace-carringtons-notorious-relief-34870255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33248399.ece/ALTERNATES/s615/0_Carrington-Relief-Road-consultation-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s615/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Partington"
+     "near": "Carrington"
     },
     {
-     "title": "Manchester trial day seven LIVE as nine men on trial after husband drugged and raped wife",
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34843737.ece/ALTERNATES/s615/3_Trial1.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Three men charged after attempted burglaries in Stockport",
-     "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/three-men-charged-after-attempted-34889268",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34889296.ece/ALTERNATES/s615/0_IBP_NEC_260722police_02JPG.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Carrick's Man Utd future to be decided at Wednesday meeting",
-     "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "BBC News – Manchester",
      "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmy0r041ed0po?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dcf/live/306777b0-dc8e-11f1-8a0c-79d3a3fe49e0.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Warburton",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -909,7 +909,7 @@
      "low_confidence": true
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Warburton — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -978,6 +978,19 @@
     "trams": [],
     "buses": [
      {
+      "number": "280",
+      "from": "Altrincham",
+      "to": "Lymm",
+      "via": [
+       "Dunham Massey"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 141,
+      "school": false
+     },
+     {
       "number": "5A",
       "from": "Warrington",
       "to": "Sale",
@@ -988,20 +1001,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 53,
-      "school": false
-     },
-     {
-      "number": "280",
-      "from": "Altrincham",
-      "to": "Lymm",
-      "via": [
-       "Dunham Massey"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 49,
+      "trips": 125,
       "school": false
      },
      {
@@ -1015,7 +1015,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 10,
+      "trips": 30,
       "school": false
      }
     ],
@@ -1043,7 +1043,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Warburton",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1055,13 +1055,13 @@
   },
   "schools": {
    "value": {
-    "score": 7.3,
+    "score": 7.8,
     "schools": 5,
     "mix": {
      "outstanding": 0,
-     "good": 3,
-     "report": 0,
-     "below": 1,
+     "good": 2,
+     "report": 2,
+     "below": 0,
      "none": 1
     },
     "nearest": [
@@ -1077,16 +1077,16 @@
       "name": "St Helen's Church of England Primary School",
       "phase": "Primary",
       "distance_mi": 1.0,
-      "grade": "Good",
-      "date": "2023-01-26",
+      "grade": "Strong standard",
+      "date": "2026-11-23",
       "url": ""
      },
      {
       "name": "Broadoak School",
       "phase": "Secondary",
       "distance_mi": 1.2,
-      "grade": "Requires improvement",
-      "date": "2024-06-09",
+      "grade": "Expected standard",
+      "date": "2026-10-13",
       "url": ""
      },
      {
@@ -1107,13 +1107,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Warburton",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1183,5 +1183,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

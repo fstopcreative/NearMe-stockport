@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 8.4,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 10.6,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Altrincham — wards: Altrincham",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 188,
-   "previous": 408898,
+   "sample": 195,
+   "previous": 407070,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -68,8 +68,8 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 443322,
-   "period": "12 months to 31 Aug 2026",
+   "value": 450068,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Altrincham — wards: Altrincham",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -78,31 +78,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 188,
-   "median": 387000
+   "sample": 195,
+   "median": 402000
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -338,14 +334,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -533,10 +533,50 @@
   "development_sites": {
    "value": {
     "count": 23,
-    "homes": 227,
+    "homes": 695,
     "hectares": 9.3,
     "permissioned": 16,
     "sites": [
+     {
+      "name": "Land at Oakfield Road (Altair) Moss Lane, Altrincham",
+      "ref": "1696-02",
+      "homes": 85,
+      "hectares": 1.25,
+      "status": "Permission granted",
+      "permission_date": "2017-07-14",
+      "distance_mi": 0.1,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.387159/-2.3465835"
+     },
+     {
+      "name": "Land at Oakfield Road (Altair) Moss Lane, Altrincham",
+      "ref": "1696",
+      "homes": 85,
+      "hectares": 2.5,
+      "status": "Permission granted",
+      "permission_date": "2017-07-14",
+      "distance_mi": 0.1,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2018_gm#os_maps_light/18/53.387159/-2.3465835"
+     },
+     {
+      "name": "Lynnfield House, Milton House, Church Street, Altrincham, WA14 4DZ",
+      "ref": "2252",
+      "homes": 80,
+      "hectares": 0.9,
+      "status": "Permission granted",
+      "permission_date": "2016-02-15",
+      "distance_mi": 0.3,
+      "url": "https://mappinggm.org.uk/gmodin"
+     },
+     {
+      "name": "Regent Road Car Park, Altrincham",
+      "ref": "1582",
+      "homes": 70,
+      "hectares": 0.61,
+      "status": "Permission granted",
+      "permission_date": "2019-01-17",
+      "distance_mi": 0.2,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.385217/-2.3528071"
+     },
      {
       "name": "Clarendon House, Stamford New Road, Altrincham, WA14 1BY",
       "ref": "2144",
@@ -568,52 +608,12 @@
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
-      "name": "Mansion House, Manchester Road, Altrincham",
-      "ref": "2084",
-      "homes": 30,
-      "hectares": 0.43,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.7,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Former Brentwood School, Timperley, Altrincham, WA14 1SR",
-      "ref": "2394",
-      "homes": 18,
-      "hectares": 0.4,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.8,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Mayors Road/Manors Road, Altrincham",
-      "ref": "1586",
-      "homes": 17,
-      "hectares": 0.35,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.2,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Wharf Road, Altrincham",
-      "ref": "1568",
-      "homes": 11,
-      "hectares": 0.22,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.7,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Land rear of 16-24 The Downs, Altrincham, WA14 2PU",
-      "ref": "2273",
-      "homes": 10,
-      "hectares": 0.21,
+      "name": "Ashley House, Ashley Road, Altrincham, WA14 2DW",
+      "ref": "2364",
+      "homes": 32,
+      "hectares": 0.01,
       "status": "Permission granted",
-      "permission_date": "2016-06-13",
+      "permission_date": "2014-09-09",
       "distance_mi": 0.3,
       "url": "https://mappinggm.org.uk/gmodin"
      }
@@ -631,15 +631,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -710,10 +710,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -725,10 +725,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -766,115 +766,114 @@
   "news": {
    "value": [
     {
-     "title": "Altrincham man among 16 charged with violent disorder following football-related incident",
+     "title": "Three Altrincham sites earmarked for new homes as Trafford submits development plan to Government",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
+     "date": "15 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/altrincham-man-among-16-charged-with-violent-disorder-following-football-related-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/police-e1600072420681--1--1--1-.webp",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/15/three-altrincham-sites-earmarked-for-new-homes-as-trafford-submits-development-plan-to-government/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/NewStreet_Altrincham_View01--1-.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "What are your Trafford neighbours planning? Latest applications revealed",
+     "title": "What's being planned near you? Latest Trafford planning applications",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Planning",
      "tone": "accent",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26712480.trafford-planning-applications-include-plans-120-homes/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/18954988/",
+     "url": "https://www.messengernewspapers.co.uk/news/26816099.trafford-councils-latest-planning-applications-revealed/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Altrincham care home residents enjoy games afternoon with school pupils",
+     "title": "Driver fined £150 after throwing lager cans onto Altrincham street",
      "excerpt": "",
-     "date": "9 Nov 2026",
-     "tag": "Schools",
-     "tone": "success",
+     "date": "15 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26700058.altrincham-care-home-welcomes-pupils-games-afternoon/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21671952/",
+     "url": "https://www.messengernewspapers.co.uk/news/26816788.altrincham-driver-fined-150-throwing-lager-cans/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21843165/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Live Aid-inspired Christmas lights switch-on to kick off Altrincham festivities",
+     "title": "Christmas bin collections 2026: All the changes to collection days in Altrincham and Trafford",
      "excerpt": "",
-     "date": "7 Nov 2026",
-     "tag": "Transport",
-     "tone": "info",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26699617.altrincham-christmas-lights-switch-on-events-revealed/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21671172/",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/christmas-bin-collections-2026-all-the-changes-to-collection-days-in-altrincham-and-trafford/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bins.webp",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Former Con Club and Unagi team to open new Japanese and Thai restaurant in Hale",
+     "title": "Job: Teaching Assistant Level 2 at Broadheath Primary School",
      "excerpt": "",
-     "date": "2 Nov 2026",
-     "tag": "Nearby · Hale",
+     "date": "8 Dec 2026",
+     "tag": "Nearby · Broadheath",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/02/former-con-club-and-unagi-team-to-open-new-japanese-and-thai-restaurant-in-hale/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/ea23a12a-0d3f-4bda-8fe3-7dcd3a22909b.jpg",
+     "url": "https://altrincham.todaynews.co.uk/jobs/2026/12/08/job-teaching-assistant-level-2-at-broadheath-primary-school/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bps--1-.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Hale"
+     "near": "Broadheath"
     },
     {
-     "title": "New operator sought to revive fortunes of historic Bowdon pub",
+     "title": "Police appeal after man injured in glass attack at Timperley pub",
      "excerpt": "",
-     "date": "9 Nov 2026",
-     "tag": "Nearby · Bowdon",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/09/new-operator-sought-to-revive-fortunes-of-historic-bowdon-pub/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/griffin.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Bowdon"
-    },
-    {
-     "title": "'An exciting new chapter': Bowdon Prep head on the school's first term welcoming boys",
-     "excerpt": "",
-     "date": "6 Nov 2026",
-     "tag": "Nearby · Bowdon",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/06/an-exciting-new-chapter-bowdon-prep-head-on-the-schools-first-term-welcoming-boys/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/SMT-Co-Ed-Preferred--1---1-.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Bowdon"
-    },
-    {
-     "title": "Boy, 15, arrested on suspicion of knife possession after Timperley incident",
-     "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/boy-15-arrested-on-suspicion-of-knife-possession-after-timperley-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/brook.png",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
+    },
+    {
+     "title": "2,500 homes, a school and a new tram stop: The plan for Timperley’s countryside",
+     "excerpt": "",
+     "date": "9 Dec 2026",
+     "tag": "Nearby · Timperley",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/2500-homes-school-new-tram-35030663",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35030692.ece/ALTERNATES/s615/0_Davenport-Green-Masterplan-Sketch.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Timperley"
+    },
+    {
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
+     "image_external": true,
+     "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Altrincham",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -886,7 +885,9 @@
     "Altrincham Today",
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
-    "Manchester Evening News – Altrincham"
+    "Manchester Evening News – Altrincham",
+    "Manchester Evening News – Greater Manchester",
+    "BBC News – Manchester"
    ],
    "feed_links": [
     {
@@ -904,6 +905,14 @@
     {
      "name": "Manchester Evening News – Altrincham",
      "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
+    },
+    {
+     "name": "Manchester Evening News – Greater Manchester",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
+    },
+    {
+     "name": "BBC News – Manchester",
+     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
    "scope": "local",
@@ -1131,35 +1140,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 865089,
-     "sales_3y": 47,
-     "median_12m": 690000,
-     "sales_12m": 11,
+     "average_3y": 870004,
+     "sales_3y": 48,
+     "median_12m": 795000,
+     "sales_12m": 12,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 562161,
-     "sales_3y": 118,
-     "median_12m": 486500,
-     "sales_12m": 38,
+     "average_3y": 561387,
+     "sales_3y": 120,
+     "median_12m": 485000,
+     "sales_12m": 42,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 470950,
-     "sales_3y": 209,
-     "median_12m": 431800,
+     "average_3y": 471996,
+     "sales_3y": 213,
+     "median_12m": 431000,
      "sales_12m": 72,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 252748,
-     "sales_3y": 260,
-     "median_12m": 225000,
-     "sales_12m": 67,
+     "average_3y": 253567,
+     "sales_3y": 259,
+     "median_12m": 245000,
+     "sales_12m": 69,
      "low_confidence": false
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Altrincham — wards: Altrincham",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1218,8 +1227,8 @@
     },
     {
      "year": 2025,
-     "average": 416171,
-     "sales": 237
+     "average": 419112,
+     "sales": 242
     }
    ],
    "period": "2016–2025, calendar years",
@@ -1255,14 +1264,14 @@
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 1062,
+      "trips": 2236,
       "colour": "#7b2d8e"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 692,
+      "trips": 858,
       "colour": "#6cbe45"
      }
     ],
@@ -1275,7 +1284,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 363,
+      "trips": 965,
       "school": false
      },
      {
@@ -1286,29 +1295,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 232,
-      "school": false
-     },
-     {
-      "number": "370",
-      "from": "Stockport",
-      "to": "Altrincham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 190,
+      "trips": 638,
       "school": false
      },
      {
       "number": "249",
-      "from": "Wythenshawe",
-      "to": "Altrincham",
+      "from": "Altrincham",
+      "to": "Wythenshawe",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 159,
+      "trips": 443,
       "school": false
      },
      {
@@ -1319,7 +1317,78 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 144,
+      "trips": 398,
+      "school": false
+     },
+     {
+      "number": "245",
+      "from": "Trafford Centre",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 343,
+      "school": false
+     },
+     {
+      "number": "370",
+      "from": "Stockport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 253,
+      "school": false
+     },
+     {
+      "number": "288",
+      "from": "Manchester Airport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 202,
+      "school": false
+     },
+     {
+      "number": "5",
+      "from": "Warrington",
+      "to": "Altrincham",
+      "via": [
+       "Stockton Heath",
+       "Broomedge"
+      ],
+      "operators": [
+       "Warrington's Own Buses"
+      ],
+      "trips": 194,
+      "school": false
+     },
+     {
+      "number": "280",
+      "from": "Altrincham",
+      "to": "Lymm",
+      "via": [
+       "Dunham Massey"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 189,
+      "school": false
+     },
+     {
+      "number": "281",
+      "from": "Altrincham",
+      "to": "Sale",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 141,
       "school": false
      },
      {
@@ -1336,66 +1405,6 @@
       "school": false
      },
      {
-      "number": "245",
-      "from": "Trafford Centre",
-      "to": "Altrincham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 113,
-      "school": false
-     },
-     {
-      "number": "5",
-      "from": "Warrington",
-      "to": "Altrinch",
-      "via": [
-       "Stockton Heath",
-       "Broomedge"
-      ],
-      "operators": [
-       "Warrington's Own Buses"
-      ],
-      "trips": 82,
-      "school": false
-     },
-     {
-      "number": "288",
-      "from": "Manchester Airport",
-      "to": "Altrincham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 74,
-      "school": false
-     },
-     {
-      "number": "280",
-      "from": "Altrincham",
-      "to": "Lymm",
-      "via": [
-       "Dunham Massey"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 69,
-      "school": false
-     },
-     {
-      "number": "281",
-      "from": "Altrincham",
-      "to": "Sale",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 47,
-      "school": false
-     },
-     {
       "number": "282",
       "from": "Altrincham",
       "to": "Oldfield Brow circular",
@@ -1403,7 +1412,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 47,
+      "trips": 126,
       "school": false
      },
      {
@@ -1414,7 +1423,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 41,
+      "trips": 123,
       "school": false
      },
      {
@@ -1425,7 +1434,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 38,
+      "trips": 102,
       "school": false
      },
      {
@@ -1436,7 +1445,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 36,
+      "trips": 100,
       "school": false
      },
      {
@@ -1449,7 +1458,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 35,
+      "trips": 98,
       "school": false
      },
      {
@@ -1460,7 +1469,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 35,
+      "trips": 98,
       "school": false
      },
      {
@@ -1473,7 +1482,29 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 33,
+      "trips": 93,
+      "school": false
+     },
+     {
+      "number": "263N",
+      "from": "Altrincham",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 22,
+      "school": false
+     },
+     {
+      "number": "755",
+      "from": "Northern Moor",
+      "to": "Altrincham Schools",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 6,
       "school": false
      },
      {
@@ -1530,31 +1561,9 @@
       ],
       "trips": 4,
       "school": false
-     },
-     {
-      "number": "754",
-      "from": "East Didsbury",
-      "to": "Altrincham Schools",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": false
-     },
-     {
-      "number": "755",
-      "from": "Northern Moor",
-      "to": "Altrincham Schools",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": false
      }
     ],
-    "bus_total": 37,
+    "bus_total": 38,
     "rail": [
      {
       "name": "Altrincham",
@@ -1617,7 +1626,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Altrincham",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1681,13 +1690,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Altrincham",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1764,5 +1773,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

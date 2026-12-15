@@ -35,7 +35,7 @@
   },
   "annual_growth": {
    "value": null,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Dunham Massey — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -66,7 +66,7 @@
   },
   "average_price": {
    "value": null,
-   "period": "12 months to 31 Aug 2026",
+   "period": "12 months to 30 Sep 2026",
    "geography": "Dunham Massey — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -74,31 +74,27 @@
     "licence": "Open Government Licence v3.0"
    },
    "status": "no-data",
-   "sample": 4,
+   "sample": 3,
    "note": "Fewer than 5 sales in the period"
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -334,14 +330,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -488,15 +488,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -567,10 +567,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -582,10 +582,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -623,63 +623,62 @@
   "news": {
    "value": [
     {
-     "title": "New operator sought to revive fortunes of historic Bowdon pub",
+     "title": "Job: Teaching Assistant Level 2 at Broadheath Primary School",
      "excerpt": "",
-     "date": "9 Nov 2026",
-     "tag": "Nearby · Bowdon",
+     "date": "8 Dec 2026",
+     "tag": "Nearby · Broadheath",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/09/new-operator-sought-to-revive-fortunes-of-historic-bowdon-pub/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/griffin.jpg",
+     "url": "https://altrincham.todaynews.co.uk/jobs/2026/12/08/job-teaching-assistant-level-2-at-broadheath-primary-school/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bps--1-.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Bowdon"
+     "near": "Broadheath"
     },
     {
-     "title": "'An exciting new chapter': Bowdon Prep head on the school's first term welcoming boys",
+     "title": "Three Altrincham sites earmarked for new homes as Trafford submits development plan to Government",
      "excerpt": "",
-     "date": "6 Nov 2026",
-     "tag": "Nearby · Bowdon",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/06/an-exciting-new-chapter-bowdon-prep-head-on-the-schools-first-term-welcoming-boys/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/SMT-Co-Ed-Preferred--1---1-.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Bowdon"
-    },
-    {
-     "title": "Altrincham man among 16 charged with violent disorder following football-related incident",
-     "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/10/altrincham-man-among-16-charged-with-violent-disorder-following-football-related-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/police-e1600072420681--1--1--1-.webp",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/15/three-altrincham-sites-earmarked-for-new-homes-as-trafford-submits-development-plan-to-government/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/NewStreet_Altrincham_View01--1-.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "What are your Trafford neighbours planning? Latest applications revealed",
+     "title": "What's being planned near you? Latest Trafford planning applications",
      "excerpt": "",
-     "date": "10 Nov 2026",
+     "date": "15 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26712480.trafford-planning-applications-include-plans-120-homes/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/18954988/",
+     "url": "https://www.messengernewspapers.co.uk/news/26816099.trafford-councils-latest-planning-applications-revealed/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
+    },
+    {
+     "title": "Christmas bin collections 2026: All the changes to collection days in Altrincham and Trafford",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Nearby news",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/christmas-bin-collections-2026-all-the-changes-to-collection-days-in-altrincham-and-trafford/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bins.webp",
+     "image_external": true,
+     "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Dunham Massey",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -812,44 +811,44 @@
   },
   "population": {
    "value": {
-    "residents": 1452,
-    "households": 564,
-    "household_size": 2.57,
+    "residents": 3095,
+    "households": 1191,
+    "household_size": 2.6,
     "age": [
      {
       "key": "0_14",
       "label": "Under 15",
-      "n": 246,
-      "pct": 16.9
+      "n": 601,
+      "pct": 19.4
      },
      {
       "key": "15_24",
       "label": "15–24",
-      "n": 127,
-      "pct": 8.7
+      "n": 292,
+      "pct": 9.4
      },
      {
       "key": "25_44",
       "label": "25–44",
-      "n": 283,
-      "pct": 19.5
+      "n": 690,
+      "pct": 22.3
      },
      {
       "key": "45_64",
       "label": "45–64",
-      "n": 436,
-      "pct": 30.0
+      "n": 857,
+      "pct": 27.7
      },
      {
       "key": "65",
       "label": "65 and over",
-      "n": 365,
-      "pct": 25.1
+      "n": 662,
+      "pct": 21.4
      }
     ]
    },
    "period": "Census 2021 (21 March 2021)",
-   "geography": "Dunham Massey — 1 census LSOA (2021)",
+   "geography": "Dunham Massey — 2 census LSOAs (2021)",
    "source": {
     "name": "ONS Census 2021 (Nomis) — Trafford Data Lab: Population & Households",
     "url": "https://www.trafforddatalab.io/accessible_graphics/census_2021_population_and_households_infographic.html",
@@ -857,6 +856,7 @@
    },
    "status": "low-confidence",
    "lsoas": [
+    "E01006074",
     "E01006087"
    ],
    "comparison": {
@@ -880,8 +880,8 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 1191000,
-     "sales_3y": 5,
+     "average_3y": 1325833,
+     "sales_3y": 6,
      "median_12m": null,
      "sales_12m": 1,
      "low_confidence": true
@@ -897,7 +897,7 @@
      "average_3y": 370000,
      "sales_3y": 5,
      "median_12m": null,
-     "sales_12m": 2,
+     "sales_12m": 1,
      "low_confidence": true
     },
     "flat": {
@@ -908,7 +908,7 @@
      "low_confidence": true
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Dunham Massey — Land Registry address locality",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -929,6 +929,11 @@
      "year": 2024,
      "average": 722500,
      "sales": 8
+    },
+    {
+     "year": 2025,
+     "average": 1017000,
+     "sales": 5
     }
    ],
    "period": "2016–2025, calendar years",
@@ -971,7 +976,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 69,
+      "trips": 189,
       "school": false
      }
     ],
@@ -1019,7 +1024,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Dunham Massey",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1031,13 +1036,13 @@
   },
   "schools": {
    "value": {
-    "score": 8.5,
+    "score": 8.2,
     "schools": 5,
     "mix": {
      "outstanding": 2,
-     "good": 3,
-     "report": 0,
-     "below": 0,
+     "good": 1,
+     "report": 1,
+     "below": 1,
      "none": 0
     },
     "nearest": [
@@ -1053,7 +1058,7 @@
       "name": "Little Bollington CofE Primary School",
       "phase": "Primary",
       "distance_mi": 1.0,
-      "grade": "Good",
+      "grade": "Requires improvement",
       "date": "2024-09-10",
       "url": ""
      },
@@ -1061,8 +1066,8 @@
       "name": "Bollin Primary School",
       "phase": "Primary",
       "distance_mi": 1.3,
-      "grade": "Good",
-      "date": "2022-11-10",
+      "grade": "Strong standard",
+      "date": "2026-10-19",
       "url": ""
      },
      {
@@ -1083,36 +1088,36 @@
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Dunham Massey",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
   },
   "tenure": {
    "value": {
-    "households": 564,
-    "owned": 403,
-    "shared": 6,
-    "social": 72,
-    "private": 83,
+    "households": 1191,
+    "owned": 768,
+    "shared": 15,
+    "social": 270,
+    "private": 138,
     "rent_free": 0,
-    "own_pct": 72.5,
-    "rent_pct": 27.5,
-    "owned_pct": 71.5,
-    "shared_pct": 1.1,
-    "social_pct": 12.8,
-    "private_pct": 14.7,
+    "own_pct": 65.7,
+    "rent_pct": 34.3,
+    "owned_pct": 64.5,
+    "shared_pct": 1.3,
+    "social_pct": 22.7,
+    "private_pct": 11.6,
     "rent_free_pct": 0.0,
-    "renters_per_100_owners": 38
+    "renters_per_100_owners": 52
    },
    "period": "Census 2021 (21 March 2021)",
-   "geography": "Dunham Massey — 1 census LSOA (2021)",
+   "geography": "Dunham Massey — 2 census LSOAs (2021)",
    "source": {
     "name": "ONS Census 2021, tenure (TS054) — How life has changed: Census 2021",
     "url": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000009/",
@@ -1137,14 +1142,14 @@
   },
   "transport_score": {
    "value": {
-    "overall": 44.0,
-    "public_transport": 49.2,
-    "walking": 33.7,
-    "cycling": 60.3,
-    "driving": 82.5
+    "overall": 55.2,
+    "public_transport": 58.1,
+    "walking": 48.6,
+    "cycling": 68.0,
+    "driving": 86.8
    },
    "period": "Connectivity metric 2025",
-   "geography": "Dunham Massey — mean of 1 LSOA",
+   "geography": "Dunham Massey — mean of 2 LSOAs",
    "source": {
     "name": "DfT Transport Connectivity Metric",
     "url": "https://www.gov.uk/government/publications/transport-connectivity-metric",
@@ -1154,10 +1159,11 @@
    "status": "low-confidence",
    "unit": "score out of 100",
    "lsoas": [
+    "E01006074",
     "E01006087"
    ],
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }

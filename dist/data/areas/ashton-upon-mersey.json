@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 4.9,
-   "period": "12 months to 31 Aug 2026 vs previous 12 months",
+   "value": 4.7,
+   "period": "12 months to 30 Sep 2026 vs previous 12 months",
    "geography": "Ashton upon Mersey — wards: Ashton upon Mersey",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -44,8 +44,8 @@
    },
    "status": "ok",
    "unit": "%",
-   "sample": 150,
-   "previous": 413711,
+   "sample": 158,
+   "previous": 412661,
    "note": "Change in the average sold price; it moves with the mix of homes sold."
   },
   "aqma": {
@@ -68,8 +68,8 @@
    "status": "ok"
   },
   "average_price": {
-   "value": 433922,
-   "period": "12 months to 31 Aug 2026",
+   "value": 431913,
+   "period": "12 months to 30 Sep 2026",
    "geography": "Ashton upon Mersey — wards: Ashton upon Mersey",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -78,31 +78,27 @@
    },
    "status": "ok",
    "unit": "GBP",
-   "sample": 150,
-   "median": 412500
+   "sample": 158,
+   "median": 417500
   },
   "average_rent": {
    "value": {
-    "month": "2026-09",
-    "monthly": 1373,
-    "change_12m": 3,
+    "month": "2026-10",
+    "monthly": 1378,
+    "change_12m": 3.3,
     "by_beds": {
-     "one": 946,
-     "two": 1205,
-     "three": 1488,
-     "four_plus": 2113
+     "one": 948,
+     "two": 1209,
+     "three": 1494,
+     "four_plus": 2120
     },
     "by_type": {
-     "detached": 2051,
-     "semi": 1526,
-     "terraced": 1361,
-     "flat": 1122
+     "detached": 2059,
+     "semi": 1533,
+     "terraced": 1365,
+     "flat": 1125
     },
     "trend": [
-     {
-      "month": "2021-10",
-      "rent": 962
-     },
      {
       "month": "2021-11",
       "rent": 972
@@ -338,14 +334,18 @@
      {
       "month": "2026-09",
       "rent": 1373
+     },
+     {
+      "month": "2026-10",
+      "rent": 1378
      }
     ],
     "compare": {
-     "North West": 975,
-     "England": 1466
+     "North West": 979,
+     "England": 1472
     }
    },
-   "period": "September 2026 (provisional)",
+   "period": "October 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -501,15 +501,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -580,10 +580,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 393897,
-    "growth": 6.4
+    "average": 394017,
+    "growth": 4.7
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -595,10 +595,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 273037,
-    "growth": 0.9
+    "average": 272642,
+    "growth": 1.2
    },
-   "period": "August 2026",
+   "period": "September 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -636,63 +636,59 @@
   "news": {
    "value": [
     {
-     "title": "What are your Trafford neighbours planning? Latest applications revealed",
+     "title": "Trafford pub issues statement after being forced to introduce new entry rules",
      "excerpt": "",
-     "date": "10 Nov 2026",
-     "tag": "Nearby · Sale",
+     "date": "10 Dec 2026",
+     "tag": "Nearby news",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26712480.trafford-planning-applications-include-plans-120-homes/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/18954988/",
+     "source": "Manchester Evening News – Sale",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/trafford-pub-issues-statement-after-35035899",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35038154.ece/ALTERNATES/s615/1_AMR_MEN_101226_TTH.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Sale"
+     "scope": "nearby"
     },
     {
-     "title": "New Urmston wellness centre opens offering range of therapies under one roof",
+     "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
-     "date": "9 Nov 2026",
-     "tag": "Nearby · Urmston",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26703610.urmston-therapy-centre-opens-offering-range-treatments/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21676719/",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
+     "scope": "nearby"
     },
     {
-     "title": "Take a look inside this Urmston home packed with period features",
+     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
      "excerpt": "",
-     "date": "8 Nov 2026",
-     "tag": "Nearby · Urmston",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26694515.four-storey-edwardian-home-urmston-sale-675-000/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21664589/",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
+     "scope": "nearby"
     },
     {
-     "title": "Urmston Choral Society to spread Christmas cheer with two festive concerts",
+     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
      "excerpt": "",
-     "date": "3 Nov 2026",
-     "tag": "Nearby · Flixton",
+     "date": "15 Dec 2026",
+     "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26692319.urmston-choral-society-perform-two-christmas-concerts/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21661564/",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Flixton"
+     "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-10",
+   "period": "Publisher feeds checked 2026-12-15",
    "geography": "Ashton upon Mersey",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -704,7 +700,10 @@
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
     "Manchester Evening News – Sale",
-    "Altrincham Today"
+    "Altrincham Today",
+    "Manchester Evening News – Urmston",
+    "Manchester Evening News – Greater Manchester",
+    "BBC News – Manchester"
    ],
    "feed_links": [
     {
@@ -722,6 +721,18 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
+    },
+    {
+     "name": "Manchester Evening News – Urmston",
+     "url": "https://www.manchestereveningnews.co.uk/all-about/urmston?service=rss"
+    },
+    {
+     "name": "Manchester Evening News – Greater Manchester",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
+    },
+    {
+     "name": "BBC News – Manchester",
+     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
    "scope": "nearby",
@@ -800,7 +811,7 @@
      "type": "Train station",
      "dist_mi": 1.4,
      "tone": "--ax-viz-violet",
-     "ll": "53.44832,-2.35366",
+     "ll": "53.44821,-2.35439",
      "dist": "1.4 mi"
     }
    ],
@@ -944,35 +955,35 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average_3y": 658555,
+     "average_3y": 658634,
      "sales_3y": 63,
-     "median_12m": 599975,
-     "sales_12m": 24,
+     "median_12m": 600000,
+     "sales_12m": 25,
      "low_confidence": false
     },
     "semi": {
-     "average_3y": 495789,
-     "sales_3y": 186,
-     "median_12m": 477500,
+     "average_3y": 497114,
+     "sales_3y": 191,
+     "median_12m": 490000,
      "sales_12m": 56,
      "low_confidence": false
     },
     "terraced": {
-     "average_3y": 365364,
-     "sales_3y": 127,
-     "median_12m": 365000,
-     "sales_12m": 48,
+     "average_3y": 366144,
+     "sales_3y": 130,
+     "median_12m": 359250,
+     "sales_12m": 54,
      "low_confidence": false
     },
     "flat": {
-     "average_3y": 206181,
-     "sales_3y": 87,
-     "median_12m": 230750,
-     "sales_12m": 22,
+     "average_3y": 206260,
+     "sales_3y": 89,
+     "median_12m": 230000,
+     "sales_12m": 23,
      "low_confidence": false
     }
    },
-   "period": "3 years and 12 months to 31 Aug 2026",
+   "period": "3 years and 12 months to 30 Sep 2026",
    "geography": "Ashton upon Mersey — wards: Ashton upon Mersey",
    "source": {
     "name": "HM Land Registry Price Paid Data",
@@ -1016,8 +1027,8 @@
     },
     {
      "year": 2022,
-     "average": 408987,
-     "sales": 177
+     "average": 409322,
+     "sales": 176
     },
     {
      "year": 2023,
@@ -1067,13 +1078,13 @@
     "buses": [
      {
       "number": "249",
-      "from": "Wythenshawe",
-      "to": "Altrincham",
+      "from": "Altrincham",
+      "to": "Wythenshawe",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 159,
+      "trips": 443,
       "school": false
      },
      {
@@ -1084,7 +1095,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 76,
+      "trips": 212,
+      "school": false
+     },
+     {
+      "number": "281",
+      "from": "Altrincham",
+      "to": "Sale",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 135,
       "school": false
      },
      {
@@ -1098,18 +1120,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 53,
-      "school": false
-     },
-     {
-      "number": "281",
-      "from": "Altrincham",
-      "to": "Sale",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 45,
+      "trips": 125,
       "school": false
      },
      {
@@ -1123,7 +1134,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 10,
+      "trips": 30,
       "school": false
      },
      {
@@ -1149,6 +1160,17 @@
       "school": true
      },
      {
+      "number": "746",
+      "from": "Altrincham Grammar School",
+      "to": "Brooklands",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 5,
+      "school": true
+     },
+     {
       "number": "776",
       "from": "Sale",
       "to": "Altrincham College",
@@ -1157,17 +1179,6 @@
        "Bee Network"
       ],
       "trips": 4,
-      "school": true
-     },
-     {
-      "number": "746",
-      "from": "Altrincham Grammar School",
-      "to": "Brooklands",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
       "school": true
      },
      {
@@ -1253,7 +1264,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-10",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Ashton upon Mersey",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1317,13 +1328,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 30 September 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Ashton upon Mersey",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6ad095a72de3184ccf8b818d/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_Sep_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1400,5 +1411,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-10"
+ "updated": "2026-12-15"
 }
