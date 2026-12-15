@@ -86,4 +86,4 @@ export const areaHref = (a) => (a.id === DEFAULT_AREA_ID ? '/' : `/?area=${a.id}
 const PW_HUBS = new Set(['Trafford', 'Stockport', 'Cheshire East']);
 export const partyWallHref = (a) => (a && a.focus
   ? `/party-wall-surveyors/${a.id}`
-  : `/party-wall-surveyors/${a && PW_HUBS.has(a.borough) ? a.borough.toLowerCase() : 'trafford'}`);
+  : `/party-wall-surveyors/${a && PW_HUBS.has(a.borough) ? a.borough.toLowerCase().replace(/\s+/g, '-') : 'trafford'}`);
