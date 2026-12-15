@@ -591,6 +591,19 @@
   "news": {
    "value": [
     {
+     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
+     "excerpt": "",
+     "date": "15 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
      "title": "£900,000 council thief exploited weaknesses in system, report finds",
      "excerpt": "",
      "date": "15 Dec 2026",
@@ -678,19 +691,6 @@
      "domain": "manchestereveningnews.co.uk",
      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34972510.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image2.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Manchester Airport issues Christmas travel warning as it expects record-breaking passenger numbers",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Transport",
-     "tone": "info",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-airport-issues-christmas-travel-35056675",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35056708.ece/ALTERNATES/s615/0_MCR-Airport-T2-departures.jpg",
      "image_external": true,
      "scope": "local"
     }
@@ -1486,7 +1486,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-14",
+   "period": "Timetable downloaded 2026-12-15",
    "geography": "Whole Greater Manchester network",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
