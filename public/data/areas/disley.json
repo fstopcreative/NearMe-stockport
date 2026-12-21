@@ -85,26 +85,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1001,
-    "change_12m": 7.3,
+    "month": "2026-11",
+    "monthly": 1006,
+    "change_12m": 6.6,
     "by_beds": {
-     "one": 707,
-     "two": 914,
-     "three": 1126,
-     "four_plus": 1637
+     "one": 710,
+     "two": 918,
+     "three": 1132,
+     "four_plus": 1644
     },
     "by_type": {
-     "detached": 1456,
-     "semi": 1108,
-     "terraced": 985,
-     "flat": 833
+     "detached": 1463,
+     "semi": 1114,
+     "terraced": 989,
+     "flat": 836
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 741
-     },
      {
       "month": "2021-12",
       "rent": 747
@@ -340,14 +336,18 @@
      {
       "month": "2026-10",
       "rent": 1001
+     },
+     {
+      "month": "2026-11",
+      "rent": 1006
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Cheshire East (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -377,8 +377,28 @@
   },
   "conservation_areas": {
    "value": {
-    "centre_inside": [],
+    "centre_inside": [
+     "Disley"
+    ],
     "nearby": [
+     {
+      "name": "Disley",
+      "designated": "1973-01-01",
+      "distance_mi": 0.0,
+      "url": "https://www.planning.data.gov.uk/entity/44012906"
+     },
+     {
+      "name": "Higher Disley",
+      "designated": "1973-01-01",
+      "distance_mi": 0.6,
+      "url": "https://www.planning.data.gov.uk/entity/44012914"
+     },
+     {
+      "name": "Lyme Park",
+      "designated": "1998-01-01",
+      "distance_mi": 1.5,
+      "url": "https://www.planning.data.gov.uk/entity/44012926"
+     },
      {
       "name": "Lyme Park",
       "designated": "1997-01-01",
@@ -392,7 +412,7 @@
       "url": "https://www.planning.data.gov.uk/entity/44014598"
      }
     ],
-    "count": 2
+    "count": 5
    },
    "period": "Current designations",
    "geography": "Disley — within 1.5 km of the centre",
@@ -581,10 +601,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 311652,
-    "growth": 4.0
+    "average": 308754,
+    "growth": 3.0
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Cheshire East (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -596,10 +616,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -637,59 +657,61 @@
   "news": {
    "value": [
     {
-     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
+     "title": "The Greater Manchester leisure centre where you can swim with a view of the Peak District",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
+     "tag": "Nearby · Marple",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Stockport",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/greater-manchester-leisure-centre-you-35073039",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35073346.ece/ALTERNATES/s615/1_MW-dec26-291811.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Marple"
+    },
+    {
+     "title": "60 dazzling photos of the Greater Manchester's streets with the very best Christmas lights",
+     "excerpt": "",
+     "date": "17 Dec 2026",
+     "tag": "Nearby · Hazel Grove",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Hazel Grove",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/gallery/60-dazzling-photos-greater-manchesters-35068426",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35068449.ece/ALTERNATES/s615/1_Warwick-Drive-Xmas-lights.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Hazel Grove"
+    },
+    {
+     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "excerpt": "",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Disley",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -701,7 +723,6 @@
     "Cheshire Live – Chester & Cheshire news",
     "Knutsford Guardian",
     "Manchester Evening News – Stockport",
-    "Cheshire Live – Poynton",
     "Manchester Evening News – Hazel Grove",
     "Manchester Evening News – Trafford",
     "Messenger Newspapers",
@@ -720,10 +741,6 @@
     {
      "name": "Manchester Evening News – Stockport",
      "url": "https://www.manchestereveningnews.co.uk/all-about/stockport?service=rss"
-    },
-    {
-     "name": "Cheshire Live – Poynton",
-     "url": "https://www.cheshire-live.co.uk/all-about/poynton?service=rss"
     },
     {
      "name": "Manchester Evening News – Hazel Grove",
@@ -1092,7 +1109,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of the centre of Disley",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1234,5 +1251,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

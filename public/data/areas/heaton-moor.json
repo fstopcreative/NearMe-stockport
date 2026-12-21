@@ -87,26 +87,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1130,
-    "change_12m": 5.7,
+    "month": "2026-11",
+    "monthly": 1133,
+    "change_12m": 5.5,
     "by_beds": {
-     "one": 818,
-     "two": 1047,
-     "three": 1279,
-     "four_plus": 1762
+     "one": 820,
+     "two": 1050,
+     "three": 1283,
+     "four_plus": 1767
     },
     "by_type": {
-     "detached": 1574,
-     "semi": 1236,
-     "terraced": 1130,
-     "flat": 960
+     "detached": 1579,
+     "semi": 1240,
+     "terraced": 1133,
+     "flat": 962
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 778
-     },
      {
       "month": "2021-12",
       "rent": 783
@@ -342,14 +338,18 @@
      {
       "month": "2026-10",
       "rent": 1130
+     },
+     {
+      "month": "2026-11",
+      "rent": 1133
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Stockport (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -668,10 +668,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 321895,
-    "growth": 5.2
+    "average": 318164,
+    "growth": 4.2
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Stockport (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -683,10 +683,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -724,59 +724,59 @@
   "news": {
    "value": [
     {
-     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
+     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
+     "title": "North West Postcode Lottery winners - 2 areas won this weekend",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26834417.north-west-postcode-lottery-winners---2-areas-won-weekend/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21009394/",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Health officials urge public to do 5 things to 'stop the spread' of highly contagious virus this Christmas",
+     "excerpt": "",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/health-officials-urge-public-5-35084897",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35085018.ece/ALTERNATES/s615/0_Number-of-patients-in-hospital.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Heaton Moor",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1238,17 +1238,6 @@
       "school": false
      },
      {
-      "number": "761",
-      "from": "Heaton Mersey",
-      "to": "St Ambrose",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 3,
-      "school": false
-     },
-     {
       "number": "792",
       "from": "Heaviley",
       "to": "Heaton Moor",
@@ -1268,6 +1257,17 @@
        "Bee Network"
       ],
       "trips": 6,
+      "school": true
+     },
+     {
+      "number": "761",
+      "from": "Heaton Mersey",
+      "to": "St Ambrose College",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
       "school": true
      },
      {
@@ -1323,7 +1323,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of the centre of Heaton Moor",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1474,5 +1474,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

@@ -34,8 +34,8 @@
    "note": "Modelled background concentrations; roadside levels can be higher."
   },
   "annual_growth": {
-   "value": 3.0,
-   "period": "September 2026 vs a year earlier",
+   "value": 2.6,
+   "period": "October 2026 vs a year earlier",
    "geography": "Greater Manchester (UK HPI county series)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -58,8 +58,8 @@
    "note": "Not compiled for the Greater Manchester overview — choose a borough or town."
   },
   "average_price": {
-   "value": 242102,
-   "period": "September 2026",
+   "value": 242476,
+   "period": "October 2026",
    "geography": "Greater Manchester (UK HPI county series)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -72,26 +72,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1046,
-    "change_12m": 5.9,
+    "month": "2026-11",
+    "monthly": 1051,
+    "change_12m": 5.5,
     "by_beds": {
-     "one": 759,
-     "two": 961,
-     "three": 1157,
-     "four_plus": 1616
+     "one": 762,
+     "two": 965,
+     "three": 1162,
+     "four_plus": 1622
     },
     "by_type": {
-     "detached": 1481,
-     "semi": 1158,
-     "terraced": 1039,
-     "flat": 886
+     "detached": 1487,
+     "semi": 1163,
+     "terraced": 1044,
+     "flat": 889
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 714
-     },
      {
       "month": "2021-12",
       "rent": 718
@@ -327,26 +323,30 @@
      {
       "month": "2026-10",
       "rent": 1046
+     },
+     {
+      "month": "2026-11",
+      "rent": 1051
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     },
     "boroughs": {
-     "Bolton": 908,
-     "Bury": 976,
-     "Manchester": 1386,
-     "Oldham": 954,
-     "Rochdale": 863,
-     "Salford": 1177,
-     "Stockport": 1130,
-     "Tameside": 937,
-     "Trafford": 1378,
-     "Wigan": 754
+     "Bolton": 913,
+     "Bury": 985,
+     "Manchester": 1393,
+     "Oldham": 955,
+     "Rochdale": 865,
+     "Salford": 1182,
+     "Stockport": 1133,
+     "Tameside": 941,
+     "Trafford": 1382,
+     "Wigan": 758
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Greater Manchester — mean of 10 borough averages",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -535,10 +535,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 242102,
-    "growth": 3.0
+    "average": 242476,
+    "growth": 2.6
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Greater Manchester (county)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -550,10 +550,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -591,111 +591,111 @@
   "news": {
    "value": [
     {
-     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
+     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Health officials urge public to do 5 things to 'stop the spread' of highly contagious virus this Christmas",
+     "excerpt": "",
+     "date": "21 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/health-officials-urge-public-5-35084897",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35085018.ece/ALTERNATES/s615/0_Number-of-patients-in-hospital.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Four iconic features from Prestwich's Longfield shopping centre will be saved",
+     "excerpt": "",
+     "date": "21 Dec 2026",
      "tag": "Planning",
      "tone": "accent",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/shopping/four-iconic-features-prestwichs-longfield-35084912",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34823524.ece/ALTERNATES/s615/0_The-Longfield-Centre-boarded-up.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "title": "One motorway will close in Greater Manchester this week in days before Christmas",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/one-motorway-close-greater-manchester-35084596",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084840.ece/ALTERNATES/s615/0_Christmas-getaway.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Major disruption on Manchester train route amid Liverpool Lime Street emergency incident with person seriously hurt",
+     "excerpt": "",
+     "date": "21 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-liverpool-lime-street-emergency-35083423",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35083417.ece/ALTERNATES/s615/0_Image-shows-a-Northern-train-2.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Person seriously hurt in incident at train station as Manchester to Liverpool route shut",
+     "excerpt": "",
+     "date": "21 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/person-seriously-hurt-incident-train-35084809",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084823.ece/ALTERNATES/s615/0_210622railstrike12.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Hospital workers' windscreens smashed during night shift",
+     "excerpt": "",
+     "date": "21 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "BBC News – Manchester",
      "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55dwzgvp2o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29b5/live/29773e40-fca5-11f1-8d40-f9bf5ac55804.png",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
+     "title": "Suspect named after man hit by car in Oldham leaving him fighting for life",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Planning",
-     "tone": "accent",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "England prop Rodd signs new Sale contract",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzd96l2lzjmo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51b5/live/aa310080-f87b-11f1-8602-43a0ec90194e.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Lancs appoint Balderson & Livingstone as captains",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd2e/live/28f82850-f875-11f1-b1cd-f33974b307a7.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "The M62, M56 and M60 motorways in Greater Manchester will all close this week",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Transport",
-     "tone": "info",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m62-m56-m60-motorways-greater-35057367",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057404.ece/ALTERNATES/s615/0_NAR_HDE_030516gantry_03.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Manchester trial RECAP as husband who drugged and raped wife for 20 years resumes evidence",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34972510.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image2.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/suspect-named-after-man-hit-35084663",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35074527.ece/ALTERNATES/s615/1_men_161226_Oldham3jpeg.jpg",
      "image_external": true,
      "scope": "local"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Greater Manchester",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -878,23 +878,23 @@
   "price_by_type": {
    "value": {
     "detached": {
-     "average": 428346,
-     "growth": 3.3
+     "average": 429706,
+     "growth": 3.0
     },
     "semi": {
-     "average": 276429,
-     "growth": 3.9
+     "average": 276886,
+     "growth": 3.5
     },
     "terraced": {
-     "average": 203558,
-     "growth": 3.4
+     "average": 203541,
+     "growth": 2.7
     },
     "flat": {
-     "average": 167251,
-     "growth": -0.2
+     "average": 167475,
+     "growth": -0.1
     }
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Greater Manchester (UK HPI county series)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -945,7 +945,7 @@
     },
     {
      "year": 2025,
-     "average": 233060
+     "average": 233086
     }
    ],
    "period": "2016–2025, mean of monthly averages",
@@ -1086,7 +1086,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 2049,
+      "trips": 2054,
       "school": false
      },
      {
@@ -1388,7 +1388,7 @@
       "school": false
      }
     ],
-    "bus_total": 603,
+    "bus_total": 605,
     "rail": [
      {
       "name": "Manchester Piccadilly",
@@ -1486,7 +1486,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Whole Greater Manchester network",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1576,5 +1576,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

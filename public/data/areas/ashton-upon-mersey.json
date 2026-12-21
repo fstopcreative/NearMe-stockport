@@ -83,26 +83,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1378,
-    "change_12m": 3.3,
+    "month": "2026-11",
+    "monthly": 1382,
+    "change_12m": 3.2,
     "by_beds": {
-     "one": 948,
-     "two": 1209,
-     "three": 1494,
-     "four_plus": 2120
+     "one": 951,
+     "two": 1213,
+     "three": 1499,
+     "four_plus": 2126
     },
     "by_type": {
-     "detached": 2059,
-     "semi": 1533,
-     "terraced": 1365,
-     "flat": 1125
+     "detached": 2066,
+     "semi": 1538,
+     "terraced": 1370,
+     "flat": 1128
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 972
-     },
      {
       "month": "2021-12",
       "rent": 983
@@ -338,14 +334,18 @@
      {
       "month": "2026-10",
       "rent": 1378
+     },
+     {
+      "month": "2026-11",
+      "rent": 1382
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -580,10 +580,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 394017,
+    "average": 395067,
     "growth": 4.7
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -595,10 +595,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -636,59 +636,62 @@
   "news": {
    "value": [
     {
-     "title": "Trafford pub issues statement after being forced to introduce new entry rules",
+     "title": "Inside the stunning £885,000 detached family home for sale in Sale",
      "excerpt": "",
-     "date": "10 Dec 2026",
-     "tag": "Nearby news",
+     "date": "19 Dec 2026",
+     "tag": "Nearby · Sale",
      "tone": "neutral",
-     "source": "Manchester Evening News – Sale",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/trafford-pub-issues-statement-after-35035899",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35038154.ece/ALTERNATES/s615/1_AMR_MEN_101226_TTH.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26820483.detached-sale-property-four-bedrooms-listed-885k/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21848879/",
      "image_external": true,
-     "scope": "nearby"
+     "scope": "nearby",
+     "near": "Sale"
     },
     {
-     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
+     "title": "60 dazzling photos of the Greater Manchester's streets with the very best Christmas lights",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "17 Dec 2026",
+     "tag": "Nearby · Sale",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/gallery/60-dazzling-photos-greater-manchesters-35068426",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35068449.ece/ALTERNATES/s615/1_Warwick-Drive-Xmas-lights.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Sale"
+    },
+    {
+     "title": "Meet the 90-year-old still coming into work to help children at 'special' Urmston Primary School",
+     "excerpt": "",
+     "date": "17 Dec 2026",
+     "tag": "Nearby · Urmston",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/meet-90-year-old-still-35071434",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35071495.ece/ALTERNATES/s615/1_alice-barlow-1.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Urmston"
+    },
+    {
+     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "excerpt": "",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "£900,000 council thief exploited weaknesses in system, report finds",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Ashton upon Mersey",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1084,7 +1087,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 443,
+      "trips": 439,
       "school": false
      },
      {
@@ -1149,6 +1152,19 @@
       "school": false
      },
      {
+      "number": "249S",
+      "from": "Wythenshawe",
+      "to": "Altrincham",
+      "via": [
+       "Wythenshawe Hospital"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
+      "school": false
+     },
+     {
       "number": "789",
       "from": "Lostock",
       "to": "Blessed Thomas Holford College",
@@ -1204,7 +1220,7 @@
       "school": true
      }
     ],
-    "bus_total": 11,
+    "bus_total": 12,
     "rail": [
      {
       "name": "Urmston",
@@ -1264,7 +1280,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of the centre of Ashton upon Mersey",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1411,5 +1427,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

@@ -83,26 +83,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1378,
-    "change_12m": 3.3,
+    "month": "2026-11",
+    "monthly": 1382,
+    "change_12m": 3.2,
     "by_beds": {
-     "one": 948,
-     "two": 1209,
-     "three": 1494,
-     "four_plus": 2120
+     "one": 951,
+     "two": 1213,
+     "three": 1499,
+     "four_plus": 2126
     },
     "by_type": {
-     "detached": 2059,
-     "semi": 1533,
-     "terraced": 1365,
-     "flat": 1125
+     "detached": 2066,
+     "semi": 1538,
+     "terraced": 1370,
+     "flat": 1128
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 972
-     },
      {
       "month": "2021-12",
       "rent": 983
@@ -338,14 +334,18 @@
      {
       "month": "2026-10",
       "rent": 1378
+     },
+     {
+      "month": "2026-11",
+      "rent": 1382
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -637,10 +637,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 394017,
+    "average": 395067,
     "growth": 4.7
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -652,10 +652,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -693,60 +693,59 @@
   "news": {
    "value": [
     {
-     "title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
+     "title": "Major new concert venue among latest plans across Greater Manchester",
      "excerpt": "",
-     "date": "10 Dec 2026",
-     "tag": "Nearby · Carrington",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s615/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Carrington"
-    },
-    {
-     "title": "Trafford Centre Boxing Day sales - opening times and shops NOT opening on December 26",
-     "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "20 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/trafford-centre-boxing-day-sales-35052016",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055569.ece/ALTERNATES/s615/1_HARIBO-Holly-Jolly-Grotto.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/major-new-concert-venue-among-35077016",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article32839630.ece/ALTERNATES/s615/0_Pomona-Island-the-green-area-lower-right-seen-from-Old-Trafford-Photos-by-Aidan-ORourke-CREDIT-A.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Salford taxi driver taken to court after he's snared at Manchester United match",
+     "title": "Police and paramedics didn't respond to 999 call about dad sat on bridge threatening to kill himself",
      "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "20 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-taxi-driver-taken-court-35052281",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article32580409.ece/ALTERNATES/s615/3_Manchester-United-FC-v-Wolverhampton-Wanderers-FC-Premier-League.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-paramedics-didnt-respond-999-35068130",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article30952356.ece/ALTERNATES/s615/3_JH_MEN_050225_CARL-BROWN.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "'Every penny counts': Inside the Greater Manchester food desert town",
+     "title": "First phase unveiled for major 2,500-home Timperley Wedge development",
      "excerpt": "",
-     "date": "13 Dec 2026",
+     "date": "18 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/every-penny-counts-inside-greater-35032758",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35032813.ece/ALTERNATES/s615/0_Progressive-Partington-campaign-for-supermarket-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/first-phase-unveiled-major-2500-35077146",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35076841.ece/ALTERNATES/s615/0_Dobbinetts-Lane-housing-development-2.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Man arrested over 11 suspected shoplifting offences in one Tesco store",
+     "excerpt": "",
+     "date": "18 Dec 2026",
+     "tag": "Nearby news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/man-arrested-over-11-suspected-35073600",
+     "image": "https://i2-prod.examinerlive.co.uk/news/uk-world-news/article35073521.ece/ALTERNATES/s615/0_GettyImages-2309522771.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Partington",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1123,7 +1122,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 424,
+      "trips": 425,
       "school": false
      },
      {
@@ -1272,7 +1271,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of the centre of Partington",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1416,5 +1415,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

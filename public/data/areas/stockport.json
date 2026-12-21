@@ -95,26 +95,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1130,
-    "change_12m": 5.7,
+    "month": "2026-11",
+    "monthly": 1133,
+    "change_12m": 5.5,
     "by_beds": {
-     "one": 818,
-     "two": 1047,
-     "three": 1279,
-     "four_plus": 1762
+     "one": 820,
+     "two": 1050,
+     "three": 1283,
+     "four_plus": 1767
     },
     "by_type": {
-     "detached": 1574,
-     "semi": 1236,
-     "terraced": 1130,
-     "flat": 960
+     "detached": 1579,
+     "semi": 1240,
+     "terraced": 1133,
+     "flat": 962
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 778
-     },
      {
       "month": "2021-12",
       "rent": 783
@@ -350,14 +346,18 @@
      {
       "month": "2026-10",
       "rent": 1130
+     },
+     {
+      "month": "2026-11",
+      "rent": 1133
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Stockport (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -872,10 +872,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 321895,
-    "growth": 5.2
+    "average": 318164,
+    "growth": 4.2
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Stockport (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -887,10 +887,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -928,111 +928,111 @@
   "news": {
    "value": [
     {
-     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
+     "title": "GMP issues update after bomb squad rush to Stockport police station",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/gmp-issues-update-after-bomb-35084466",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084496.ece/ALTERNATES/s615/0_GVs-of-Cheadle-Heath-Police-Station.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Football star heaps praise on 'important' Stockport bar during special visit",
+     "title": "Rows and anger as plan for 24,000 homes in Stockport goes to government",
      "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Stockport",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/football-star-heaps-praise-important-35057613",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057760.ece/ALTERNATES/s615/1_AMR_MEN_151226_OMP_03.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Fears three Stockport villages could soon start to merge",
-     "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Planning",
      "tone": "accent",
      "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/fears-three-stockport-villages-could-35055510",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055573.ece/ALTERNATES/s615/0_Branhallmvox-pop.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/rows-anger-plan-24000-homes-35083615",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33875974.ece/ALTERNATES/s615/1_JS235260378-28.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Husband who drugged and abused wife denies telling defendant he and wife were 'playing out a fantasy'",
+     "title": "The Greater Manchester leisure centre where you can swim with a view of the Peak District",
      "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/husband-who-drugged-abused-wife-35055505",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/greater-manchester-leisure-centre-you-35073039",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35073346.ece/ALTERNATES/s615/1_MW-dec26-291811.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
+     "title": "The once nice Stockport road where people now say it's like being on a boat",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "19 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Stockport",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/once-nice-stockport-road-people-35073390",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35075940.ece/ALTERNATES/s615/1_DSC_6236JPG.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "excerpt": "",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
      "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Third BBC presenter leaves after 25 years amid broadcaster cuts",
-     "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/national/uk-today/26819581.bbc-weather-presenter-chris-fawkes-leaves-25-years/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/19582576/",
+     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "North West Postcode Lottery winners - 2 areas won this weekend",
+     "excerpt": "",
+     "date": "21 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26834417.north-west-postcode-lottery-winners---2-areas-won-weekend/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21009394/",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Health officials urge public to do 5 things to 'stop the spread' of highly contagious virus this Christmas",
+     "excerpt": "",
+     "date": "21 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/health-officials-urge-public-5-35084897",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35085018.ece/ALTERNATES/s615/0_Number-of-patients-in-hospital.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Stockport",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1173,7 +1173,7 @@
     {
      "label": "Article 4 directions",
      "meta": "Alexandra Park, All Saints, Barlow Fold, Bramall Park, Bramhall Lane South, Brook Bottom, ",
-     "value": "30"
+     "value": "31"
     },
     {
      "label": "Tree preservation zones",
@@ -1218,7 +1218,7 @@
     ]
    },
    "green_belt": true,
-   "article4": 30,
+   "article4": 31,
    "tpo": 1268,
    "scheduled_monuments": 18
   },
@@ -1806,17 +1806,6 @@
       "school": false
      },
      {
-      "number": "761",
-      "from": "Heaton Mersey",
-      "to": "St Ambrose",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 3,
-      "school": false
-     },
-     {
       "number": "792",
       "from": "Heaviley",
       "to": "Heaton Moor",
@@ -1870,6 +1859,17 @@
       ],
       "trips": 8,
       "school": true
+     },
+     {
+      "number": "859",
+      "from": "Hazel Grove HS",
+      "to": "High Ln",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
+      "school": true
      }
     ],
     "bus_total": 64,
@@ -1898,7 +1898,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of each Stockport town centre",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1988,5 +1988,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

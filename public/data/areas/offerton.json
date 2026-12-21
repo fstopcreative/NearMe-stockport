@@ -83,26 +83,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1130,
-    "change_12m": 5.7,
+    "month": "2026-11",
+    "monthly": 1133,
+    "change_12m": 5.5,
     "by_beds": {
-     "one": 818,
-     "two": 1047,
-     "three": 1279,
-     "four_plus": 1762
+     "one": 820,
+     "two": 1050,
+     "three": 1283,
+     "four_plus": 1767
     },
     "by_type": {
-     "detached": 1574,
-     "semi": 1236,
-     "terraced": 1130,
-     "flat": 960
+     "detached": 1579,
+     "semi": 1240,
+     "terraced": 1133,
+     "flat": 962
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 778
-     },
      {
       "month": "2021-12",
       "rent": 783
@@ -338,14 +334,18 @@
      {
       "month": "2026-10",
       "rent": 1130
+     },
+     {
+      "month": "2026-11",
+      "rent": 1133
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Stockport (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -617,10 +617,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 321895,
-    "growth": 5.2
+    "average": 318164,
+    "growth": 4.2
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Stockport (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -632,10 +632,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -673,59 +673,61 @@
   "news": {
    "value": [
     {
-     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
+     "title": "60 dazzling photos of the Greater Manchester's streets with the very best Christmas lights",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "17 Dec 2026",
+     "tag": "Nearby · Hazel Grove",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Hazel Grove",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/gallery/60-dazzling-photos-greater-manchesters-35068426",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35068449.ece/ALTERNATES/s615/1_Warwick-Drive-Xmas-lights.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Hazel Grove"
+    },
+    {
+     "title": "The Greater Manchester leisure centre where you can swim with a view of the Peak District",
+     "excerpt": "",
+     "date": "21 Dec 2026",
+     "tag": "Nearby · Marple",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Stockport",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/greater-manchester-leisure-centre-you-35073039",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35073346.ece/ALTERNATES/s615/1_MW-dec26-291811.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Marple"
+    },
+    {
+     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "excerpt": "",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Offerton",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1199,6 +1201,19 @@
       "school": false
      },
      {
+      "number": "876",
+      "from": "Bramhall High School",
+      "to": "Hazel Grove",
+      "via": [
+       "Offerton"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
+      "school": true
+     },
+     {
       "number": "858",
       "from": "Hall Street",
       "to": "Hazel Grove High School",
@@ -1224,19 +1239,6 @@
       "number": "807",
       "from": "Harrytown High School",
       "to": "Stockport",
-      "via": [
-       "Offerton"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": true
-     },
-     {
-      "number": "876",
-      "from": "Bramhall High School",
-      "to": "Hazel Grove",
       "via": [
        "Offerton"
       ],
@@ -1284,7 +1286,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of the centre of Offerton",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1445,5 +1447,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

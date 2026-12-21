@@ -83,26 +83,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1378,
-    "change_12m": 3.3,
+    "month": "2026-11",
+    "monthly": 1382,
+    "change_12m": 3.2,
     "by_beds": {
-     "one": 948,
-     "two": 1209,
-     "three": 1494,
-     "four_plus": 2120
+     "one": 951,
+     "two": 1213,
+     "three": 1499,
+     "four_plus": 2126
     },
     "by_type": {
-     "detached": 2059,
-     "semi": 1533,
-     "terraced": 1365,
-     "flat": 1125
+     "detached": 2066,
+     "semi": 1538,
+     "terraced": 1370,
+     "flat": 1128
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 972
-     },
      {
       "month": "2021-12",
       "rent": 983
@@ -338,14 +334,18 @@
      {
       "month": "2026-10",
       "rent": 1378
+     },
+     {
+      "month": "2026-11",
+      "rent": 1382
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -574,10 +574,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 394017,
+    "average": 395067,
     "growth": 4.7
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -589,10 +589,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -630,60 +630,60 @@
   "news": {
    "value": [
     {
-     "title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
+     "title": "Meet the 90-year-old still coming into work to help children at 'special' Urmston Primary School",
      "excerpt": "",
-     "date": "10 Dec 2026",
-     "tag": "Nearby · Carrington",
+     "date": "17 Dec 2026",
+     "tag": "Nearby · Urmston",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s615/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/meet-90-year-old-still-35071434",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35071495.ece/ALTERNATES/s615/1_alice-barlow-1.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Carrington"
+     "near": "Urmston"
     },
     {
-     "title": "'We serve the best Guinness anywhere in Manchester'",
+     "title": "Police and paramedics didn't respond to 999 call about dad sat on bridge threatening to kill himself",
      "excerpt": "",
-     "date": "13 Dec 2026",
+     "date": "20 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Urmston",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/urmston-pub-set-former-station-35038485",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35039354.ece/ALTERNATES/s615/0_AMR_MEN_101226_AC_13.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-paramedics-didnt-respond-999-35068130",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article30952356.ece/ALTERNATES/s615/3_JH_MEN_050225_CARL-BROWN.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "A simple blood test fell through the cracks. By the time they realised, it was a year too late",
+     "title": "Wife's agony after husband died following missed blood test",
      "excerpt": "",
-     "date": "10 Dec 2026",
+     "date": "16 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Urmston",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/simple-blood-test-fell-through-35034096",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35034230.ece/ALTERNATES/s615/0_Untitled.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/wifes-agony-after-husband-died-35055788",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35061021.ece/ALTERNATES/s615/1_ff1365aa-420c-41c1-8f55-54e3efc1609cjpeg.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Manchester’s original Zippy Santa finds new permanent home as part of major new plans",
+     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
      "excerpt": "",
-     "date": "9 Dec 2026",
-     "tag": "Nearby news",
+     "date": "21 Dec 2026",
+     "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Urmston",
+     "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/manchesters-original-zippy-santa-finds-35030303",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35030333.ece/ALTERNATES/s615/0_SAP_MEN_XMAS___03JPG.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Flixton",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -696,7 +696,9 @@
     "Manchester Evening News – Trafford",
     "Manchester Evening News – Urmston",
     "Manchester Evening News – Sale",
-    "Altrincham Today"
+    "Altrincham Today",
+    "Manchester Evening News – Greater Manchester",
+    "BBC News – Manchester"
    ],
    "feed_links": [
     {
@@ -718,6 +720,14 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
+    },
+    {
+     "name": "Manchester Evening News – Greater Manchester",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
+    },
+    {
+     "name": "BBC News – Manchester",
+     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
    "scope": "nearby",
@@ -1083,7 +1093,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 419,
+      "trips": 420,
       "school": false
      },
      {
@@ -1250,7 +1260,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of the centre of Flixton",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1398,5 +1408,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

@@ -95,26 +95,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1378,
-    "change_12m": 3.3,
+    "month": "2026-11",
+    "monthly": 1382,
+    "change_12m": 3.2,
     "by_beds": {
-     "one": 948,
-     "two": 1209,
-     "three": 1494,
-     "four_plus": 2120
+     "one": 951,
+     "two": 1213,
+     "three": 1499,
+     "four_plus": 2126
     },
     "by_type": {
-     "detached": 2059,
-     "semi": 1533,
-     "terraced": 1365,
-     "flat": 1125
+     "detached": 2066,
+     "semi": 1538,
+     "terraced": 1370,
+     "flat": 1128
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 972
-     },
      {
       "month": "2021-12",
       "rent": 983
@@ -350,14 +346,18 @@
      {
       "month": "2026-10",
       "rent": 1378
+     },
+     {
+      "month": "2026-11",
+      "rent": 1382
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -883,10 +883,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 394017,
+    "average": 395067,
     "growth": 4.7
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -898,10 +898,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -939,111 +939,111 @@
   "news": {
    "value": [
     {
-     "title": "Three Altrincham sites earmarked for new homes as Trafford submits development plan to Government",
+     "title": "NATHAN EVANS: Another year of Labour in Trafford - pay more, wait longer",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Planning",
      "tone": "accent",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/15/three-altrincham-sites-earmarked-for-new-homes-as-trafford-submits-development-plan-to-government/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/NewStreet_Altrincham_View01--1-.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26825022.nathan-evans-another-year-trafford-labour---pay-wait-longer/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/20639818/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Taxi driver banned after illegally picking up passengers near Old Trafford",
+     "title": "Well Green Primary School in Hale named among top 100 primary schools in England",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "20 Dec 2026",
+     "tag": "Schools",
+     "tone": "success",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/20/well-green-primary-school-in-hale-named-among-top-100-primary-schools-in-england/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wellgreen.png",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "The cheapest petrol and diesel prices in Trafford this week",
+     "excerpt": "",
+     "date": "20 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26816585.taxi-driver-banned-illegal-pick-up-near-old-trafford/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21132919/",
+     "url": "https://www.messengernewspapers.co.uk/news/26829745.cheapest-petrol-diesel-prices-trafford-revealed/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/20744400/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "What's being planned near you? Latest Trafford planning applications",
+     "title": "United Utilities donates food and toys to Trafford food banks",
      "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Planning",
-     "tone": "accent",
+     "date": "20 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26816099.trafford-councils-latest-planning-applications-revealed/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
+     "url": "https://www.messengernewspapers.co.uk/news/26830625.united-utilities-donates-food-toys-food-banks/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21863167/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Trafford's development blueprint for 19,000 new homes submitted",
+     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
      "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Planning",
-     "tone": "accent",
+     "date": "21 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
+     "excerpt": "",
+     "date": "21 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26816545.trafford-development-plan-19-000-homes-submitted/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21842756/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
+     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "title": "North West Postcode Lottery winners - 2 areas won this weekend",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26834417.north-west-postcode-lottery-winners---2-areas-won-weekend/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21009394/",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Juror discharged in trial of nine men accused of abusing woman who was drugged and raped by husband for over 20 years",
+     "title": "Health officials urge public to do 5 things to 'stop the spread' of highly contagious virus this Christmas",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/juror-discharged-trial-nine-men-35057770",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "A decision which would change Greater Manchester’s future forever could be made in months",
-     "excerpt": "",
-     "date": "15 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/decision-would-change-greater-manchesters-35057632",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057646.ece/ALTERNATES/s615/0_JS403172442.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/health-officials-urge-public-5-35084897",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35085018.ece/ALTERNATES/s615/0_Number-of-patients-in-hospital.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Trafford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1236,8 +1236,8 @@
     },
     {
      "label": "Article 4 directions",
-     "meta": "2018 HMO Article 4 Direction, 2024 HMO Article 4 Direction",
-     "value": "2"
+     "meta": "2018 HMO Article 4 Direction, 2024 HMO Article 4 Direction, Wigan Borough",
+     "value": "3"
     },
     {
      "label": "Tree preservation zones",
@@ -1282,7 +1282,7 @@
     ]
    },
    "green_belt": true,
-   "article4": 2,
+   "article4": 3,
    "tpo": 40,
    "scheduled_monuments": 7
   },
@@ -1644,7 +1644,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 443,
+      "trips": 439,
       "school": false
      },
      {
@@ -1666,7 +1666,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 424,
+      "trips": 425,
       "school": false
      },
      {
@@ -1677,7 +1677,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 423,
+      "trips": 424,
       "school": false
      },
      {
@@ -1978,7 +1978,7 @@
       "school": false
      }
     ],
-    "bus_total": 86,
+    "bus_total": 87,
     "rail": [
      {
       "name": "Navigation Road",
@@ -2149,7 +2149,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of each Trafford town centre",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -2239,5 +2239,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

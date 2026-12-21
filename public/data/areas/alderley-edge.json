@@ -78,26 +78,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1001,
-    "change_12m": 7.3,
+    "month": "2026-11",
+    "monthly": 1006,
+    "change_12m": 6.6,
     "by_beds": {
-     "one": 707,
-     "two": 914,
-     "three": 1126,
-     "four_plus": 1637
+     "one": 710,
+     "two": 918,
+     "three": 1132,
+     "four_plus": 1644
     },
     "by_type": {
-     "detached": 1456,
-     "semi": 1108,
-     "terraced": 985,
-     "flat": 833
+     "detached": 1463,
+     "semi": 1114,
+     "terraced": 989,
+     "flat": 836
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 741
-     },
      {
       "month": "2021-12",
       "rent": 747
@@ -333,14 +329,18 @@
      {
       "month": "2026-10",
       "rent": 1001
+     },
+     {
+      "month": "2026-11",
+      "rent": 1006
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Cheshire East (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -371,8 +371,33 @@
   "conservation_areas": {
    "value": {
     "centre_inside": [],
-    "nearby": [],
-    "count": 0
+    "nearby": [
+     {
+      "name": "Trafford Road, Alderley Edge",
+      "designated": "1989-01-01",
+      "distance_mi": 0.1,
+      "url": "https://www.planning.data.gov.uk/entity/44012949"
+     },
+     {
+      "name": "Davey Lane, Alderley Edge",
+      "designated": "1989-01-01",
+      "distance_mi": 0.2,
+      "url": "https://www.planning.data.gov.uk/entity/44012905"
+     },
+     {
+      "name": "Alderley Edge",
+      "designated": "1974-01-01",
+      "distance_mi": 0.4,
+      "url": "https://www.planning.data.gov.uk/entity/44012881"
+     },
+     {
+      "name": "Elm Grove, Alderley Edge",
+      "designated": null,
+      "distance_mi": 0.4,
+      "url": "https://www.planning.data.gov.uk/entity/44012907"
+     }
+    ],
+    "count": 4
    },
    "period": "Current designations",
    "geography": "Alderley Edge — within 1.5 km of the centre",
@@ -561,10 +586,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 311652,
-    "growth": 4.0
+    "average": 308754,
+    "growth": 3.0
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Cheshire East (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -576,10 +601,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -617,74 +642,87 @@
   "news": {
    "value": [
     {
-     "title": "Alderley Edge girls' school site back on market for offers over £5m",
+     "title": "Police seize car in A34 Alderley Edge boy racers crackdown",
      "excerpt": "",
-     "date": "13 Dec 2026",
-     "tag": "Schools",
-     "tone": "success",
-     "source": "Knutsford Guardian",
-     "domain": "knutsfordguardian.co.uk",
-     "url": "https://www.knutsfordguardian.co.uk/news/26805530.alderley-edge-girls-school-site-back-market-5m/?ref=rss",
-     "image": "https://www.knutsfordguardian.co.uk/resources/images/21824766/",
+     "date": "21 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Cheshire Live – Chester & Cheshire news",
+     "domain": "cheshire-live.co.uk",
+     "url": "https://www.cheshire-live.co.uk/news/chester-cheshire-news/police-seize-car-a34-alderley-35083189",
+     "image": "https://i2-prod.cheshire-live.co.uk/incoming/article35083178.ece/ALTERNATES/s615/1_s59-seizure.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "'Exciting addition' as primary school set to welcome younger children in January",
+     "title": "Car seized amid crackdown on illegal car meets in Alderley Edge",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "18 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Knutsford Guardian",
+     "domain": "knutsfordguardian.co.uk",
+     "url": "https://www.knutsfordguardian.co.uk/news/26831299.police-seize-ford-focus-following-illegal-car-meets-a34/?ref=rss",
+     "image": "https://www.knutsfordguardian.co.uk/resources/images/21864059/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Former Wilmslow nursery worker charged with multiple sex offences",
+     "excerpt": "",
+     "date": "21 Dec 2026",
      "tag": "Nearby · Wilmslow",
      "tone": "neutral",
      "source": "Knutsford Guardian",
      "domain": "knutsfordguardian.co.uk",
-     "url": "https://www.knutsfordguardian.co.uk/news/26801743.new-pre-school-open-wilmslow-primary-school-january/?ref=rss",
-     "image": "https://www.knutsfordguardian.co.uk/resources/images/21819513/",
+     "url": "https://www.knutsfordguardian.co.uk/news/26835780.former-wilmslow-nursery-worker-charged-sex-offences/?ref=rss",
+     "image": "https://www.knutsfordguardian.co.uk/resources/images/21869996/",
      "image_external": true,
      "scope": "nearby",
      "near": "Wilmslow"
     },
     {
-     "title": "Parking dispute leaves business 'baffled' after council refuses to offer discount",
+     "title": "Ex-priest jailed for abusing 11 women in cult-like Christian movement",
      "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "18 Dec 2026",
      "tag": "Nearby · Wilmslow",
      "tone": "neutral",
      "source": "Knutsford Guardian",
      "domain": "knutsfordguardian.co.uk",
-     "url": "https://www.knutsfordguardian.co.uk/news/26809866.parking-dispute-leaves-wilmslow-business-feeling-frustrated/?ref=rss",
-     "image": "https://www.knutsfordguardian.co.uk/resources/images/21831062/",
+     "url": "https://www.knutsfordguardian.co.uk/news/26830240.ex-wilmslow-priest-jailed-rape-21-indecent-assaults/?ref=rss",
+     "image": "https://www.knutsfordguardian.co.uk/resources/images/21862673/",
      "image_external": true,
      "scope": "nearby",
      "near": "Wilmslow"
     },
     {
-     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
+     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "£900,000 council thief exploited weaknesses in system, report finds",
+     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Alderley Edge",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -732,7 +770,7 @@
     }
    ],
    "scope": "local",
-   "local_count": 1,
+   "local_count": 2,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1084,7 +1122,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of the centre of Alderley Edge",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1226,5 +1264,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

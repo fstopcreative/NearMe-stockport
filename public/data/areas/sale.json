@@ -87,26 +87,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1378,
-    "change_12m": 3.3,
+    "month": "2026-11",
+    "monthly": 1382,
+    "change_12m": 3.2,
     "by_beds": {
-     "one": 948,
-     "two": 1209,
-     "three": 1494,
-     "four_plus": 2120
+     "one": 951,
+     "two": 1213,
+     "three": 1499,
+     "four_plus": 2126
     },
     "by_type": {
-     "detached": 2059,
-     "semi": 1533,
-     "terraced": 1365,
-     "flat": 1125
+     "detached": 2066,
+     "semi": 1538,
+     "terraced": 1370,
+     "flat": 1128
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 972
-     },
      {
       "month": "2021-12",
       "rent": 983
@@ -342,14 +338,18 @@
      {
       "month": "2026-10",
       "rent": 1378
+     },
+     {
+      "month": "2026-11",
+      "rent": 1382
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -604,10 +604,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 394017,
+    "average": 395067,
     "growth": 4.7
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -619,10 +619,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -660,61 +660,88 @@
   "news": {
    "value": [
     {
-     "title": "What's being planned near you? Latest Trafford planning applications",
+     "title": "Inside the stunning £885,000 detached family home for sale in Sale",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "19 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26820483.detached-sale-property-four-bedrooms-listed-885k/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21848879/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "60 dazzling photos of the Greater Manchester's streets with the very best Christmas lights",
+     "excerpt": "",
+     "date": "17 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/gallery/60-dazzling-photos-greater-manchesters-35068426",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35068449.ece/ALTERNATES/s615/1_Warwick-Drive-Xmas-lights.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "NATHAN EVANS: Another year of Labour in Trafford - pay more, wait longer",
+     "excerpt": "",
+     "date": "21 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26816099.trafford-councils-latest-planning-applications-revealed/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
+     "url": "https://www.messengernewspapers.co.uk/news/26825022.nathan-evans-another-year-trafford-labour---pay-wait-longer/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/20639818/",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     },
     {
-     "title": "Police appeal after man injured in glass attack at Timperley pub",
+     "title": "First phase unveiled for major 2,500-home Timperley Wedge development",
      "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "18 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/first-phase-unveiled-major-2500-35077146",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35076841.ece/ALTERNATES/s615/0_Dobbinetts-Lane-housing-development-2.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     },
     {
-     "title": "Trafford pub issues statement after being forced to introduce new entry rules",
+     "title": "Meet the 90-year-old still coming into work to help children at 'special' Urmston Primary School",
      "excerpt": "",
-     "date": "10 Dec 2026",
-     "tag": "Nearby news",
+     "date": "17 Dec 2026",
+     "tag": "Nearby · Urmston",
      "tone": "neutral",
-     "source": "Manchester Evening News – Sale",
+     "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/trafford-pub-issues-statement-after-35035899",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35038154.ece/ALTERNATES/s615/1_AMR_MEN_101226_TTH.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/meet-90-year-old-still-35071434",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35071495.ece/ALTERNATES/s615/1_alice-barlow-1.jpg",
      "image_external": true,
-     "scope": "nearby"
+     "scope": "nearby",
+     "near": "Urmston"
     },
     {
-     "title": "Police descend on 'regular' Failsworth homes and find major criminal operation in place",
+     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-regular-failsworth-homes-35058136",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058325.ece/ALTERNATES/s615/0_Drugs-sentencing.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Sale",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -756,8 +783,8 @@
      "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
-   "scope": "nearby",
-   "local_count": 0,
+   "scope": "local",
+   "local_count": 2,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1153,7 +1180,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 443,
+      "trips": 439,
       "school": false
      },
      {
@@ -1164,7 +1191,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 343,
+      "trips": 344,
       "school": false
      },
      {
@@ -1266,6 +1293,19 @@
       "from": "Sale",
       "to": "St Ambrose Collge",
       "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
+      "school": false
+     },
+     {
+      "number": "249S",
+      "from": "Wythenshawe",
+      "to": "Altrincham",
+      "via": [
+       "Wythenshawe Hospital"
+      ],
       "operators": [
        "Bee Network"
       ],
@@ -1392,20 +1432,9 @@
       ],
       "trips": 2,
       "school": true
-     },
-     {
-      "number": "778",
-      "from": "Hulme",
-      "to": "Sale High School",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": true
      }
     ],
-    "bus_total": 26,
+    "bus_total": 27,
     "rail": [
      {
       "name": "Humphrey Park",
@@ -1429,7 +1458,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of the centre of Sale",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1599,5 +1628,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }

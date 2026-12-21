@@ -83,26 +83,22 @@
   },
   "average_rent": {
    "value": {
-    "month": "2026-10",
-    "monthly": 1378,
-    "change_12m": 3.3,
+    "month": "2026-11",
+    "monthly": 1382,
+    "change_12m": 3.2,
     "by_beds": {
-     "one": 948,
-     "two": 1209,
-     "three": 1494,
-     "four_plus": 2120
+     "one": 951,
+     "two": 1213,
+     "three": 1499,
+     "four_plus": 2126
     },
     "by_type": {
-     "detached": 2059,
-     "semi": 1533,
-     "terraced": 1365,
-     "flat": 1125
+     "detached": 2066,
+     "semi": 1538,
+     "terraced": 1370,
+     "flat": 1128
     },
     "trend": [
-     {
-      "month": "2021-11",
-      "rent": 972
-     },
      {
       "month": "2021-12",
       "rent": 983
@@ -338,14 +334,18 @@
      {
       "month": "2026-10",
       "rent": 1378
+     },
+     {
+      "month": "2026-11",
+      "rent": 1382
      }
     ],
     "compare": {
-     "North West": 979,
-     "England": 1472
+     "North West": 982,
+     "England": 1476
     }
    },
-   "period": "October 2026 (provisional)",
+   "period": "November 2026 (provisional)",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "ONS Price Index of Private Rents — Housing prices in your area",
@@ -700,10 +700,10 @@
   },
   "hpi_borough": {
    "value": {
-    "average": 394017,
+    "average": 395067,
     "growth": 4.7
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "Trafford (local authority)",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -715,10 +715,10 @@
   },
   "hpi_uk": {
    "value": {
-    "average": 272642,
-    "growth": 1.2
+    "average": 272566,
+    "growth": 1.1
    },
-   "period": "September 2026",
+   "period": "October 2026",
    "geography": "United Kingdom",
    "source": {
     "name": "UK House Price Index (HM Land Registry / ONS)",
@@ -756,63 +756,76 @@
   "news": {
    "value": [
     {
-     "title": "Three Altrincham sites earmarked for new homes as Trafford submits development plan to Government",
+     "title": "Well Green Primary School in Hale named among top 100 primary schools in England",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "20 Dec 2026",
+     "tag": "Schools",
+     "tone": "success",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/20/well-green-primary-school-in-hale-named-among-top-100-primary-schools-in-england/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wellgreen.png",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Exclusive: Major fashion retailer to take over former Flannels store in Altrincham",
+     "excerpt": "",
+     "date": "18 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/15/three-altrincham-sites-earmarked-for-new-homes-as-trafford-submits-development-plan-to-government/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/NewStreet_Altrincham_View01--1-.jpg",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/18/exclusive-major-fashion-retailer-to-take-over-former-flannels-store-in-altrincham/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/927885138_1150073287725302_8013449264602462071_n.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "What's being planned near you? Latest Trafford planning applications",
+     "title": "Free bus travel for 11 to 16-year-olds starts on January 4 – what Altrincham parents need to know",
      "excerpt": "",
-     "date": "15 Dec 2026",
+     "date": "18 Dec 2026",
      "tag": "Nearby · Altrincham",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/18/free-bus-travel-for-11-to-16-year-olds-starts-on-january-4-what-altrincham-parents-need-to-know/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bus.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Altrincham"
+    },
+    {
+     "title": "NATHAN EVANS: Another year of Labour in Trafford - pay more, wait longer",
+     "excerpt": "",
+     "date": "21 Dec 2026",
+     "tag": "Nearby · Timperley",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26816099.trafford-councils-latest-planning-applications-revealed/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
+     "url": "https://www.messengernewspapers.co.uk/news/26825022.nathan-evans-another-year-trafford-labour---pay-wait-longer/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/20639818/",
      "image_external": true,
      "scope": "nearby",
-     "near": "Altrincham"
+     "near": "Timperley"
     },
     {
-     "title": "Job: Teaching Assistant Level 2 at Broadheath Primary School",
+     "title": "First phase unveiled for major 2,500-home Timperley Wedge development",
      "excerpt": "",
-     "date": "8 Dec 2026",
-     "tag": "Nearby · Broadheath",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/jobs/2026/12/08/job-teaching-assistant-level-2-at-broadheath-primary-school/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bps--1-.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Broadheath"
-    },
-    {
-     "title": "Police appeal after man injured in glass attack at Timperley pub",
-     "excerpt": "",
-     "date": "14 Dec 2026",
+     "date": "18 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/first-phase-unveiled-major-2500-35077146",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35076841.ece/ALTERNATES/s615/0_Dobbinetts-Lane-housing-development-2.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-15",
+   "period": "Publisher feeds checked 2026-12-21",
    "geography": "Hale",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -844,8 +857,8 @@
      "url": "https://www.messengernewspapers.co.uk/news/rss/"
     }
    ],
-   "scope": "nearby",
-   "local_count": 0,
+   "scope": "local",
+   "local_count": 1,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1232,7 +1245,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 222,
+      "trips": 218,
       "school": false
      },
      {
@@ -1247,6 +1260,17 @@
       "school": false
      },
      {
+      "number": "247",
+      "from": "Altrincham",
+      "to": "Trafford Centre",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 194,
+      "school": false
+     },
+     {
       "number": "5",
       "from": "Warrington",
       "to": "Altrincham",
@@ -1258,17 +1282,6 @@
        "Warrington's Own Buses"
       ],
       "trips": 194,
-      "school": false
-     },
-     {
-      "number": "247",
-      "from": "Altrincham",
-      "to": "Trafford Centre",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 193,
       "school": false
      },
      {
@@ -1292,7 +1305,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 170,
+      "trips": 171,
       "school": false
      },
      {
@@ -1423,6 +1436,19 @@
       "school": false
      },
      {
+      "number": "249S",
+      "from": "Wythenshawe",
+      "to": "Altrincham",
+      "via": [
+       "Wythenshawe Hospital"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
+      "school": false
+     },
+     {
       "number": "741",
       "from": "King David HS",
       "to": "Bowdon",
@@ -1487,20 +1513,9 @@
       ],
       "trips": 4,
       "school": true
-     },
-     {
-      "number": "759",
-      "from": "Altrincham Girls Grammar",
-      "to": "Loreto Gramma",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 3,
-      "school": true
      }
     ],
-    "bus_total": 30,
+    "bus_total": 31,
     "rail": [
      {
       "name": "Hale",
@@ -1563,7 +1578,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-15",
+   "period": "Timetable downloaded 2026-12-21",
    "geography": "Stops within 1 km of the centre of Hale",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1713,5 +1728,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-21"
 }
