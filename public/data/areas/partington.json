@@ -693,59 +693,59 @@
   "news": {
    "value": [
     {
-     "title": "Major new concert venue among latest plans across Greater Manchester",
+     "title": "M56 traffic RECAP as car overturns and police descend near Manchester Airport",
      "excerpt": "",
-     "date": "20 Dec 2026",
+     "date": "22 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/major-new-concert-venue-among-35077016",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article32839630.ece/ALTERNATES/s615/0_Pomona-Island-the-green-area-lower-right-seen-from-Old-Trafford-Photos-by-Aidan-ORourke-CREDIT-A.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m56-traffic-stopped-live-updates-35093605",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35093607.ece/ALTERNATES/s615/0_3399.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Police and paramedics didn't respond to 999 call about dad sat on bridge threatening to kill himself",
+     "title": "Huge Trafford Centre store announces closure - with big sale now on",
      "excerpt": "",
-     "date": "20 Dec 2026",
+     "date": "22 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-paramedics-didnt-respond-999-35068130",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article30952356.ece/ALTERNATES/s615/3_JH_MEN_050225_CARL-BROWN.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/huge-trafford-centre-store-announces-35090312",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35094398.ece/ALTERNATES/s615/0_DBR_MEN_221226Trafford_02jfif.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "First phase unveiled for major 2,500-home Timperley Wedge development",
+     "title": "Christmas and New Year 2026 bin collection dates and changes for every Greater Manchester borough",
      "excerpt": "",
-     "date": "18 Dec 2026",
+     "date": "22 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/first-phase-unveiled-major-2500-35077146",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35076841.ece/ALTERNATES/s615/0_Dobbinetts-Lane-housing-development-2.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/christmas-new-year-2026-bin-35088662",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35088687.ece/ALTERNATES/s615/0_JRP_MEN_210125_bins_007JPG.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Man arrested over 11 suspected shoplifting offences in one Tesco store",
+     "title": "Man City star Jeremy Doku fined after Mercedes caught speeding in Trafford",
      "excerpt": "",
-     "date": "18 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/man-arrested-over-11-suspected-35073600",
-     "image": "https://i2-prod.examinerlive.co.uk/news/uk-world-news/article35073521.ece/ALTERNATES/s615/0_GettyImages-2309522771.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/man-city-star-jeremy-doku-35087504",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35087537.ece/ALTERNATES/s615/0_Barcelona-v-Manchester-City-UEFA-Champions-League-League-Phase-Spotify-Camp-Nou.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Partington",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -758,8 +758,7 @@
     "Manchester Evening News – Trafford",
     "Warrington Guardian",
     "Manchester Evening News – Urmston",
-    "Altrincham Today",
-    "Manchester Evening News – Altrincham"
+    "Altrincham Today"
    ],
    "feed_links": [
     {
@@ -781,10 +780,6 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
-    },
-    {
-     "name": "Manchester Evening News – Altrincham",
-     "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
     }
    ],
    "scope": "nearby",
@@ -1271,7 +1266,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Partington",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1415,5 +1410,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

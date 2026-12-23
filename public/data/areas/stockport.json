@@ -694,40 +694,80 @@
   },
   "development_sites": {
    "value": {
-    "count": 103,
-    "homes": 4055,
-    "hectares": 175.3,
-    "permissioned": 64,
+    "count": 161,
+    "homes": 8419,
+    "hectares": 235.0,
+    "permissioned": 85,
     "sites": [
      {
       "name": "Woodford Aerodrome, Chester Road, Woodford, Stockport, SK7 1QR",
       "ref": "SKB0099",
-      "homes": 600,
-      "hectares": 108.69,
+      "homes": 1460,
+      "hectares": 108.72,
       "status": "Permission granted",
-      "permission_date": "2015-01-21",
+      "permission_date": "2023-05-09",
       "distance_mi": null,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
-      "name": "Meadow Mill Water Street Portwood SK1 2BX",
-      "ref": "SKB0057",
-      "homes": 217,
-      "hectares": 1.12,
+      "name": "Sainsburys, Warren Street, Stockport, SK1 1UB",
+      "ref": "STO2501",
+      "homes": 563,
+      "hectares": 1.52,
       "status": "Permission granted",
-      "permission_date": "2017-09-18",
+      "permission_date": "2025-10-17",
       "distance_mi": null,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
-      "name": "Stockport Interchange, Chestergate, Stockport, SK1 1NP",
-      "ref": "SKB0100",
-      "homes": 196,
-      "hectares": 3.56,
+      "name": "Stockport College Greek Street Campus, Greek Street, Stockport, SK1 3UQ",
+      "ref": "STO2216",
+      "homes": 442,
+      "hectares": 1.23,
       "status": "Permission granted",
-      "permission_date": "2019-10-16",
+      "permission_date": "2024-05-29",
       "distance_mi": null,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Land at Midland Road, Bramhall, Stockport, SK7 3DT",
+      "ref": "SA25-0807",
+      "homes": 350,
+      "hectares": 14.85,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": null,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Former Cheadle Brickworks and surrounding Land, Adswood Road, Cheadle Hulme, SK8 5QJ",
+      "ref": "SKB0061",
+      "homes": 300,
+      "hectares": 14.7,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": null,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Weir Mill, King Street West, Stockport, SK3 0DT",
+      "ref": "STO2281",
+      "homes": 253,
+      "hectares": 1.0,
+      "status": "Permission granted",
+      "permission_date": "2022-01-19",
+      "distance_mi": null,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Former Offerton High site",
+      "ref": "HOM 2.13",
+      "homes": 185,
+      "hectares": 6.81,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": null,
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
       "name": "Sim Chem House, Warren Road, Cheadle Hulme, Stockport, SK8 5BR",
@@ -738,50 +778,10 @@
       "permission_date": "2017-01-03",
       "distance_mi": null,
       "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Springmount Mill, Northgate Road, Stockport",
-      "ref": "SKB0054",
-      "homes": 175,
-      "hectares": 0.77,
-      "status": "Permission granted",
-      "permission_date": "2018-09-28",
-      "distance_mi": null,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Factories at Compstall Village, Andrew Street, Romiley",
-      "ref": "SKB0060",
-      "homes": 160,
-      "hectares": 3.33,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": null,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Former Cheadle Brickwork Site, Adswood Road, Cheadle Hulme",
-      "ref": "SKB0061",
-      "homes": 160,
-      "hectares": 9.33,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": null,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Offerton Industrial Estate, Hempshaw Lane, Offerton, Stockport, SK2 5TJ",
-      "ref": "SKB0067",
-      "homes": 144,
-      "hectares": 3.15,
-      "status": "Permission granted",
-      "permission_date": "2018-12-21",
-      "distance_mi": null,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
      }
     ]
    },
-   "period": "Council brownfield land registers (entries up to 2020-12)",
+   "period": "Council brownfield land registers (entries up to 2026-12)",
    "geography": "Stockport (borough)",
    "source": {
     "name": "Planning Data — brownfield land registers (MHCLG)",
@@ -928,6 +928,32 @@
   "news": {
    "value": [
     {
+     "title": "Outrage as thieves smash into Stockport charity, steal Christmas hampers and leave blood 'all over' store",
+     "excerpt": "",
+     "date": "22 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Stockport",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/outrage-thieves-smash-stockport-charity-35090362",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35090615.ece/ALTERNATES/s615/3_WhatsApp-Image-2026-12-22-at-111956-9jpeg.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "The Stockport bar choosing to stay open on Christmas Day for special reason",
+     "excerpt": "",
+     "date": "22 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Stockport",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/stockport-bar-choosing-stay-open-35062901",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35063006.ece/ALTERNATES/s615/0_AMR_MEN_161226_BS.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
      "title": "GMP issues update after bomb squad rush to Stockport police station",
      "excerpt": "",
      "date": "21 Dec 2026",
@@ -954,85 +980,59 @@
      "scope": "local"
     },
     {
-     "title": "The Greater Manchester leisure centre where you can swim with a view of the Peak District",
+     "title": "Cheetham Hill crash RECAP after police tape road off with air ambulance at scene",
      "excerpt": "",
-     "date": "21 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Stockport",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/greater-manchester-leisure-centre-you-35073039",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35073346.ece/ALTERNATES/s615/1_MW-dec26-291811.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "The once nice Stockport road where people now say it's like being on a boat",
-     "excerpt": "",
-     "date": "19 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Stockport",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/once-nice-stockport-road-people-35073390",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35075940.ece/ALTERNATES/s615/1_DSC_6236JPG.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
-     "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheetham-hill-cordon-live-police-35096585",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35096707.ece/ALTERNATES/s615/0_IMGL4064jpgjpeg.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
+     "title": "Men and woman from Salford charged over attempted prison drone drops",
      "excerpt": "",
-     "date": "21 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "North West Postcode Lottery winners - 2 areas won this weekend",
-     "excerpt": "",
-     "date": "21 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26834417.north-west-postcode-lottery-winners---2-areas-won-weekend/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21009394/",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Health officials urge public to do 5 things to 'stop the spread' of highly contagious virus this Christmas",
-     "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/health-officials-urge-public-5-35084897",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35085018.ece/ALTERNATES/s615/0_Number-of-patients-in-hospital.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/men-woman-salford-charged-over-35096645",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35028346.ece/ALTERNATES/s615/1_240320crownsquarelockdown6.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Bolton Wanderers footballer charged with rape",
+     "excerpt": "",
+     "date": "23 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4838/live/0f736400-fecc-11f1-b462-6bbda1ac84cb.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Bolton Wanderers footballer Richard Taylor charged with rape",
+     "excerpt": "",
+     "date": "23 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/bolton-wanderers-footballer-richard-taylor-35096072",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35096409.ece/ALTERNATES/s615/0_JS287263604.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Stockport",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1839,20 +1839,20 @@
       "school": false
      },
      {
-      "number": "811",
+      "number": "815",
       "from": "St James' Catholic High School",
-      "to": "Heaton Chapel",
+      "to": "Heaviley",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 8,
+      "trips": 12,
       "school": true
      },
      {
-      "number": "815",
+      "number": "811",
       "from": "St James' Catholic High School",
-      "to": "Heaviley",
+      "to": "Heaton Chapel",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1898,7 +1898,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of each Stockport town centre",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1988,5 +1988,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

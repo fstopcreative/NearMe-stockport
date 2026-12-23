@@ -624,61 +624,62 @@
   "news": {
    "value": [
     {
-     "title": "Historic Crewe hotel and spa completes huge two-year revamp",
+     "title": "Landmark 13-storey office block could be transformed into flats and aparthotel",
      "excerpt": "",
-     "date": "20 Dec 2026",
+     "date": "22 Dec 2026",
      "tag": "Nearby · Crewe",
      "tone": "neutral",
-     "source": "Cheshire Live – Crewe",
-     "domain": "cheshire-live.co.uk",
-     "url": "https://www.cheshire-live.co.uk/news/chester-cheshire-news/gallery/historic-crewe-hotel-spa-completes-35058587",
-     "image": "https://i2-prod.cheshire-live.co.uk/incoming/article35058756.ece/ALTERNATES/s615/0_Crewe-Hall-Oak-Room-Private-Dining-November-2026-3jpeg.jpg",
+     "source": "Knutsford Guardian",
+     "domain": "knutsfordguardian.co.uk",
+     "url": "https://www.knutsfordguardian.co.uk/news/26841122.flats-aparthotel-proposal-rail-house-crewe/?ref=rss",
+     "image": "https://www.knutsfordguardian.co.uk/resources/images/21877143/",
      "image_external": true,
      "scope": "nearby",
      "near": "Crewe"
     },
     {
-     "title": "New direct hourly train service from Crewe to Birmingham returns",
-     "excerpt": "",
-     "date": "20 Dec 2026",
-     "tag": "Nearby · Crewe",
-     "tone": "neutral",
-     "source": "Cheshire Live – Crewe",
-     "domain": "cheshire-live.co.uk",
-     "url": "https://www.cheshire-live.co.uk/news/chester-cheshire-news/new-direct-hourly-train-service-35052479",
-     "image": "https://i2-prod.cheshire-live.co.uk/incoming/article21845156.ece/ALTERNATES/s615/0_Crewe_Station_Sign_Low_Res.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Crewe"
-    },
-    {
-     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "title": "Developers urged to ‘get on with building homes’ on sites with planning permission",
      "excerpt": "",
      "date": "21 Dec 2026",
+     "tag": "Nearby · Crewe",
+     "tone": "neutral",
+     "source": "Knutsford Guardian",
+     "domain": "knutsfordguardian.co.uk",
+     "url": "https://www.knutsfordguardian.co.uk/news/26837307.developers-not-building-cheshire-east-sites-permission/?ref=rss",
+     "image": "https://www.knutsfordguardian.co.uk/resources/images/21872087/",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Crewe"
+    },
+    {
+     "title": "Expansion of outstanding school for 140-pupil satellite SEND facility approved",
+     "excerpt": "",
+     "date": "21 Dec 2026",
+     "tag": "Nearby · Sandbach",
+     "tone": "neutral",
+     "source": "Knutsford Guardian",
+     "domain": "knutsfordguardian.co.uk",
+     "url": "https://www.knutsfordguardian.co.uk/news/26837251.springfield-school-expansion-sandbach-send-provision-approved/?ref=rss",
+     "image": "https://www.knutsfordguardian.co.uk/resources/images/21872019/",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Sandbach"
+    },
+    {
+     "title": "Cheetham Hill crash RECAP after police tape road off with air ambulance at scene",
+     "excerpt": "",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
-     "excerpt": "",
-     "date": "21 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheetham-hill-cordon-live-police-35096585",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35096707.ece/ALTERNATES/s615/0_IMGL4064jpgjpeg.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Haslington",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -690,7 +691,6 @@
     "Cheshire Live – Chester & Cheshire news",
     "Knutsford Guardian",
     "Cheshire Live – Crewe",
-    "Cheshire Live – Sandbach",
     "Manchester Evening News – Trafford",
     "Messenger Newspapers",
     "Manchester Evening News – Greater Manchester",
@@ -708,10 +708,6 @@
     {
      "name": "Cheshire Live – Crewe",
      "url": "https://www.cheshire-live.co.uk/all-about/crewe?service=rss"
-    },
-    {
-     "name": "Cheshire Live – Sandbach",
-     "url": "https://www.cheshire-live.co.uk/all-about/sandbach?service=rss"
     },
     {
      "name": "Manchester Evening News – Trafford",
@@ -1019,7 +1015,7 @@
   },
   "routes": {
    "value": null,
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Haslington",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1165,5 +1161,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

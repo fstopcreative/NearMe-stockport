@@ -461,94 +461,94 @@
   },
   "development_sites": {
    "value": {
-    "count": 11,
-    "homes": 201,
-    "hectares": 3.6,
-    "permissioned": 7,
+    "count": 19,
+    "homes": 423,
+    "hectares": 8.3,
+    "permissioned": 10,
     "sites": [
      {
-      "name": "Land At Melford Road, Hazel Grove, Stockport",
-      "ref": "SKB0108",
-      "homes": 87,
-      "hectares": 2.12,
-      "status": "Permission granted",
-      "permission_date": "2019-06-14",
-      "distance_mi": 0.6,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Land at John Street and London Road, Hazel Grove, Stockport, SK7 4AH",
+      "name": "Land off John Street, Hazel Grove",
       "ref": "SKB0097",
-      "homes": 26,
-      "hectares": 0.35,
+      "homes": 109,
+      "hectares": 0.6,
       "status": "No permission yet",
       "permission_date": null,
       "distance_mi": 0.3,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
-      "name": "Woodman Inn 60 London Road Hazel Grove Stockport SK7 4AH",
+      "name": "Hazel Grove station, Station St, SK7 4EX",
+      "ref": "SA25-1033",
+      "homes": 80,
+      "hectares": 2.66,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.2,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Woodman Inn, 60 London Road, Hazel Grove, Stockport, SK7 4AH",
       "ref": "SKB0098",
-      "homes": 15,
+      "homes": 32,
       "hectares": 0.11,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.3,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "17-31 Hexham Close, Offerton, Stockport, SK2 5PR",
-      "ref": "SKB0049",
-      "homes": 14,
-      "hectares": 0.29,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.9,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "13 Vine Street, Hazel Grove, Stockport, SK7 4JS",
-      "ref": "SKB0026",
-      "homes": 13,
-      "hectares": 0.15,
       "status": "Permission granted",
-      "permission_date": "2017-12-01",
+      "permission_date": "2021-09-14",
+      "distance_mi": 0.3,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Land at 27 - 35 Buxton Road, Hazel Grove, SK7 6AF",
+      "ref": "SA25-0917",
+      "homes": 26,
+      "hectares": 2.57,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.7,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Land at Beech Avenue, Hazel Grove, Stockport, SK7 4QP",
+      "ref": "SA25-0338",
+      "homes": 23,
+      "hectares": 0.33,
+      "status": "No permission yet",
+      "permission_date": null,
       "distance_mi": 0.1,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "2 Chester Road, Hazel Grove, Stockport, SK7 5NU",
+      "ref": "STO2407",
+      "homes": 19,
+      "hectares": 0.12,
+      "status": "Permission granted",
+      "permission_date": "2025-09-18",
+      "distance_mi": 0.1,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Grove House, 227-233 London Road, Hazel Grove, Stockport, SK7 4HS",
+      "ref": "STO1801",
+      "homes": 15,
+      "hectares": 0.14,
+      "status": "Permission granted",
+      "permission_date": "2021-07-08",
+      "distance_mi": 0.0,
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
       "name": "239-245 London Road, Hazel Grove, Stockport, SK7 4HS",
       "ref": "SKB0105",
-      "homes": 11,
+      "homes": 14,
       "hectares": 0.16,
       "status": "Permission granted",
-      "permission_date": "2019-11-20",
+      "permission_date": "2023-01-10",
       "distance_mi": 0.1,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "The Grove Inn, 53 London Road, Hazel Grove, Stockport, SK7 4AX",
-      "ref": "SKB0030",
-      "homes": 10,
-      "hectares": 0.08,
-      "status": "Permission granted",
-      "permission_date": "2014-03-13",
-      "distance_mi": 0.3,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Former Ford Dealership, 60 Buxton Road, Hazel Grove",
-      "ref": "SKB0041",
-      "homes": 8,
-      "hectares": 0.2,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.7,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
      }
     ]
    },
-   "period": "Council brownfield land registers (entries up to 2020-12)",
+   "period": "Council brownfield land registers (entries up to 2026-12)",
    "geography": "within 1.5 km of the centre of Hazel Grove",
    "source": {
     "name": "Planning Data — brownfield land registers (MHCLG)",
@@ -722,46 +722,46 @@
      "near": "Marple"
     },
     {
-     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "title": "Cheetham Hill crash RECAP after police tape road off with air ambulance at scene",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheetham-hill-cordon-live-police-35096585",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35096707.ece/ALTERNATES/s615/0_IMGL4064jpgjpeg.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
+     "title": "Men and woman from Salford charged over attempted prison drone drops",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/men-woman-salford-charged-over-35096645",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35028346.ece/ALTERNATES/s615/1_240320crownsquarelockdown6.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "North West Postcode Lottery winners - 2 areas won this weekend",
+     "title": "Thieves steal festive hampers from veterans charity",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26834417.north-west-postcode-lottery-winners---2-areas-won-weekend/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21009394/",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyy9z55lw8o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf26/live/3d362600-fec4-11f1-b629-6b90790b66f4.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Hazel Grove",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1298,7 +1298,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 8,
+      "trips": 12,
       "school": true
      },
      {
@@ -1431,7 +1431,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Hazel Grove",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1580,5 +1580,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

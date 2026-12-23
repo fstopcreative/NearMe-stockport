@@ -690,46 +690,18 @@
   "news": {
    "value": [
     {
-     "title": "Shisha smoking and tuberculosis risks highlighted at Trafford event",
+     "title": "Taxi driver fined £2,000 after illegal pickup in Old Trafford",
      "excerpt": "",
-     "date": "19 Dec 2026",
+     "date": "22 Dec 2026",
      "tag": "Nearby · Old Trafford",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26824386.shisha-smoking-risks-highlighted-old-trafford-event/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21854294/",
+     "url": "https://www.messengernewspapers.co.uk/news/26836624.taxi-driver-fined-illegal-pick-old-trafford/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21132919/",
      "image_external": true,
      "scope": "nearby",
      "near": "Old Trafford"
-    },
-    {
-     "title": "Salford taxi driver taken to court after he's snared at Manchester United match",
-     "excerpt": "",
-     "date": "14 Dec 2026",
-     "tag": "Nearby · Old Trafford",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-taxi-driver-taken-court-35052281",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article32580409.ece/ALTERNATES/s615/3_Manchester-United-FC-v-Wolverhampton-Wanderers-FC-Premier-League.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Old Trafford"
-    },
-    {
-     "title": "Inside the stunning £885,000 detached family home for sale in Sale",
-     "excerpt": "",
-     "date": "19 Dec 2026",
-     "tag": "Nearby · Sale",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26820483.detached-sale-property-four-bedrooms-listed-885k/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21848879/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Sale"
     },
     {
      "title": "60 dazzling photos of the Greater Manchester's streets with the very best Christmas lights",
@@ -744,9 +716,36 @@
      "image_external": true,
      "scope": "nearby",
      "near": "Sale"
+    },
+    {
+     "title": "Meet the 90-year-old still coming into work to help children at 'special' Urmston Primary School",
+     "excerpt": "",
+     "date": "17 Dec 2026",
+     "tag": "Nearby · Urmston",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/meet-90-year-old-still-35071434",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35071495.ece/ALTERNATES/s615/1_alice-barlow-1.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Urmston"
+    },
+    {
+     "title": "Cheetham Hill crash RECAP after police tape road off with air ambulance at scene",
+     "excerpt": "",
+     "date": "23 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheetham-hill-cordon-live-police-35096585",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35096707.ece/ALTERNATES/s615/0_IMGL4064jpgjpeg.jpg",
+     "image_external": true,
+     "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Stretford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -758,7 +757,9 @@
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
     "Manchester Evening News – Sale",
-    "Altrincham Today"
+    "Altrincham Today",
+    "Manchester Evening News – Greater Manchester",
+    "BBC News – Manchester"
    ],
    "feed_links": [
     {
@@ -776,6 +777,14 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
+    },
+    {
+     "name": "Manchester Evening News – Greater Manchester",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
+    },
+    {
+     "name": "BBC News – Manchester",
+     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
    "scope": "nearby",
@@ -1144,7 +1153,7 @@
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 858,
+      "trips": 882,
       "colour": "#6cbe45"
      }
     ],
@@ -1487,7 +1496,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Stretford",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1655,5 +1664,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

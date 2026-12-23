@@ -486,20 +486,50 @@
   },
   "development_sites": {
    "value": {
-    "count": 4,
-    "homes": 31,
-    "hectares": 0.8,
-    "permissioned": 4,
+    "count": 6,
+    "homes": 70,
+    "hectares": 1.9,
+    "permissioned": 3,
     "sites": [
      {
-      "name": "Tudor House, First Floor 29- 31 Woodford Road, Bramhall, Stockport, SK7 1JN",
-      "ref": "SKB0106",
+      "name": "Land at Bramley Close, Bramhall, Stockport, SK7 2DT",
+      "ref": "SA25-0056",
+      "homes": 20,
+      "hectares": 0.32,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.2,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Land adjacent to rear of Bramhall Park Golf Club, 20 Manor Road, Bramhall, SK7 3EY",
+      "ref": "SA25-0446",
+      "homes": 16,
+      "hectares": 0.39,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.8,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Bramhall Telephone Exchange, Bramhall Lane South, Stockport, SK7 2EB",
+      "ref": "SA25-1021",
+      "homes": 10,
+      "hectares": 0.23,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.1,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Hillbrook Grange, Ack Lane East, Bramhall, Stockport, SK7 2BY",
+      "ref": "STO2552",
       "homes": 9,
-      "hectares": 0.11,
+      "hectares": 0.58,
       "status": "Permission granted",
-      "permission_date": "2019-10-02",
-      "distance_mi": 0.5,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "permission_date": "2024-05-29",
+      "distance_mi": 0.2,
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
       "name": "Clarendon House, 38 Carrwood Road, Bramhall, Stockport, SK7 3LR",
@@ -507,19 +537,9 @@
       "homes": 9,
       "hectares": 0.29,
       "status": "Permission granted",
-      "permission_date": "2019-12-17",
+      "permission_date": "2022-11-01",
       "distance_mi": 0.7,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "30 Manor Road, Bramhall, Stockport, SK7 3LY",
-      "ref": "SKB0085",
-      "homes": 7,
-      "hectares": 0.23,
-      "status": "Permission granted",
-      "permission_date": "2018-08-07",
-      "distance_mi": 0.8,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
       "name": "Mercury Garage, 185 Moss Lane, Bramhall, Stockport, SK7 1BA",
@@ -533,7 +553,7 @@
      }
     ]
    },
-   "period": "Council brownfield land registers (entries up to 2020-12)",
+   "period": "Council brownfield land registers (entries up to 2026-12)",
    "geography": "within 1.5 km of the centre of Bramhall",
    "source": {
     "name": "Planning Data — brownfield land registers (MHCLG)",
@@ -694,46 +714,46 @@
      "near": "Hazel Grove"
     },
     {
-     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "title": "Cheetham Hill crash RECAP after police tape road off with air ambulance at scene",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheetham-hill-cordon-live-police-35096585",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35096707.ece/ALTERNATES/s615/0_IMGL4064jpgjpeg.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
+     "title": "Men and woman from Salford charged over attempted prison drone drops",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/men-woman-salford-charged-over-35096645",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35028346.ece/ALTERNATES/s615/1_240320crownsquarelockdown6.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "North West Postcode Lottery winners - 2 areas won this weekend",
+     "title": "Thieves steal festive hampers from veterans charity",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26834417.north-west-postcode-lottery-winners---2-areas-won-weekend/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21009394/",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyy9z55lw8o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf26/live/3d362600-fec4-11f1-b629-6b90790b66f4.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Bramhall",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1204,7 +1224,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 8,
+      "trips": 12,
       "school": true
      },
      {
@@ -1291,7 +1311,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Bramhall",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1450,5 +1470,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

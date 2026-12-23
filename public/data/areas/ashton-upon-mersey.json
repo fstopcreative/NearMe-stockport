@@ -636,20 +636,6 @@
   "news": {
    "value": [
     {
-     "title": "Inside the stunning £885,000 detached family home for sale in Sale",
-     "excerpt": "",
-     "date": "19 Dec 2026",
-     "tag": "Nearby · Sale",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26820483.detached-sale-property-four-bedrooms-listed-885k/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21848879/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Sale"
-    },
-    {
      "title": "60 dazzling photos of the Greater Manchester's streets with the very best Christmas lights",
      "excerpt": "",
      "date": "17 Dec 2026",
@@ -678,20 +664,33 @@
      "near": "Urmston"
     },
     {
-     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "title": "The unbelievable effort from Greater Manchester pubs to help children this Christmas",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
+     "tag": "Nearby news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Sale",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/unbelievable-effort-greater-manchester-pubs-35092907",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35092798.ece/ALTERNATES/s615/0_amr_men_221226_GM.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Cheetham Hill crash RECAP after police tape road off with air ambulance at scene",
+     "excerpt": "",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheetham-hill-cordon-live-police-35096585",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35096707.ece/ALTERNATES/s615/0_IMGL4064jpgjpeg.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Ashton upon Mersey",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1280,7 +1279,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Ashton upon Mersey",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1427,5 +1426,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

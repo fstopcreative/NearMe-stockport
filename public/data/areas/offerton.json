@@ -459,30 +459,40 @@
   },
   "development_sites": {
    "value": {
-    "count": 6,
-    "homes": 259,
-    "hectares": 6.4,
-    "permissioned": 4,
+    "count": 9,
+    "homes": 374,
+    "hectares": 13.6,
+    "permissioned": 3,
     "sites": [
      {
-      "name": "Offerton Industrial Estate, Hempshaw Lane, Offerton, Stockport, SK2 5TJ",
-      "ref": "SKB0067",
-      "homes": 144,
-      "hectares": 3.15,
-      "status": "Permission granted",
-      "permission_date": "2018-12-21",
-      "distance_mi": 0.4,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "name": "Former Offerton High site",
+      "ref": "HOM 2.13",
+      "homes": 185,
+      "hectares": 6.81,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.2,
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
-      "name": "Woodbank Works Industrial Estate, Turncroft Lane, Stockport",
+      "name": "Woodbank Works, Stockport, Turncroft Lane, Stockport",
       "ref": "SKB0071",
-      "homes": 71,
+      "homes": 89,
       "hectares": 2.33,
       "status": "No permission yet",
       "permission_date": null,
       "distance_mi": 0.9,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Area of land near Stockport Cemetery, Borrowdale Road.",
+      "ref": "SA25-0863",
+      "homes": 35,
+      "hectares": 3.0,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.8,
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
       "name": "Former Cherry Tree Hospital, Dialstone Lane, Stockport, SK2 7PZ",
@@ -505,28 +515,38 @@
       "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
      },
      {
-      "name": "38-40 Osborne Street, Bredbury, Stockport, SK6 2BT",
-      "ref": "SKB0109",
-      "homes": 9,
-      "hectares": 0.06,
-      "status": "Permission granted",
-      "permission_date": "2018-08-01",
-      "distance_mi": 0.9,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "name": "Woodbank Community Centre",
+      "ref": "SA25-1145",
+      "homes": 12,
+      "hectares": 0.25,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.5,
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
-      "name": "Maitland Street Garage, Maitland Street, Heaviley, Stockport, SK1 4ND",
-      "ref": "SKB0015",
-      "homes": 6,
-      "hectares": 0.24,
+      "name": "Banks Lane Car Park",
+      "ref": "SA25-1146",
+      "homes": 10,
+      "hectares": 0.26,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.4,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Rear Of 44 Maitland Street, Heaviley, Stockport, SK1 4ND",
+      "ref": "STO2514",
+      "homes": 8,
+      "hectares": 0.08,
       "status": "Permission granted",
-      "permission_date": "2016-08-24",
-      "distance_mi": 0.7,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "permission_date": "2024-09-09",
+      "distance_mi": 0.8,
+      "url": "https://www.stockport.gov.uk/brownfield"
      }
     ]
    },
-   "period": "Council brownfield land registers (entries up to 2020-12)",
+   "period": "Council brownfield land registers (entries up to 2026-12)",
    "geography": "within 1.5 km of the centre of Offerton",
    "source": {
     "name": "Planning Data — brownfield land registers (MHCLG)",
@@ -701,33 +721,33 @@
      "near": "Marple"
     },
     {
-     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "title": "Cheetham Hill crash RECAP after police tape road off with air ambulance at scene",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheetham-hill-cordon-live-police-35096585",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35096707.ece/ALTERNATES/s615/0_IMGL4064jpgjpeg.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
+     "title": "Men and woman from Salford charged over attempted prison drone drops",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/men-woman-salford-charged-over-35096645",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35028346.ece/ALTERNATES/s615/1_240320crownsquarelockdown6.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Offerton",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1286,7 +1306,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Offerton",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1447,5 +1467,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

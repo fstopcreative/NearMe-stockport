@@ -490,30 +490,60 @@
   },
   "development_sites": {
    "value": {
-    "count": 12,
-    "homes": 206,
-    "hectares": 3.9,
-    "permissioned": 7,
+    "count": 14,
+    "homes": 385,
+    "hectares": 4.7,
+    "permissioned": 8,
     "sites": [
      {
-      "name": "The Rope Works, Stanbank Street, South Reddish",
+      "name": "Focus School, 237 Didsbury Road, Heaton Mersey, Stockport, SK4 2AA",
+      "ref": "SKB0094",
+      "homes": 82,
+      "hectares": 1.36,
+      "status": "Permission granted",
+      "permission_date": "2023-08-11",
+      "distance_mi": 0.8,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Wellington Road NorthOld car showroom in between McDonald’s and petrol station",
+      "ref": "SA25-0888",
+      "homes": 56,
+      "hectares": 0.47,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.8,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Land At South Of, Stitch Lane, Heaton Norris, Stockport,",
+      "ref": "SKB0045",
+      "homes": 54,
+      "hectares": 0.3,
+      "status": "Permission granted",
+      "permission_date": "2025-09-25",
+      "distance_mi": 0.8,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Heaton Library, SK4 3LD",
+      "ref": "SA25-0229",
+      "homes": 35,
+      "hectares": 0.43,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.5,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "The Rope Works, Stanbank Street, South Reddish, Stockport",
       "ref": "SKB0055",
       "homes": 34,
       "hectares": 0.26,
       "status": "Permission granted",
-      "permission_date": "2018-02-28",
+      "permission_date": "2018-02-15",
       "distance_mi": 0.8,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "237 Didsbury Road, SK4 2AA",
-      "ref": "SKB0094",
-      "homes": 34,
-      "hectares": 1.36,
-      "status": "Pending decision",
-      "permission_date": null,
-      "distance_mi": 0.8,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
       "name": "Christchurch, Burnage Lane",
@@ -536,48 +566,18 @@
       "url": "https://mappinggm.org.uk/gmodin/"
      },
      {
-      "name": "Land off Stitch Lane, Heaton Norris, Stockport, SK4 1HS",
-      "ref": "SKB0045",
-      "homes": 17,
-      "hectares": 0.34,
+      "name": "Land off Bowerfold Lane, Heaton Norris, Stockport, SK4 2LT",
+      "ref": "SA25-0166",
+      "homes": 15,
+      "hectares": 0.33,
       "status": "No permission yet",
       "permission_date": null,
-      "distance_mi": 0.8,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Burnage Library",
-      "ref": "Burn2400",
-      "homes": 15,
-      "hectares": 0.11856,
-      "status": "Not stated",
-      "permission_date": null,
-      "distance_mi": 0.8,
-      "url": "https://experience.arcgis.com/experience/a04a4638528147cfa12780e245ffdd21/"
-     },
-     {
-      "name": "Community Centre, Burnage Lane",
-      "ref": "Burn2401",
-      "homes": 15,
-      "hectares": 0.140061,
-      "status": "Not stated",
-      "permission_date": null,
-      "distance_mi": 0.9,
-      "url": "https://experience.arcgis.com/experience/a04a4638528147cfa12780e245ffdd21/"
-     },
-     {
-      "name": "Santiadd House Burnage Lane Burnage Manchester M19 1EN",
-      "ref": "105462/FO/2014/S2",
-      "homes": 13,
-      "hectares": 0.2,
-      "status": "Permission granted",
-      "permission_date": "2014-09-26",
-      "distance_mi": 0.9,
-      "url": "https://mappinggm.org.uk/gmodin/"
+      "distance_mi": 0.7,
+      "url": "https://www.stockport.gov.uk/brownfield"
      }
     ]
    },
-   "period": "Council brownfield land registers (entries up to 2024-11)",
+   "period": "Council brownfield land registers (entries up to 2026-12)",
    "geography": "within 1.5 km of the centre of Heaton Moor",
    "source": {
     "name": "Planning Data — brownfield land registers (MHCLG)",
@@ -724,59 +724,59 @@
   "news": {
    "value": [
     {
-     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "title": "Cheetham Hill crash RECAP after police tape road off with air ambulance at scene",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheetham-hill-cordon-live-police-35096585",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35096707.ece/ALTERNATES/s615/0_IMGL4064jpgjpeg.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
+     "title": "Men and woman from Salford charged over attempted prison drone drops",
      "excerpt": "",
-     "date": "21 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "North West Postcode Lottery winners - 2 areas won this weekend",
-     "excerpt": "",
-     "date": "21 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26834417.north-west-postcode-lottery-winners---2-areas-won-weekend/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21009394/",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Health officials urge public to do 5 things to 'stop the spread' of highly contagious virus this Christmas",
-     "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/health-officials-urge-public-5-35084897",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35085018.ece/ALTERNATES/s615/0_Number-of-patients-in-hospital.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/men-woman-salford-charged-over-35096645",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35028346.ece/ALTERNATES/s615/1_240320crownsquarelockdown6.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Thieves steal festive hampers from veterans charity",
+     "excerpt": "",
+     "date": "23 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyy9z55lw8o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf26/live/3d362600-fec4-11f1-b629-6b90790b66f4.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Bolton Wanderers footballer charged with rape",
+     "excerpt": "",
+     "date": "23 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4838/live/0f736400-fecc-11f1-b462-6bbda1ac84cb.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Heaton Moor",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1323,7 +1323,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Heaton Moor",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1474,5 +1474,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

@@ -492,34 +492,84 @@
   },
   "development_sites": {
    "value": {
-    "count": 2,
-    "homes": 59,
-    "hectares": 3.1,
-    "permissioned": 1,
+    "count": 7,
+    "homes": 223,
+    "hectares": 4.7,
+    "permissioned": 0,
     "sites": [
+     {
+      "name": "Land at Rose Hill Marple station, Railway Road, off Stockport Road, Marple, SK6 6EE",
+      "ref": "SA25-1035",
+      "homes": 70,
+      "hectares": 0.65,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.6,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Land at Chadwick Street, Marple, Stockport, SK6 7AX",
+      "ref": "SA25-0347",
+      "homes": 55,
+      "hectares": 1.09,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.3,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
      {
       "name": "Goyt Mill",
       "ref": "SKB0069",
-      "homes": 40,
-      "hectares": 0.73,
+      "homes": 45,
+      "hectares": 1.59,
       "status": "No permission yet",
       "permission_date": null,
       "distance_mi": 0.8,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
      },
      {
-      "name": "Land At Marple Dale Care Centre, Dale Road, Marple, Stockport, SK6 6NL",
-      "ref": "SKB0101",
-      "homes": 19,
-      "hectares": 2.33,
-      "status": "Permission granted",
-      "permission_date": "2019-05-08",
+      "name": "24-7 Building of Cross Lane / Eastwood Drive, Marple - near SK6 7PW",
+      "ref": "SA25-0868",
+      "homes": 25,
+      "hectares": 0.51,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.6,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Jewson's Building Merchants Site, Rose Hill",
+      "ref": "SA25-1082",
+      "homes": 12,
+      "hectares": 0.46,
+      "status": "No permission yet",
+      "permission_date": null,
       "distance_mi": 0.7,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "Travis Perkins, Marple Centre",
+      "ref": "SA25-1080",
+      "homes": 10,
+      "hectares": 0.21,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.1,
+      "url": "https://www.stockport.gov.uk/brownfield"
+     },
+     {
+      "name": "S.J. Duddy's, Marple Centre",
+      "ref": "SA25-1079",
+      "homes": 6,
+      "hectares": 0.16,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.2,
+      "url": "https://www.stockport.gov.uk/brownfield"
      }
     ]
    },
-   "period": "Council brownfield land registers (entries up to 2020-12)",
+   "period": "Council brownfield land registers (entries up to 2026-12)",
    "geography": "within 1.5 km of the centre of Marple",
    "source": {
     "name": "Planning Data — brownfield land registers (MHCLG)",
@@ -693,46 +743,46 @@
      "near": "Hazel Grove"
     },
     {
-     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "title": "Cheetham Hill crash RECAP after police tape road off with air ambulance at scene",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheetham-hill-cordon-live-police-35096585",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35096707.ece/ALTERNATES/s615/0_IMGL4064jpgjpeg.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Newsquest inspires more than 2,200 young people to consider careers in local media",
+     "title": "Men and woman from Salford charged over attempted prison drone drops",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26835555.newsquest-north-west-inspires-2-251-pupils-explore-media-careers/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21870061/",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/men-woman-salford-charged-over-35096645",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35028346.ece/ALTERNATES/s615/1_240320crownsquarelockdown6.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "North West Postcode Lottery winners - 2 areas won this weekend",
+     "title": "Thieves steal festive hampers from veterans charity",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "23 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26834417.north-west-postcode-lottery-winners---2-areas-won-weekend/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21009394/",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyy9z55lw8o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf26/live/3d362600-fec4-11f1-b629-6b90790b66f4.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Marple",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1236,7 +1286,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Marple",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1393,5 +1443,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

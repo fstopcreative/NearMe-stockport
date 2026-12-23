@@ -634,18 +634,59 @@
   "news": {
    "value": [
     {
-     "title": "Well Green Primary School in Hale named among top 100 primary schools in England",
+     "title": "Consultation opens on plans for 2,500 homes between Timperley and Hale Barns",
      "excerpt": "",
-     "date": "20 Dec 2026",
+     "date": "22 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/22/consultation-opens-on-plans-for-2-500-homes-between-timperley-and-hale-barns/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/DG---Axo-Sketch-Local-Center.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Cause of former Hale bar’s dramatic collapse revealed as plans submitted to rebuild it as a GP surgery",
+     "excerpt": "",
+     "date": "21 Dec 2026",
      "tag": "Nearby · Hale",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/20/well-green-primary-school-in-hale-named-among-top-100-primary-schools-in-england/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wellgreen.png",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/21/cause-of-former-hale-bars-dramatic-collapse-revealed-as-plans-submitted-to-rebuild-it-as-a-gp-surgery/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/halebuilding.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Hale"
+    },
+    {
+     "title": "Major update issued in cause of building collapse of former bar in Hale",
+     "excerpt": "",
+     "date": "21 Dec 2026",
+     "tag": "Nearby · Hale",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/major-update-issued-cause-building-35085266",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article30867449.ece/ALTERNATES/s615/0_Atticus-Bar-Collapse-United-Kingdom-Hale-bar-collapse-hale-storm-eowyn.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Hale"
+    },
+    {
+     "title": "A cut above: Christmas at Treadgold’s, the family butchers in Timperley",
+     "excerpt": "",
+     "date": "22 Dec 2026",
+     "tag": "Nearby · Timperley",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/food-and-drink/2026/12/22/a-cut-above-christmas-at-treadgolds-the-family-butchers-in-timperley/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/nigel-treadgold-and-max-outside-treadgolds-butchers.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Timperley"
     },
     {
      "title": "NATHAN EVANS: Another year of Labour in Trafford - pay more, wait longer",
@@ -660,37 +701,9 @@
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
-    },
-    {
-     "title": "First phase unveiled for major 2,500-home Timperley Wedge development",
-     "excerpt": "",
-     "date": "18 Dec 2026",
-     "tag": "Nearby · Timperley",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/first-phase-unveiled-major-2500-35077146",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35076841.ece/ALTERNATES/s615/0_Dobbinetts-Lane-housing-development-2.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Timperley"
-    },
-    {
-     "title": "Exclusive: Major fashion retailer to take over former Flannels store in Altrincham",
-     "excerpt": "",
-     "date": "18 Dec 2026",
-     "tag": "Nearby · Altrincham",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/18/exclusive-major-fashion-retailer-to-take-over-former-flannels-store-in-altrincham/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/927885138_1150073287725302_8013449264602462071_n.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Altrincham"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Hale Barns",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -701,7 +714,6 @@
    "feeds": [
     "Altrincham Today",
     "Manchester Evening News – Trafford",
-    "Manchester Evening News – Altrincham",
     "Messenger Newspapers"
    ],
    "feed_links": [
@@ -714,16 +726,12 @@
      "url": "https://www.manchestereveningnews.co.uk/all-about/trafford?service=rss"
     },
     {
-     "name": "Manchester Evening News – Altrincham",
-     "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
-    },
-    {
      "name": "Messenger Newspapers",
      "url": "https://www.messengernewspapers.co.uk/news/rss/"
     }
    ],
-   "scope": "nearby",
-   "local_count": 0,
+   "scope": "local",
+   "local_count": 1,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1369,7 +1377,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Hale Barns",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1517,5 +1525,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

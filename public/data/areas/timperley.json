@@ -664,6 +664,32 @@
   "news": {
    "value": [
     {
+     "title": "A cut above: Christmas at Treadgold’s, the family butchers in Timperley",
+     "excerpt": "",
+     "date": "22 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/food-and-drink/2026/12/22/a-cut-above-christmas-at-treadgolds-the-family-butchers-in-timperley/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/nigel-treadgold-and-max-outside-treadgolds-butchers.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Consultation opens on plans for 2,500 homes between Timperley and Hale Barns",
+     "excerpt": "",
+     "date": "22 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/22/consultation-opens-on-plans-for-2-500-homes-between-timperley-and-hale-barns/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/DG---Axo-Sketch-Local-Center.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
      "title": "NATHAN EVANS: Another year of Labour in Trafford - pay more, wait longer",
      "excerpt": "",
      "date": "21 Dec 2026",
@@ -690,30 +716,18 @@
      "scope": "local"
     },
     {
-     "title": "Flooding, crime and school fears over huge Timperley development",
+     "title": "Altrincham pension firm recruits new staff amid rapid growth",
      "excerpt": "",
-     "date": "18 Dec 2026",
-     "tag": "Schools",
-     "tone": "success",
+     "date": "23 Dec 2026",
+     "tag": "Nearby · Altrincham",
+     "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26822636.flood-fears-plans-2-500-homes-timperley/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21846661/",
+     "url": "https://www.messengernewspapers.co.uk/news/26838718.altrincham-pension-firm-askrose-expands-workforce/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21873974/",
      "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Flooding, crime and services concerns amid plans for 2,500 homes at the edge of Timperley",
-     "excerpt": "",
-     "date": "16 Dec 2026",
-     "tag": "Planning",
-     "tone": "accent",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/flooding-crime-services-concerns-amid-35060987",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35030692.ece/ALTERNATES/s615/0_Davenport-Green-Masterplan-Sketch.jpg",
-     "image_external": true,
-     "scope": "local"
+     "scope": "nearby",
+     "near": "Altrincham"
     },
     {
      "title": "Exclusive: Major fashion retailer to take over former Flannels store in Altrincham",
@@ -730,49 +744,35 @@
      "near": "Altrincham"
     },
     {
-     "title": "Free bus travel for 11 to 16-year-olds starts on January 4 – what Altrincham parents need to know",
+     "title": "Cause of former Hale bar’s dramatic collapse revealed as plans submitted to rebuild it as a GP surgery",
      "excerpt": "",
-     "date": "18 Dec 2026",
-     "tag": "Nearby · Altrincham",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/18/free-bus-travel-for-11-to-16-year-olds-starts-on-january-4-what-altrincham-parents-need-to-know/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bus.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Altrincham"
-    },
-    {
-     "title": "Well Green Primary School in Hale named among top 100 primary schools in England",
-     "excerpt": "",
-     "date": "20 Dec 2026",
+     "date": "21 Dec 2026",
      "tag": "Nearby · Hale",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/20/well-green-primary-school-in-hale-named-among-top-100-primary-schools-in-england/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wellgreen.png",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/21/cause-of-former-hale-bars-dramatic-collapse-revealed-as-plans-submitted-to-rebuild-it-as-a-gp-surgery/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/halebuilding.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Hale"
     },
     {
-     "title": "Inside the stunning £885,000 detached family home for sale in Sale",
+     "title": "Major update issued in cause of building collapse of former bar in Hale",
      "excerpt": "",
-     "date": "19 Dec 2026",
-     "tag": "Nearby · Sale",
+     "date": "21 Dec 2026",
+     "tag": "Nearby · Hale",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26820483.detached-sale-property-four-bedrooms-listed-885k/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21848879/",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/major-update-issued-cause-building-35085266",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article30867449.ece/ALTERNATES/s615/0_Atticus-Bar-Collapse-United-Kingdom-Hale-bar-collapse-hale-storm-eowyn.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Sale"
+     "near": "Hale"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Timperley",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -784,7 +784,6 @@
     "Altrincham Today",
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
-    "Manchester Evening News – Altrincham",
     "Manchester Evening News – Sale"
    ],
    "feed_links": [
@@ -799,10 +798,6 @@
     {
      "name": "Manchester Evening News – Trafford",
      "url": "https://www.manchestereveningnews.co.uk/all-about/trafford?service=rss"
-    },
-    {
-     "name": "Manchester Evening News – Altrincham",
-     "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
     },
     {
      "name": "Manchester Evening News – Sale",
@@ -1485,7 +1480,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Timperley",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1639,5 +1634,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }

@@ -660,19 +660,6 @@
   "news": {
    "value": [
     {
-     "title": "Inside the stunning £885,000 detached family home for sale in Sale",
-     "excerpt": "",
-     "date": "19 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26820483.detached-sale-property-four-bedrooms-listed-885k/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21848879/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
      "title": "60 dazzling photos of the Greater Manchester's streets with the very best Christmas lights",
      "excerpt": "",
      "date": "17 Dec 2026",
@@ -686,29 +673,29 @@
      "scope": "local"
     },
     {
-     "title": "NATHAN EVANS: Another year of Labour in Trafford - pay more, wait longer",
+     "title": "A cut above: Christmas at Treadgold’s, the family butchers in Timperley",
      "excerpt": "",
-     "date": "21 Dec 2026",
+     "date": "22 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26825022.nathan-evans-another-year-trafford-labour---pay-wait-longer/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/20639818/",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/food-and-drink/2026/12/22/a-cut-above-christmas-at-treadgolds-the-family-butchers-in-timperley/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/nigel-treadgold-and-max-outside-treadgolds-butchers.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     },
     {
-     "title": "First phase unveiled for major 2,500-home Timperley Wedge development",
+     "title": "Consultation opens on plans for 2,500 homes between Timperley and Hale Barns",
      "excerpt": "",
-     "date": "18 Dec 2026",
+     "date": "22 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/first-phase-unveiled-major-2500-35077146",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35076841.ece/ALTERNATES/s615/0_Dobbinetts-Lane-housing-development-2.jpg",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/22/consultation-opens-on-plans-for-2-500-homes-between-timperley-and-hale-barns/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/DG---Axo-Sketch-Local-Center.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
@@ -728,20 +715,20 @@
      "near": "Urmston"
     },
     {
-     "title": "LIVE: Woman in 20s dies after 'falling from height' as forensics shut off pathway next to River Irwell",
+     "title": "The unbelievable effort from Greater Manchester pubs to help children this Christmas",
      "excerpt": "",
-     "date": "21 Dec 2026",
-     "tag": "Greater Manchester",
+     "date": "23 Dec 2026",
+     "tag": "Nearby news",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
+     "source": "Manchester Evening News – Sale",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/live-forensic-tent-place-next-35084255",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084235.ece/ALTERNATES/s615/0_Cordon-1.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/unbelievable-effort-greater-manchester-pubs-35092907",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35092798.ece/ALTERNATES/s615/0_amr_men_221226_GM.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-21",
+   "period": "Publisher feeds checked 2026-12-23",
    "geography": "Sale",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -753,9 +740,7 @@
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
     "Manchester Evening News – Sale",
-    "Altrincham Today",
-    "Manchester Evening News – Greater Manchester",
-    "BBC News – Manchester"
+    "Altrincham Today"
    ],
    "feed_links": [
     {
@@ -773,18 +758,10 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
-    },
-    {
-     "name": "Manchester Evening News – Greater Manchester",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
-    },
-    {
-     "name": "BBC News – Manchester",
-     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
    "scope": "local",
-   "local_count": 2,
+   "local_count": 1,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1142,7 +1119,7 @@
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 858,
+      "trips": 882,
       "colour": "#6cbe45"
      }
     ],
@@ -1458,7 +1435,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-21",
+   "period": "Timetable downloaded 2026-12-23",
    "geography": "Stops within 1 km of the centre of Sale",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1628,5 +1605,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }
